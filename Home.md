@@ -1,19 +1,19 @@
 Introduction
 ============
 
-BMDExpress 2.2 is a desktop application for Windows, Mac or Linux ([See IMPORTANT warning](https://github.com/daniel-sciome/BMDExpress-2/wiki/Benchmark-Dose-Analysis)) that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the dose-response curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
+BMDExpress 3 is a desktop application for Windows, Mac or Linux ([See IMPORTANT warning](https://github.com/daniel-sciome/BMDExpress-3/wiki/Benchmark-Dose-Analysis)) that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the dose-response curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
-[Example BMDExpress 2.2 expression data file](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
+[Example BMDExpress 3 expression data file](https://github.com/auerbachs/BMDExpress-3.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
 
-[Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20BMDExpress2%20Project.bm2)
+[Example BMDExpress 3 project file (.bm2)](https://github.com/auerbachs/BMDExpress-3.0/blob/master/Example%20BMDExpress3%20Project.bm2)
 
 Basic Workflow
 --------------
 [Quickstart video](https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-![](https://github.com/daniel-sciome/BMDExpress-2/blob/master/media/workflow.png)
+![](https://github.com/daniel-sciome/BMDExpress-3/blob/master/media/workflow.png)
 
-[Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2 GitHub site. Before importing data, annotations must be present locally.
+[Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 3 GitHub site. Before importing data, annotations must be present locally.
 
 [Gene expression data is first imported into BMDExpress.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt` files are supported. Data sets can be prefiltered outside of BMDExpress (i.e., features can be removed through statistical filtering), and a subset of the data can be loaded and modeled. Alternatively the data set can be loaded in its entirety and filtered within BMDExpress (see below).
 
@@ -35,7 +35,7 @@ Batchwise processing of multiple data sets is available at every step of the wor
 
 [Results can then be exported](Overview-of-the-Main-View#exporting-analyses) for further analysis in other software packages.
 
-Project files from BMDExpress 2 are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, .bmd project files from the original BMDExpress can be imported in to the software and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file, hence, it will appear that there is missing data in the results files and probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in BMDExpress 2.
+Project files from BMDExpress 3 are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, .bmd project files from the original BMDExpress can be imported in to the software and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file, hence, it will appear that there is missing data in the results files and probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in BMDExpress 3.
 
 Tutorial Videos
 ---------------
