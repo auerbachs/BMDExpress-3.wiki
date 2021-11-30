@@ -2,7 +2,7 @@
     - [Basic Workflow](Home#basic-workflow)
     - [Tutorial Videos](Home#tutorial-videos)
     - [MacOS BMDExpress Fix](Home#macos-bmdexpress-fix)
-* [[Overview of the Main View]]
+* [[]]
     - [Main Toolbar](Overview-of-the-Main-View#main-toolbar)
         + [File](Overview-of-the-Main-View#file)
         + [Tools](Overview-of-the-Main-View#tools)
