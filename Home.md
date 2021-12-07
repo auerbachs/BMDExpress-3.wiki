@@ -19,11 +19,11 @@ Non-parametric: Sciome GCurveP
 
 Examples:
 
-[Example BMDExpress 2 expression data files](https://github.com/auerbachs/BMDExpress-2/blob/readthedocs/example%20data%20files.zip)
+[Example BMDExpress 2 expression data files](files/example%20data%20files.zip)
 
 **Note:** Compressed zip file that contains 3 expression data files. User will need to unzip before using.
 
-[Example BMDExpress 2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2/blob/readthedocs/Example%20Data%20version%202.2.zip)
+[Example BMDExpress 2 project file (.bm2)](files/Example%20Data%20version%202.2.zip)
 
 **Note:** Compressed zip file that contains the .bm2 file used in the [tutorial videos](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). User will need to unzip the file before loading into BMDExpress 2.
 
