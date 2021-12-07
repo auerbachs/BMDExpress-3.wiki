@@ -65,7 +65,7 @@ Project files from BMDExpress 2 are saved in `.bm2` format or alternatively in `
 
 BMDExpress 2 can analyze any continuous dose-response data. An example video on how to perform analysis on nongenomic data in BMDExpress 2 can be found [here](https://youtu.be/AhZHLbkLAuA).
 
-Finally, [IVIVE](https://github.com/auerbachs/BMDExpress-2.0/wiki/functional-classifications#IVIVE) is an adjunct functionality provided with BMDExpress 2 as a convience for additional post-processing of *in vitro* transcriptomic data.
+Finally, [IVIVE](functional-classifications#IVIVE) is an adjunct functionality provided with BMDExpress 2 as a convience for additional post-processing of *in vitro* transcriptomic data.
 
 Tutorial Videos
 ---------------
@@ -80,7 +80,7 @@ In case you have do not have the gfortran libraries installed, we offer a workar
 
 1. Open Terminal
 2. Create the directory that will contain the gfortran libs: `sudo mkdir -p /usr/local/gfortran/lib`
-3. Download the gfortran libraries: [Click here to download MacOS gfortran libraries](https://github.com/auerbachs/BMDExpress-2/blob/master/mac_gfortran_deps.zip)
+3. Download the gfortran libraries: [Click here to download MacOS gfortran libraries](files/mac_gfortran_deps.zip)
 4. Inside the Terminal, change directory to Downloads: `cd Downloads`
 5. Unzip the downloaded file: `unzip mac_gfortran_deps.zip`
 6. Copy libgfortran.3.dylib to gfortran lib directory: `sudo cp libgfortran.3.dylib /usr/local/gfortran/lib/`
