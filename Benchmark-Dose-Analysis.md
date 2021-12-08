@@ -10,7 +10,7 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 
 [Video describing Benchmark Dose Analysis setup](https://www.youtube.com/watch?v=Ke-Bri5b2Rc&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=8)
 
-[Document describing model inputs and outputs, and of the best model selection work flow](https://github.com/auerbachs/BMDExpress-2.0/blob/readthedocs/BMDExpress2-%20running%20BMDS%20models.pdf)
+[Document describing model inputs and outputs, and of the best model selection work flow](files/BMDExpress2-%20running%20BMDS%20models.pdf)
 
 [Document describing GCurveP method and work flow](https://github.com/auerbachs/BMDExpress-2.0/blob/readthedocs/BMDExpress2-%20running%20GCurveP%20models.pdf)
 
