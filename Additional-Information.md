@@ -4,9 +4,9 @@ Additional Information
 Example Data Sets
 -----------------
 
-- [Example `.bm2` file](https://github.com/auerbachs/BMDExpress-2/blob/master/Example%20Data%20version%202.2.zip)
+- [Example `.bm2` file](files/Example%20Data%20version%202.2.zip)
 
-- [Example Expression Data File](https://github.com/auerbachs/BMDExpress-2/blob/master/example%20data%20files.zip)
+- [Example Expression Data File](files/example%20data%20files.zip)
 
 Supported Microarrays and Next Generation Sequencing Platforms
 --------------------------------------------------------------
