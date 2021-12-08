@@ -20,7 +20,7 @@ BMDExpress 2 is available for Windows, Mac and Linux operating systems, however 
 
 ### Benchmark Dose Data Options (BMDS/EPA parametric curve fitting)
 
-![Popup BMD](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-bmd.png)
+![Popup BMD](media/popup-bmd.png)
 
 #### Data Options
 
@@ -93,9 +93,9 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
 After selecting and checking the appropriate data, models, parameters, and other options, click `Start`. Computation may take minutes to hours depending on the total number of probe set identifiers and data sets submitted for analysis, the number of models to fit, and your computer’s performance characteristics.
 
 ### Benchmark Dose Data Options (Sciome GCurveP)
-Statistical outliers in the dose-response data can result in a non-monatonic curve fit. Some users interpret this as an unrealistic outcome. [GcurveP](https://github.com/auerbachs/BMDExpress-2/wiki/GcurveP) is a non-parametric curve correction algorithm that is based on the assumption that the correct dose-response curve must exhibit monotonic behavior. It finds a minimal set of corrections needed to restore monotonic behavior of the dose-response curve. It takes the direction of monotonicity (i.e., ascending, flat, or descending) as its input parameter, and iteratively searches from each dose-group of the curve, as its trusted pivot point, for monotonicity violations. It then counts how many other curve points would need adjustments (i.e., by shifting respective dose groups) to restore monotonicity. The final solution is then the set with minimal number of such points that require corrections.
+Statistical outliers in the dose-response data can result in a non-monatonic curve fit. Some users interpret this as an unrealistic outcome. [GcurveP](GcurveP) is a non-parametric curve correction algorithm that is based on the assumption that the correct dose-response curve must exhibit monotonic behavior. It finds a minimal set of corrections needed to restore monotonic behavior of the dose-response curve. It takes the direction of monotonicity (i.e., ascending, flat, or descending) as its input parameter, and iteratively searches from each dose-group of the curve, as its trusted pivot point, for monotonicity violations. It then counts how many other curve points would need adjustments (i.e., by shifting respective dose groups) to restore monotonicity. The final solution is then the set with minimal number of such points that require corrections.
 
-![Popup BMD GCurveP](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-gcurvep-parameters.png?raw=true)
+![Popup BMD GCurveP](media/popup-gcurvep-parameters.png?raw=true)
 
 #### Data Options
 
@@ -117,7 +117,7 @@ Lists expression data and any pre-filtering in the current workflow.
 
 [Video describing Benchmark Dose Analysis results](https://www.youtube.com/watch?v=22pHEniAbKo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=9)
 
-![Main BMD results](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-bmd-results.png?raw=true)
+![Main BMD results](media/main-bmd-results.png?raw=true)
 
 Results are tabulated in the bottom half of the window:
 
@@ -159,26 +159,26 @@ In the case of GCurveP, there are columns similar to the BMDS models, plus GCurv
 
 Each probeset ID is a hyperlink to a separate window that displays a plot of the corresponding dose response behavior and model fit curves.
 
-![Popup curve](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-curve.png?raw=true)
+![Popup curve](media/popup-curve.png?raw=true)
 The curve that is shown initially is the one  with the best fit [as described in the introduction](index.md#basic-workflow), but you can view the fit of other models by using the *Model* dropdown menu.
 
-![Popup curve model](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-curve-model.png?raw=true)
+![Popup curve model](media/popup-curve-model.png?raw=true)
 
 The *Mean & Standard Deviation* checkbox toggles the points in the plot to reflect the mean and standard deviation of each dose, or the response data points.
 
-![Popup curve mean SD](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-curve-mean-sd.png?raw=true)
+![Popup curve mean SD](media/popup-curve-mean-sd.png?raw=true)
 
 You can also change the scale of the axis to linear by unchecking the *Logarithmic Dose Axis* checkbox.
 
-![Popup curve log](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-curve-log.png?raw=true)
+![Popup curve log](media/popup-curve-log.png?raw=true)
 
 You can switch between different probes/probe sets inside of the individual curve viewer using the *ID* dropdown, however it is usually faster to close the popup and double-click on a different probe/probe set in the results table.
 
-![Popup curve ID](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-curve-id.png?raw=true)
+![Popup curve ID](media/popup-curve-id.png?raw=true)
 
 All properties of the curve can be altered in the *Properties Menu*, accessed by right-clicking in the chart area.
 
-![Popup curve properties](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-curve-properties.png?raw=true)
+![Popup curve properties](media/popup-curve-properties.png?raw=true)
 
 Inside the Chart Editor for the plot, there are a variety of parameters that can be changed to alter the appearance of the plot.
 
@@ -224,13 +224,13 @@ The default visualizations are:
 
 - **BMDS Model Counts**
 
-    ![BMDS model counts](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/bmds-model-counts.png?raw=true)
+    ![BMDS model counts](media/bmd-charts/bmds-model-counts.png?raw=true)
 - **Best BMD Vs. Best BMDL**
 
-    ![Best BMD Best BMDL](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
+    ![Best BMD Best BMDL](master/media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
 - **Best BMD Histogram**
 
-    ![Best BMD Histogram](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-histogram.png?raw=true)
+    ![Best BMD Histogram](media/bmd-charts/best-bmd-histogram.png?raw=true)
 
 Additional visualizations are available by making a selection in the `Select Graph View` dropdown list.
 
@@ -251,4 +251,4 @@ There is a filter available for every column in the BMD results table. Some part
 - **Gene ID:** Filter by gene IDs.
 - **Gene Symbols:** Filter by gene symbols.
 
-![Main BMD Results Filters Added](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-bmd-results-filters-added.png?raw=true)
+![Main BMD Results Filters Added](media/main-bmd-results-filters-added.png?raw=true)
