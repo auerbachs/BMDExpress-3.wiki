@@ -16,7 +16,7 @@ ORIOGEN is a non-parametric procedure that simultaneously identifies significant
 
 After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu. Fill in the parameters, and click, 'Start'.
 
-![Select ANOVA](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-anova.png?raw=true)
+![Select ANOVA](media/select-anova.png?raw=true)
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -36,7 +36,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-![Popup ANOVA parameters](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-anova-parameters.png?raw=true)
+![Popup ANOVA parameters](media/popup-anova-parameters.png?raw=true)
 
 ### Williams Trend Test Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -56,7 +56,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-![Popup Williams Trend Test parameters](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-williams-parameters.png?raw=true.png)
+![Popup Williams Trend Test parameters](media/popup-williams-parameters.png?raw=true.png)
 
 ### ORIOGEN Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -77,7 +77,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-![Popup ORIOGEN parameters](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-oriogen-parameters.png?raw=true)
+![Popup ORIOGEN parameters](media/popup-oriogen-parameters.png?raw=true)
 
 ### Prefilter Results
 
@@ -101,7 +101,7 @@ Results are tabulated in the results table. Output consists of:
 - **NOTEL:** <u>*N*</u>o <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Highest dose at which there was not an observed transcriptional effect for a transcript/gene.
 - **LOTEL:** <u>*L*</U>owest <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Lowest dose at which there was an observed transcriptional change a the transcript/gene.
 
-![Main ANOVA complete](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-anova-complete.png?raw=true)
+![Main ANOVA complete](master/media/main-anova-complete.png?raw=true)
 
 At the top of the main panel, there is a set of [toggles](overview-of-the-main-view.md#toggles-panel) that control various aspects of the prefilter analysis results view.
 
@@ -111,28 +111,28 @@ The default visualizations are:
 
 - **Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value***
 
-    ![MFC Log10 adjusted p-value](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/mfc--log10-adjusted-p-value.png)
+    ![MFC Log10 adjusted p-value](media/anova-charts/mfc--log10-adjusted-p-value.png)
 - **Max Fold Change Vs. *-log<sub>10</sub> Unadjusted *P*-value***
 
-    ![MFC Log10 unadjusted](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/mfc--log10-unadjusted-p-value.png)
+    ![MFC Log10 unadjusted](media/anova-charts/mfc--log10-unadjusted-p-value.png)
 
 There are more visualizations available after clicking on `Select Graph View` dropdown list:
 
 - **Unadjusted P-Value Histogram**
 
-    ![Unadjusted p-value Histogram](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/unadjusted-p-value-histogram.png)
+    ![Unadjusted p-value Histogram](media/anova-charts/unadjusted-p-value-histogram.png)
 - **Adjusted P-Value Histogram**
 
-    ![Adjusted p-value Histogram](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/adjusted-p-value-histogram.png)
+    ![Adjusted p-value Histogram](media/anova-charts/adjusted-p-value-histogram.png)
 - **Best Fold Change Histogram**
 
-    ![Max fold change Histogram](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/max-fold-change-histogram.png)
+    ![Max fold change Histogram](media/anova-charts/max-fold-change-histogram.png)
 - **Best Fold Change (Unsigned) Histogram**
 
-    ![Max fold change unsigned Histogram](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/max-fold-change-unsigned-histogram.png)
+    ![Max fold change unsigned Histogram](media/anova-charts/max-fold-change-unsigned-histogram.png)
 - **Venn Diagram**
 
-![Popup venn](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-venn.png?raw=true)
+![Popup venn](media/popup-venn.png?raw=true)
 
 ### Table and Visualization Filters
 
