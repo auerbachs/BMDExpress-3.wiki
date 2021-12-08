@@ -29,7 +29,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 - `Tools > Signaling Pathway Analysis`
 - `Tools > Defined Category Analysis`
 
-![Select FC](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/select-fc.png)
+![Select FC](media/select-fc.png)
 
 ### Functional Classification Categories
 
@@ -37,15 +37,15 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 - **Gene Ontology:** Select the class of GO category for the analysis.
 
-![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
+![Popup FC GO options](media/popup-fc-go-options.png)
 
 - **Signaling Pathways:** Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
 
-![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
+![Popup FC signaling](media/popup-fc-signaling.png)
 
 - **Defined Category Analysis:** The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
 
-![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
+![Popup FC defined category](media/popup-fc-defined-category.png)
 
    - Defined category analyses require two tab-delimited input files from the user:
 
@@ -61,7 +61,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ### Functional Classification Setup
 
-![Popup FC GO](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/popup-fc-go.png)
+![Popup FC GO](media/popup-fc-go.png)
 
 **Note:** The setup screen for a Gene Ontology Analysis is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
 
@@ -111,9 +111,9 @@ BMDExpress 2 carries with it an embedded database of chemical identifiers, with 
 
 To perform an IVIVE analysis, first tick the check box "is in vitro data" on the front tab of the Functional Classification setup. The IVIVE tab will then become enabled. Once on the IVIVE tab, type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
 
-![Popup FC ivive search](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-search.png)
+![Popup FC ivive search](media/popup-fc-ivive-search.png)
 
-![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
+![Popup FC ivive](media/popup-fc-ivive-options.png)
 
 **Order of precedence for retrieving a chemical’s properties from the embedded DB:**  
 For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not in the Sipes paper, we retrieve it from ICE 2.0 OPERA predictions table.
@@ -274,25 +274,25 @@ Default visualizations are:
 
 - **BMD Median Accumulation Plot:** A data point represents the number of gene sets (or probes in the BMD Analysis results view) that have BMD &lt;= the corresponding value on the horizontal axis. Note: Sudden y-axis jumps in the accumulation plot are indicative of multiple gene sets having the same median or mean BMD, BMDL or BMDU. Mouse over the spot at the bottom of the sudden increase to see the gene sets with the same BMD values.
 
-    ![BMD Median accumulation plot](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/bmd-median-accumulation-plot.png)
+    ![BMD Median accumulation plot](media/fc-charts/bmd-median-accumulation-plot.png)
 
 - **BMD Median Vs. BMDL Median:**
 
-    ![BMD Median vs BMDL median](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/bmd-median-vs-bmdl-median.png)
+    ![BMD Median vs BMDL median](media/fc-charts/bmd-median-vs-bmdl-median.png)
 
 Additional visualizations are available by clicking on `Select Chart View` dropdown list:
 
 - **Range Plot**
 
-    ![Box and Whisker plot](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/box-and-whisker.png)
+    ![Box and Whisker plot](media/fc-charts/box-and-whisker.png)
 
 - **Bubble Chart:** BMD Median Vs. Negative Log of Fisher’s Two-Tailed p-value. The bubble size represents percentage of genes in a gene set that pass all filters.
 
-    ![BMD Median vs log fishers two tail plot](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
+    ![BMD Median vs log fishers two tail plot](media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
 
 - **BMD and BMDL Bar Charts**
 
-    ![BMD BMDL bar charts](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/bmd-bmdl-bar-charts.png)
+    ![BMD BMDL bar charts](media/fc-charts/bmd-bmdl-bar-charts.png)
     - BMD Median
     - BMDL Median
     - BMDU Median
@@ -302,17 +302,17 @@ Additional visualizations are available by clicking on `Select Chart View` dropd
 
 - **Accumulation Charts**
 
-    ![Accumulation charts](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/accumulation-charts.png)
+    ![Accumulation charts](media/fc-charts/accumulation-charts.png)
     - BMD, BMDL, BMDU | Mean and Median
 
 - **Best Models Pie Chart**
 
-    ![Best models pie chart](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/best-models-pie-chart.png)
+    ![Best models pie chart](media/fc-charts/best-models-pie-chart.png)
     - BMDS Model Counts (unique)
 
 - **Mean Histograms**
 
-    ![Mean histograms](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/mean-histograms.png)
+    ![Mean histograms](media/fc-charts/mean-histograms.png)
     - BMD Mean Histogram
     - BMDL Mean Histogram
     - BMDU Mean Histogram
@@ -321,14 +321,14 @@ Additional visualizations are available by clicking on `Select Chart View` dropd
 
 - **Median Histograms**
 
-    ![Median histograms](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/median-histograms.png)
+    ![Median histograms](media/fc-charts/median-histograms.png)
     - BMD Median Histogram
     - BMDL Median Histogram
     - BMDU Median Histogram
 
 - **BMD vs BMDL Scatter Plots**
 
-    ![BMD BMDL Scatter Plots](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/fc-charts/bmd-bmdl-scatter-plots.png)
+    ![BMD BMDL Scatter Plots](media/fc-charts/bmd-bmdl-scatter-plots.png)
     - BMD Median Vs. BMDL Median
     - BMD Mean Vs. BMDL Mean
     - BMDU Mean Vs. BMD Mean
