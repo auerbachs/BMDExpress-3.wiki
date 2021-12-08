@@ -227,7 +227,7 @@ The default visualizations are:
     ![BMDS model counts](media/bmd-charts/bmds-model-counts.png?raw=true)
 - **Best BMD Vs. Best BMDL**
 
-    ![Best BMD Best BMDL](master/media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
+    ![Best BMD Best BMDL](media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
 - **Best BMD Histogram**
 
     ![Best BMD Histogram](media/bmd-charts/best-bmd-histogram.png?raw=true)
