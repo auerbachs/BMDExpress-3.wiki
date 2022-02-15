@@ -34,11 +34,11 @@ Basic Workflow
 
 ![BMDExpress-2 workflow image](media/workflow.png)
 
-[Before working with data, verify that necessary gene annotations are present, and up to date.](how-to-use-the-application.md#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2 GitHub site. Before importing data, annotations must be present locally.
+[Before working with data, verify that necessary gene annotations are present, and up to date.](how-to-use-the-application.md#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 3 GitHub site. Before importing data, annotations must be present locally.
 
-[Gene expression data is first imported into BMDExpress.](how-to-use-the-application.md#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt` files are supported. Data sets can be prefiltered outside of BMDExpress (i.e., features can be removed through statistical filtering), and a subset of the data can be loaded and modeled. Alternatively the data set can be loaded in its entirety and filtered within BMDExpress (see below).
+[Gene expression data is first imported into BMDExpress.](how-to-use-the-application.md#import-dose-response-data) The data must be correctly formatted as tab-delimited `.txt` files.
 
-[Gene expression dose-response data is then (optionally) processed](statistical-and-fold-change-prefiltering.md) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis.
+[Gene expression dose-response data is then (optionally) processed](statistical-and-fold-change-prefiltering.md) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis. Alternatively, data sets can be prefiltered outside of BMDExpress (i.e., genes removed according to user-defined critera), and a subset of the data loaded and modeled.
 
 [Dose response data is then fit to one of the following models](benchmark-dose-analysis.md):
 
