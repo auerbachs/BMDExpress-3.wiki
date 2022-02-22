@@ -50,7 +50,7 @@ ToxicR is an R package that utilizes the core functionality of the Benchmark Dos
 
 ToxicR, and GCurveP each produce a single output, [based on the choice of input parameters](benchmark-dose-analysis.md#benchmark-dose-data-options-(non-parametric)).
 
-In the case of BMDS modeling, the model that best describes the data, while minimizing complexity is selected for subsequent procedures. [The user can apply two approaches for paremetric model selection](benchmark-dose-analysis.md#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
+In the case of BMDS modeling, the model that best describes the data, while minimizing complexity is selected for subsequent procedures. [The user can apply two approaches for best model selection](benchmark-dose-analysis.md#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
 
 After modeling is complete (best model in the case of BMDS), [probe/probeset identifiers are mapped onto unique genes](functional-classifications.md) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
@@ -58,11 +58,11 @@ Batchwise processing of multiple data sets is available at every step of the wor
 
 [Results can then be exported](overview-of-the-main-view.md#exporting-analyses) as .csv files for additional analysis outside the scope of BMD Express.
 
-Project files from BMDExpress 3 are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, `.bmd` project files from the original BMDExpress can be imported in to the software and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file, hence, it will appear that there is missing data in the results files and probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in BMDExpress 3.
+Project files are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, `.bmd` project files from the original BMDExpress can be imported, and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file. Probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in the newer software, as annotations may have changed since the original analysis.
 
-BMDExpress 3 can analyze any continuous dose-response data. An example video on how to perform analysis on nongenomic data in BMDExpress 3 can be found [here](https://youtu.be/AhZHLbkLAuA).
+BMDExpress can analyze any continuous dose-response data. An example video on how to perform analysis on nongenomic data can be found [here](https://youtu.be/AhZHLbkLAuA).
 
-Finally, [IVIVE](functional-classifications#IVIVE) is an adjunct functionality provided with BMDExpress 3 as a convience for additional post-processing of *in vitro* transcriptomic data.
+Finally, [IVIVE](functional-classifications#IVIVE) is an adjunct functionality provided with BMDExpress as a convenience for additional post-processing of *in vitro* transcriptomic data.
 
 Tutorial Videos
 ---------------
