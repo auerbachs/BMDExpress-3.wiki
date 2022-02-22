@@ -40,16 +40,11 @@ Basic Workflow
 
 [Gene expression dose-response data is then (optionally) processed](statistical-and-fold-change-prefiltering.md) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis. Alternatively, data sets can be prefiltered outside of BMDExpress (i.e., genes removed according to user-defined critera), and a subset of the data loaded and modeled.
 
-[Dose response data is then fit to one of the following models](benchmark-dose-analysis.md):
+[Dose response data is then fit using one of three modeling methods](benchmark-dose-analysis.md):
 
-- parametric
-  - Power
-  - Linear
-  - Polynomial 2-4
-  - Hill
-  - Exponential 2-5
-- non-parametric
-  - gCurveP
+- ToxicR Model Averaging
+- Sciome GCurveP (non-parametric)
+- EPA BMDS
 
 In the case of parametric modeling, the model that best describes the data without having too much complexity is selected for subsequent procedures. [The user can apply two approaches for paremetric model selection](benchmark-dose-analysis.md#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
 
