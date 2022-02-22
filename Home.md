@@ -44,13 +44,15 @@ Basic Workflow
 
 - ToxicR Model Averaging (introduced in version 3)
 - Sciome GCurveP (non-parametric)
-- EPA BMDS (depracated)
+- EPA BMDS (deprecated)
 
 ToxicR is an R package that utilizes the core functionality of the Benchmark Dose Software from US EPA (BMDS 3.2), together with BMDExpress 3, developed by the NIEHS (National Toxicology Program; NTP). It provides [model averaging through a Bayesean approach](files/MA.pdf).
 
+GCurveP produces a single output, [based on the choice of input parameters](benchmark-dose-analysis.md#benchmark-dose-data-options-(non-parametric)).
+
 In the case of parametric modeling, the model that best describes the data without having too much complexity is selected for subsequent procedures. [The user can apply two approaches for paremetric model selection](benchmark-dose-analysis.md#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
 
-Non-parametric gCurveP produces a single output, [based on the choice of input parameters](benchmark-dose-analysis.md#benchmark-dose-data-options-(non-parametric)).
+Non-parametric 
 
 After modeling is complete (best model in the case of parametric), [probe/probeset identifiers are mapped onto unique genes](functional-classifications.md) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
