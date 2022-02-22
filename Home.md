@@ -42,9 +42,11 @@ Basic Workflow
 
 [Dose response data is then fit using one of three modeling methods](benchmark-dose-analysis.md):
 
-- ToxicR Model Averaging
+- ToxicR Model Averaging (introduced in version 3)
 - Sciome GCurveP (non-parametric)
-- EPA BMDS
+- EPA BMDS (depracated)
+
+ToxicR is an R package that utilizes the core functionality of the Benchmark Dose Software from US EPA (BMDS 3.2), together with BMDExpress 3, developed by the NIEHS (National Toxicology Program; NTP). It provides [model averaging through a Bayesean approach](files/MA.pdf).
 
 In the case of parametric modeling, the model that best describes the data without having too much complexity is selected for subsequent procedures. [The user can apply two approaches for paremetric model selection](benchmark-dose-analysis.md#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
 
