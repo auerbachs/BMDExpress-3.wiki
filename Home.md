@@ -19,20 +19,20 @@ Non-parametric: Sciome GCurveP
 
 Examples:
 
-[Example BMDExpress 2 expression data files](files/example%20data%20files.zip)
+[Example BMDExpress expression data files](files/example%20data.zip)
 
 **Note:** Compressed zip file that contains 3 expression data files. User will need to unzip before using.
 
-[Example BMDExpress 2 project file (.bm2)](files/Example%20Data%20version%202.2.zip)
+[Example BMDExpress project file (.bm2)](files/Example%20bm2.zip)
 
-**Note:** Compressed zip file that contains the .bm2 file used in the [tutorial videos](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). User will need to unzip the file before loading into BMDExpress 2.
+**Note:** Compressed zip file that contains the .bm2 file used in the [tutorial videos](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). User will need to unzip the file before loading into BMDExpress.
 
 Basic Workflow
 --------------
 
 [Quickstart Video](https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-![BMDExpress-2 workflow image](media/workflow.png)
+![BMDExpress workflow image](media/workflow.png)
 
 [Before working with data, verify that necessary gene annotations are present, and up to date.](how-to-use-the-application.md#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 3 GitHub site. Before importing data, annotations must be present locally.
 
