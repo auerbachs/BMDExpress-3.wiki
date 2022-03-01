@@ -1,6 +1,6 @@
 Introduction
 ============
-
+![BMDExpress workflow image](media/workflow.png)
 [Download BMDExpress 3 Software](https://github.com/auerbachs/BMDExpress-3/releases)
 
 [New Features in BMDExpress 3](https://youtu.be/0TrTMHz0OOY)
