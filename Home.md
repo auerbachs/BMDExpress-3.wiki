@@ -1,5 +1,6 @@
 Introduction
 ============
+![About](media/about.png)
 ![Splash](media/splash_credits.png)
 
 [Download BMDExpress 3 Software](https://github.com/auerbachs/BMDExpress-3/releases)
