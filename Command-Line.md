@@ -39,20 +39,20 @@ The next section is the ``bmdsConfigs`` which outlines the details for the BMDAn
 
 The last section is the ``categoryAnalysisConfigs`` which is used to define any category analyses you would like to compute on any previously generated BMD Analysis. There is a choice between three different category analysis types which are ``defined``, ``go``, and ``pathway``. Each instance of this section will take a specified BMD Analysis and generate a single Functional Classification output in the bm2 file.
 
- The full list of fields for each section can be found below:
+The full list of fields for each section can be found below:
 
 (* indicate required fields)
 * ``bm2FileName`` - The file name of the bm2 file that will be outputted
 * ``jsonExportFileName`` - The file name of the json export file
 * ``overwrite`` - Choice between (``true`` | ``false``)
-* ``basePath`` – override the default base path for storing meta data and annotation files for bmdexpress2. The default location is in the user home directory under "bmdexpress2."  This option allows localization of file input/output for running many instances of the application in massive parallel on many compute nodes.
+* ``basePath`` – override the default base path for storing meta data and annotation files for bmdexpress3. The default location is in the user home directory under "bmdexpress3."  This option allows localization of file input/output for running many instances of the application in massive parallel on many compute nodes.
 * ``expressionDataConfigs``
   * ``inputFileName``* - The file or directory with files to import
   * ``outputName`` - If not specified, the imported filename will be used
   * ``platform``* - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#supported-microarrays))
   * ``logTransformation``* - Choice between (``NONE`` | ``BASE2`` | ``BASE10`` | ``NATURAL``)
 * ``preFilterConfigs``
-  * ``@type``* - Choice between (``anova`` | ``williams`` | ``oriogen``)
+  * ``@type``* - Choice between (``anova`` | ``williams`` | ``oriogen`` | ``curvefit``)
   * ``inputName`` - If not specified, runs filter on all expression data sets
   * ``outputName`` - If not specified, assigns a default name
   * ``pValueCutoff``* - Numeric value between 0 - 1
@@ -70,10 +70,15 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``initialBootstraps``* - Integer value [Only for Oriogen]
   * ``maxBootstraps``* - Integer value [Only for Oriogen]
   * ``s0Adjustment``* - Numeric value [Only for Oriogen]
+  * ``modelConfigs``* - BMDS models to use [Only for CurveFit]
+    * ``@type``* - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
+    * ``expModel``* - Choice between (``3`` | ``5``) [Only for exponential]
+    * ``degree``* - Choice between (``1``) [Only for poly, only linear supported]
+  * ``constantVariance``* - Choice between (``true`` | ``false``) [Only for CurveFit]
 * ``bmdsConfigs``
   * ``modelConfigs``*
     * ``@type``* - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
-    * ``expModel``* - Choice between (``2`` | ``3`` | ``4`` | ``5``) [Only for exponential]
+    * ``expModel``* - Choice between ( ``3`` | ``5``) [Only for exponential] 
     * ``degree``* - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
   * ``bmdsBestModelSelection``*
     * ``bestPolyTest``* - Choice between (``1`` | ``2``)
@@ -93,16 +98,24 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
       * ``5`` - Select Next Best Model with P-Value > 0.05
     * ``modifyFlaggedHillWtihFractionMinBMD``* - Numeric value
   * ``bmdsInputConfig``*
-    * ``maxIterations``* - Integer value
-    * ``confidenceLevel``* - Numeric value
-    * ``constantVariance`` - Choice between (``true`` | ``false``)
-    * ``restrictPower`` - Choice between (``true`` | ``false``)
+    * ``constantVariance``* - Choice between (``true`` | ``false``)
     * ``bmrFactor``* - Numeric value
-  * ``inputCategory``* - Choice between (``anova`` | ``williams`` | ``oriogen`` | ``expression``)
+    * ``bmdUBmdLEstimationMethod`` Choice between (``1`` | ``2``) [1 for Profile Likelihood; 2 for Wald, Ewald Method] (Default = 1)
+  * ``inputCategory``* - Choice between (``curvefit`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
-  * ``killTime`` – number of seconds to allow models to run before destroying them. (default 600)
-  * ``tmpFolder`` – override the temp folder used to read and write bmds model files.  The specified folder also needs to allow execution of programs because it will also store a copy of the model executables.  This option helps when running massive parallel instances of the software and greatly reduces file input/output to a home directory.
+  * ``numberOfThreads``* - Integer value
+* ``maConfigs``
+  * ``method``* - Choice between (``1`` | ``2``) [1 for laplace; 2 for MCMC] (Default 1)
+  * ``modelConfigs``*
+    * ``@type``* - Choice between (``power`` | ``exp`` | ``hill``)
+    * ``expModel``* - Choice between ( ``3`` | ``5``) [Only for exponential] 
+  * ``bmdsInputConfig``*
+    * ``constantVariance``* - Choice between (``true`` | ``false``) 
+    * ``bmrFactor``* - Numeric value
+  * ``inputCategory``* - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
+  * ``inputName`` - If not specified, runs all “inputCategory” datasets
+  * ``outputName`` - If not specified, outputs default name
   * ``numberOfThreads``* - Integer value
 * ``categoryAnalysisConfigs``
   * ``@type``* - Choice between (``gene`` | ``defined`` | ``go`` | ``pathway``)
@@ -124,6 +137,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``deduplicateGeneSets`` - Choice between (``true`` | ``false``)
   * ``goCategory``* - Choice between (``universal`` | ``biological_process`` | ``molecular_function`` | ``cellular components``) [Only for GO]
   * ``signalingPathway``* - Choice between (``REACTOME`` | ``BIOPLANET``) [Only for pathway]
+
 
 
 
