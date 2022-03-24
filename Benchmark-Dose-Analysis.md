@@ -81,7 +81,7 @@ Model Equations for continuous models implemented in BMDExpress 3 are shown belo
 
 ### Parameters
 
-Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
+Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS and also found in ToxicR. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
 
 - **BMR Type:** Standard deviation or relative deviation.
 - **Variance:** Choose whether constant or non-constant variance is used in the modeling.
