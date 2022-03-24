@@ -4,9 +4,11 @@ Benchmark Dose Analysis
 Introduction
 ------------
 
-Benchmark dose analysis consists of fitting dose-response data to a collection of parameterized equations (models), followed by choosing the model that best describes the data while minimizing complexity (i.e., the best fit model). Alternatively, non-parametric (GCurveP) modelling may be performed.
+Benchmark dose analysis consists of fitting dose-response data to a collection of parameterized equations (models), followed by averaging over those models to find the BMD, or choosing the model that best describes the data while minimizing complexity (i.e., the best fit model). Alternatively, non-parametric (GCurveP) modelling may be performed.
 
-To perform BMD computations, select complete or filtered data set(s) from the *Data Selection Area*, and click `Tools > Benchmark Dose Analysis`. Then choose either `EPA BMDS Models (Parametric)`, or `Sciome GCurveP (Non-parametric)`.
+To perform BMD computations, select complete or filtered data set(s) from the *Data Selection Area*, and click `Tools > Benchmark Dose Analysis`. Then choose either `EPA BMDS Models`, `ToxicR Model Averaging`, or `Sciome GCurveP (Non-parametric)`.
+
+![Menu BMD](media/select-bmd.png)
 
 [Video describing Benchmark Dose Analysis setup](https://www.youtube.com/watch?v=Ke-Bri5b2Rc&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=8)
 
@@ -16,13 +18,45 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 
 ### **IMPORTANT:**
 
-BMDExpress 2 is available for Windows, Mac and Linux operating systems, however BMD results may be slightly different across these operating systems due the floating point calculations employed by the BMDS model executables that are used in BMDExpress. The model executables were originally intended to run on Windows operating systems and are therefore only validated in Windows. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
+BMDExpress 3 is available for Windows, Mac and Linux operating systems, however BMD results may vary to a small extent across these operating systems due floating point calculations having some variability across code compiled for different platforms. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
+
+### Benchmark Dose Data Options (ToxicR model averaging)
+
+![Popup BMD](media/popup-bmd-toxicr.png)
+
+### Data Options
+
+Lists expression data and any pre-filtering in the current workflow.
+
+### Method
+
+- **ToxicR MAP/Laplace Bayesian MA:** Matt text goes here
+- **ToxicR MCMC Bayesian MA:** More Matt text goes here
+
+### Continuous Models
+
+Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models available is automatically determined by the unique number of doses comprising the dose-response data. Any single model or combination of models may be chosen.
+
+Model Equations for continuous models implemented in ToxicR (BMDS 3) are shown below, and described in greater depth in the [NIEHS White Paper](files/MA.pdf). For all equations, µ is the mean response predicted by the model.
+
+- **Hill model:**   `μ(dose)=γ+  (v dose^n)/(k^n+ dose^n )`
+- **Power model:** `μ(dose)=γ+ β  dose^δ where 0 < γ < 1, β ≥ 0, and 18 ≥ δ > 0`.
+- **Exponential 3:**   `μ(dose)=a*exp⁡(sign* (b*dose)^d)`
+- **Exponential 5:**   `μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))`
+
+### Parameters
+
+Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
+ 
+- **Variance:** Choose whether to use constant or non-constant variance in the modeling. 
+- **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. The recommended default BMR factor is 1 (equivalent to 1 standard deviation), consistent with EPA recommendations for continuous data. 
+- **BMDU/L Estimation Method:** More Matt text goes here.
 
 ### Benchmark Dose Data Options (BMDS/EPA parametric curve fitting)
 
 ![Popup BMD](media/popup-bmd.png)
 
-#### Data Options
+### Data Options
 
 Lists expression data and any pre-filtering in the current workflow.
 
@@ -30,41 +64,29 @@ Lists expression data and any pre-filtering in the current workflow.
 
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models available is automatically determined by the unique number of doses comprising the dose-response data. Any single model or combination of models may be chosen.
 
-Model Equations for continuous models implemented in BMDExpress 2.0 are shown below, and described in greater depth in the [BMDS User Manual](https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). For all equations, µ is the mean response predicted by the model.
+Model Equations for continuous models implemented in BMDExpress 3 are shown below, and described in greater depth in the [EPA BMDS 3 User Information site](https://www.epa.gov/bmds/list-benchmark-dose-models). For all equations, µ is the mean response predicted by the model.
 
-- **Polynomial model:** `μ(dose)=β_0+β_(1 )  dose+ β_(2 )  dose^2+ ⋯  + β_(n )  dose^n` where n is the degree of the polynomial.
+- **Hill model:**   `μ(dose)=γ+  (v dose^n)/(k^n+ dose^n )`
+- **Power model:** `μ(dose)=γ+ β  dose^δ where 0 < γ < 1, β ≥ 0, and 18 ≥ δ > 0`.
+- **Exponential 3:**   `μ(dose)=a*exp⁡(sign* (b*dose)^d)`
+- **Exponential 5:**   `μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))`
+- **Poly N model:** `μ(dose)=β_0+β_(1) dose+ β_(2) dose^2+ ⋯ + β_(N) dose^N` where N is the degree of the polynomial.
+- **Linear model:** The linear model is a special case of the polynomial model with N fixed at 1.
 
-- **Linear model:** The linear model is a special case of the polynomial model with n fixed at 1.
-
-- **Power model:** `μ(dose)=γ+ β  dose^δ` where 0 < γ < 1, β ≥ 0, and 18 ≥ δ > 0.
-
-- **Hill model:**   μ(dose)=γ+  (v dose^n)/(k^n+ dose^n )
-
-- **Exponential 2:**   μ(dose)=a*exp⁡(sign* b*dose)
-
-- **Exponential 3:**   μ(dose)=a*exp⁡(sign* (b*dose)^d)
-
-- **Exponential 4:**   μ(dose)=a*(c-(c-1)*exp⁡(-1* b*dose))
-
-- **Exponential 5:**   μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
-
-**Note:** For the the exponential 2 and 3 models, "sign" is the adverse direction
+**Note:** For the the exponential models, "sign" is the adverse direction
 
 **Note2:** Exponential models are intolerant of negative data values, hence if the user plans to use the models data must be normalized accordingly.
 
 **Note3:** Exponential and Power models require atleast 2 biological replicates at each dose level in order to be fit to the data. Other models (Hill and polynomial models) will run when there is only one replicate at each dose level.
 
-#### Parameters
+### Parameters
 
 Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
 
-- **Maximum Iterations:** A convergence criterion for the model.
-- **Confidence Level:** The statistical lower confidence limit applied to the BMD estimated by the model. The resultant lower bound on the BMD is the benchmark dose lower confidence limit (BMDL). 
-- **Constant Variance:** When selected an assumption of constant variance is used in the modeling.
-- **BMR Type:** Standard deviation or relative deviation. 
+- **BMR Type:** Standard deviation or relative deviation.
+- **Variance:** Choose whether constant or non-constant variance is used in the modeling.
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. The recommended default BMR factor is 1 (equivalent to 1 standard deviation), consistent with EPA recommendations for continuous data. 
-- **Restrict Power:** The parameter “Restrict Power” is only applied to Power model. It allows the user to restrict the power parameter to be >= 1. The default setting is restricting the power to >= 1.
-    - **Note:** For all exponential models and the Hill model power is restricted to be >= 1. For the linear and poly models power is a fixed value defined by the degree of the polynomial.
+- **BMDU/L Estimation Method:** More Matt text.
 
 #### Model Selection
 
@@ -72,23 +94,19 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
 - **Best Poly Model Test:**
     - *Nested Chi Square:* A nested likelihood ratio test is used to select among the linear and polynomial (2° polynomial, 3° polynomial, etc.) models followed by an Akaike information criterion (AIC) comparison (i.e., the model with the lowest AIC is selected) among the best nested model, the Hill model and the power model.
     - *Lowest AIC:* A completely AIC-based selection process is performed.
-- ***P*-Value Cutoff:** Statistical threshold for the Nested Chi Square test when selecting the best linear/poly model
-
-- **Flag Hill Model with ‘k’ Parameter &lt; :** If the Hill model is selected as one of the models to fit the data, flag a Hill model if its ‘k’ parameter is smaller than the lowest positive dose, or a fraction (1/2, or 1/3) of the lowest positive dose. This option is included since the Hill model can provide unrealistic BMD and BMDL values for certain dose response curves even when it provides the lowest AIC value. For flagged Hill models, there are multiple options when selecting the best model:
+- **P-Value Cutoff:** Statistical threshold for the Nested Chi Square test when selecting the best linear/poly model
+- **Flag Hill Model with ‘k’ Parameter &lt; :** If the Hill model is selected as one of the models to fit the data, flag a Hill model if its ‘k’ parameter is smaller than the lowest positive dose, or a fraction (1/2, or 1/3) of the lowest positive dose. This option is included since the Hill model can provide unrealistic BMD and BMDL values for certain dose response curves even when it provides the lowest AIC value.
+- **Best Model Selection with Flagged Hill Model:** For flagged Hill models, there are multiple options when selecting the best model:
     - *Include Flagged Hill Models:* There is no additional condition applied when selecting the best model.
     - *Exclude Flagged Hill from Best Models:* The flagged Hill model will not be considered when selecting the best model.
     - *Exclude All Hill from Best Models*: All Hill models, either flagged or not, will not be considered when selecting the best model.
     - *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based on a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model. Note: With this option the user will need to enter a value in the "Modify BMD of flagged Hill as Best Models with Fraction of Minimum BMD". The default value for this parameter is 0.5. Warning: we do not recommend doing this if the object is to identify individual feature or gene BMD values because this can provide an inaccurate estimate of potency. 
     - *Select Next Best Model with P-Value &gt; 0.05*: The next best model will be selected that meets both the minimum AIC value and a goodness-of-fit p-Value &gt; 0.05. If another model can not be identified to replace the flagged Hill model a BMD, BMDL and BMDU value is assigned to the probe that equals 0.5*the lowest BMD, BMDL and BMDU of the best models after excluding the flagged Hill models. 
 
-#### Multiple Threads
+### Multiple Threads
 
-- **Warning:** Before selecting the settings in this section the user will want to perform testing to determine the optimal parameter setting to ensure complete model execution. To start the optimization process it is suggested that the user set their threads to no more than 4 times the number of cores available and set the model execution time out to 600 seconds. In windows the number of cores can be found in the "Task Manager" under the "Performance" tab. Once the Benchmark Dose modeling is finished the user will want to check th results table to determine if all models for all features executed to completion (i.e., a "true" value is shown in the "<_model name_> Execution" column). For details see the tutorial video on [Threads and Model Execution Timeout](https://youtu.be/Oualq0CKgY8).
-
-- **Number of threads:** This option allows the user to perform multiple model fit computations in parallel by utilizing multiple CPU cores. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies. Try different values to optimize in your particular situation. Open a processor monitoring utility, and observe processor utilization. Typically, utilization of >80% can be achieved when setting the number of threads to be several to 10-fold greater than the number of processor cores. The default recommendation for the number of threads is 4 times the number of cores that are available, assuming that the user is employing the recommended 600 second model time out (see **Model Execution Timeout**). The recommendation is less than this if the user plans to carry out additional computational tasks while modeling is being performed.
+- **Number of threads:** This option allows the user to perform multiple model fit computations in parallel by utilizing multiple CPU cores. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies. Try different values to optimize in your particular situation. Open a processor monitoring utility, and observe processor utilization. Typically, utilization of >80% can be achieved when setting the number of threads to be several to 10-fold greater than the number of processor cores. The default recommendation for the number of threads is 4 times the number of cores that are available. The recommendation is less than this if the user plans to carry out additional computational tasks while modeling is being performed.
     - *N.B. increasing processor utilization by BMDExpress will hinder interactive responsiveness.*
-
-- **Model Execution Timeout (secs):** This option determines how long a model is run on an individual probe. Default setting is 600 seconds. The default should be adequate to fit all models without the model timing out before its finished. Notations are added to the results table in Benchmark Dose Analyses under the column heading "<_Model Name_> Execution Complete". A "True" value indicates the model execution was complete. **Note:** The user has the option of typing in their own value (i.e., using a value not in the drop down) for model time out.
 
 After selecting and checking the appropriate data, models, parameters, and other options, click `Start`. Computation may take minutes to hours depending on the total number of probe set identifiers and data sets submitted for analysis, the number of models to fit, and your computer’s performance characteristics.
 
@@ -97,7 +115,7 @@ Statistical outliers in the dose-response data can result in a non-monatonic cur
 
 ![Popup BMD GCurveP](media/popup-gcurvep-parameters.png?raw=true)
 
-#### Data Options
+### Data Options
 
 Lists expression data and any pre-filtering in the current workflow.
 
@@ -155,7 +173,7 @@ In the case of GCurveP, there are columns similar to the BMDS models, plus GCurv
 - **fitValue:** fraction of original signal preserved after GCurveP treatment
 - **Excecution Complete:** true or false; indicates whether computation completed under the selected initial conditions
 
-#### Curve Viewer
+### Curve Viewer
 
 Each probeset ID is a hyperlink to a separate window that displays a plot of the corresponding dose response behavior and model fit curves.
 
