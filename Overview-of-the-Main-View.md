@@ -97,7 +97,7 @@ Visualizations Panel
 Filters Panel
 -------------
 
-Allows the user to select and apply specific data filters. The options available in the filters panel differ based on the selected analysis type/result (i.e. [One-way ANOVA](One-way-ANOVA), [Williams](Williams-Trend-Test), [Oriogen](Oriogen), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md)).
+Allows the user to select and apply specific data filters. The options available in the filters panel differ based on the selected analysis type/result (i.e. One-way ANOVA, Williams, Oriogen, Benchmark Dose Analysis, and Functional Classification).
 
 Filters update the data viewed in the charts and results table section as soon as they are entered. There is no need to click an *apply* button to render any changes to the filters. You do need to make sure that the `Apply Filter` checkbox is ticked in the [toggles](#toggles-panel) section though.
 
