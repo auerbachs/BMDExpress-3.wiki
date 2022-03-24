@@ -106,8 +106,6 @@ It is possible to save the filter settings by first selecting and parameterizing
 Results Table
 -------------
 
-`TODO: Update these links and this section`
-
 The columns of the results table differ based on the current analysis.
 
 - [Pre-filter Results](Statistical-and-fold-change-prefiltering#Prefilter-results)
@@ -118,8 +116,6 @@ Columns can be sorted by left-clicking on headers. Column widths may be resized,
 
 Charts
 ------
-
-`TODO: Update these links and this section`
 
 The central panel containing all visualizations for selected analyses.
 
