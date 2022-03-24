@@ -89,11 +89,11 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
     - **Correlation cutoff for conflicting features:** Genes with probe sets or probes not matching the minimum correlation cutoff are identified in the output.
 
-### In Vitro In Vivo Extrapolation (IVIVE)
+### In Vitro In Vivo Extrapolation (IVIVE)/ Reverse Toxicokinetics
 
 [Video demonstrating how to perform IVIVE analysis](https://youtu.be/0TrTMHz0OOY)
 
-The IVIVE feature provides a conversion of the user’s in vitro concentration data to an oral daily dose equivalent. The oral daily dose equivalent allows for the direct comparison of in vitro experimental data to in vivo exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
+The IVIVE feature provides a conversion of the user’s in vitro concentration data (or what can be thought of as blood levels) to an oral daily dose equivalent (or what can be thought of as an external dose). The oral daily dose equivalent allows for the direct comparison of in vitro experimental data to in vivo exposures (i.e. external dose levels) of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 3 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
 
 The [HTTK R-package contains many options](https://www.jstatsoft.org/article/view/v079i04) to estimate equivalent doses. Within BMDExpress, the IVIVE oral equivalent doses are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) and the 3 compartment steady-state model. This model estimates the constant administered oral equivalent dose per day that would lead to blood level equivalent to benchmark dose estimated for a pathway or gene from the in vitro data. Important general HTTK model assumptions include: 100% bioavailability, and chemical leaves the body either by passive glomerular filtration or metabolism (changed into a metabolite). Default values for input parameters are used, with the exception of those provided by the user:
 - **MW:** molecular weight (g/mol)
