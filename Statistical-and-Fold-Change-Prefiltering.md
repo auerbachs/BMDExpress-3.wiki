@@ -25,7 +25,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 ### Curve Fit Prefilter Options
 - **Expression Data:** Choose data to be filtered.
 - **Hill, Power, Exp 3, Exp 5, Power:** Tick boxes of desired models to fit.
-- **BMR Factor, Variance:** Choose modeling parameters.
+- **BMR Factor, Variance:** Choose modeling parameters. For BMR, we recommend 2 or higher. The higher the BMR, the lower the false discovery.
 - **Fold Change :** Optionally choose a fold change cutoff to remove probes prior to curve fitting.
 #### NOTEL/LOTEL Determination
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
