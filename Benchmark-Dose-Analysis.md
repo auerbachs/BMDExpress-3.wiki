@@ -20,7 +20,7 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 
 BMDExpress 3 is available for Windows, Mac and Linux operating systems, however BMD results may vary to a small extent across these operating systems due floating point calculations having some variability across code compiled for different platforms. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
 
-### Benchmark Dose Data Options (ToxicR model averaging)
+### Benchmark Dose Data Options (ToxicR model averaging (MA))
 
 ![Popup BMD](media/popup-bmd-toxicr.png)
 
