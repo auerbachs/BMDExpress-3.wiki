@@ -8,7 +8,7 @@ Introduction
 
 The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. Curve Fit, ANOVA, Williams trend [4], ORIOGEN (Order Restricted Inference for Ordered Gene Expression) [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. **Note:** The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
 
-**Curve Fit** prefiltering works by running the ToxicR (EPA BMDS v3) curve fitting process in combination with the Wald method for confidence interval estimation to accelerate the modeling process. The models that are run are selected by the user along with a BMR threshold (recommended threshold of 2 or higher), and a max fold change cutoff. For each probe a best model is select based on the lowest AIC. If the best model yields a BMD below the highest dose used in the study then a probe is considered dose-responsive, and is reported in the results. Note that BMD/BMDL ratios and global goodness of fit p-value are not included as criteria for reporting probe as dose responsive.
+**Curve Fit** prefiltering works by running the ToxicR (EPA BMDS v3) curve fitting process in combination with the Wald method for confidence interval estimation to accelerate the modeling process. The models that are run are selected by the user along with a BMR threshold (recommended threshold of 2 or higher), and a max fold change cutoff. For each probe a best model is select by first identifying and the models with convergent BMD, BMDL, and BMDU values and then selectin amongst those based on the lowest AIC. If the best model yields a BMD below the highest dose used in the study then a probe is considered dose-responsive, and is reported in the results. Note that BMD/BMDL ratios and global goodness of fit p-value are not included as criteria for reporting probe as dose responsive.
 
 The **ANOVA** test is a test of the null hypothesis that the responses at the different doses are all the same. The alternative hypothesis for ANOVA is that the responses are not all the same, with no restriction on the direction of change of the responses.
 
@@ -25,7 +25,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 ### Curve Fit Prefilter Options
 - **Expression Data:** Choose data to be filtered.
 - **Hill, Power, Exp 3, Exp 5, Power:** Tick boxes of desired models to fit.
-- **BMR Factor, Variance:** Choose modeling parameters.
+- **BMR Factor, Variance:** Choose modeling parameters. For BMR, we recommend 2 or higher. The higher the BMR, the lower the false discovery.
 - **Fold Change :** Optionally choose a fold change cutoff to remove probes prior to curve fitting.
 #### NOTEL/LOTEL Determination
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test

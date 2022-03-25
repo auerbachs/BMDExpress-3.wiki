@@ -20,7 +20,7 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 
 BMDExpress 3 is available for Windows, Mac and Linux operating systems, however BMD results may vary to a small extent across these operating systems due floating point calculations having some variability across code compiled for different platforms. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
 
-### Benchmark Dose Data Options (ToxicR model averaging)
+### Benchmark Dose Data Options (ToxicR model averaging (MA))
 
 ![Popup BMD](media/popup-bmd-toxicr.png)
 
@@ -81,7 +81,7 @@ Model Equations for continuous models implemented in BMDExpress 3 are shown belo
 
 ### Parameters
 
-Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
+Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS and also found in ToxicR. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
 
 - **BMR Type:** Standard deviation or relative deviation.
 - **Variance:** Choose whether constant or non-constant variance is used in the modeling.
