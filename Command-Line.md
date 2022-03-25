@@ -47,84 +47,86 @@ The full list of fields for each section can be found below:
 * ``overwrite`` - Choice between (``true`` | ``false``)
 * ``basePath`` – override the default base path for storing meta data and annotation files for bmdexpress3. The default location is in the user home directory under "bmdexpress3."  This option allows localization of file input/output for running many instances of the application in massive parallel on many compute nodes.
 * ``expressionDataConfigs``
-  * ``inputFileName``* - The file or directory with files to import
+  * ``inputFileName`` - The file or directory with files to import
   * ``outputName`` - If not specified, the imported filename will be used
-  * ``platform``* - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#supported-microarrays))
+  * ``platform`` - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#supported-microarrays))
   * ``logTransformation``* - Choice between (``NONE`` | ``BASE2`` | ``BASE10`` | ``NATURAL``)
 * ``preFilterConfigs``
-  * ``@type``* - Choice between (``anova`` | ``williams`` | ``oriogen`` | ``curvefit``)
+  * ``@type`` - Choice between (``anova`` | ``williams`` | ``oriogen`` | ``curvefit``)
   * ``inputName`` - If not specified, runs filter on all expression data sets
   * ``outputName`` - If not specified, assigns a default name
-  * ``pValueCutoff``* - Numeric value between 0 - 1
-  * ``useMultipleTestingCorrection``* - Choice between (``true`` | ``false``)
-  * ``filterOutControlGenes``* - Choice between (``true`` | ``false``)
-  * ``useFoldChange``* - Choice between (``true`` | ``false``)
-  * ``foldChange``* - Numeric value
+  * ``pValueCutoff`` - Numeric value between 0 - 1
+  * ``useMultipleTestingCorrection`` - Choice between (``true`` | ``false``)
+  * ``filterOutControlGenes`* - Choice between (``true`` | ``false``)
+  * ``useFoldChange`` - Choice between (``true`` | ``false``)
+  * ``foldChange`` - Numeric value
   * ``foldChangeLotel`` - Numeric value
   * ``pValueLotel`` - Numeric value
   * ``lotelTest`` - Choice between (``1`` | ``2``)
       * ``1`` - Dunnett's Test
       * ``2`` - T-Test
   * ``numberOfThreads`` - Numeric value
-  * ``numberOfPermutations``* - Integer value [Only for Williams]
-  * ``initialBootstraps``* - Integer value [Only for Oriogen]
-  * ``maxBootstraps``* - Integer value [Only for Oriogen]
-  * ``s0Adjustment``* - Numeric value [Only for Oriogen]
-  * ``modelConfigs``* - BMDS models to use [Only for CurveFit]
-    * ``@type``* - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
-    * ``expModel``* - Choice between (``3`` | ``5``) [Only for exponential]
-    * ``degree``* - Choice between (``1``) [Only for poly, only linear supported]
-  * ``constantVariance``* - Choice between (``true`` | ``false``) [Only for CurveFit]
+  * ``numberOfPermutations`` - Integer value [Only for Williams]
+  * ``initialBootstraps`` - Integer value [Only for Oriogen]
+  * ``maxBootstraps`` - Integer value [Only for Oriogen]
+  * ``s0Adjustment`` - Numeric value [Only for Oriogen]
+
+
+  * ``modelConfigs`` - BMDS models to use [Only for CurveFit]
+    * ``@type`` - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
+    * ``expModel`` - Choice between (``3`` | ``5``) [Only for exponential]
+    * ``degree`` - Choice between (``1``) [Only for poly, only linear supported]
+  * ``constantVariance`` - Choice between (``true`` | ``false``) [Only for CurveFit]
 * ``bmdsConfigs``
-  * ``modelConfigs``*
-    * ``@type``* - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
-    * ``expModel``* - Choice between ( ``3`` | ``5``) [Only for exponential] 
-    * ``degree``* - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
-  * ``bmdsBestModelSelection``*
-    * ``bestPolyTest``* - Choice between (``1`` | ``2``)
+  * ``modelConfigs``
+    * ``@type`` - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
+    * ``expModel`` - Choice between ( ``3`` | ``5``) [Only for exponential] 
+    * ``degree`` - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
+  * ``bmdsBestModelSelection``
+    * ``bestPolyTest`` - Choice between (``1`` | ``2``)
       * ``1`` - Nested Chi Square
       * ``2`` - Lowest AIC
-    * ``pValueCutOff``* - Numeric value
-    * ``flagHillWithKParameter``* - Choice between (``true`` | ``false``)
-    * ``kParameterValue``* - Choice between (``1`` | ``2`` | ``3``)
+    * ``pValueCutOff`` - Numeric value
+    * ``flagHillWithKParameter`` - Choice between (``true`` | ``false``)
+    * ``kParameterValue`` - Choice between (``1`` | ``2`` | ``3``)
       * ``1`` - Lowest Positive Dose
       * ``2`` - 1/2 of Lowest Positive Dose
       * ``3`` - 1/3 of Lowest Positive Dose
-    * ``bestModelSelectionWithFlaggedHill``* - Choice between (``1`` | ``2`` | ``3`` | ``4`` | ``5``)
+    * ``bestModelSelectionWithFlaggedHill`` - Choice between (``1`` | ``2`` | ``3`` | ``4`` | ``5``)
       * ``1`` - Include Flagged Hill
       * ``2`` - Exclude Flagged Hill from Best Models
       * ``3`` - Exclude All Hill from Best Models 
       * ``4`` - Modify BMD if Flagged Hill as Best Model
       * ``5`` - Select Next Best Model with P-Value > 0.05
-    * ``modifyFlaggedHillWtihFractionMinBMD``* - Numeric value
-  * ``bmdsInputConfig``*
-    * ``constantVariance``* - Choice between (``true`` | ``false``)
-    * ``bmrFactor``* - Numeric value
+    * ``modifyFlaggedHillWtihFractionMinBMD`` - Numeric value
+  * ``bmdsInputConfig``
+    * ``constantVariance`` - Choice between (``true`` | ``false``)
+    * ``bmrFactor`` - Numeric value
     * ``bmdUBmdLEstimationMethod`` Choice between (``1`` | ``2``) [1 for Profile Likelihood; 2 for Wald, Ewald Method] (Default = 1)
-  * ``inputCategory``* - Choice between (``curvefit`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
+  * ``inputCategory`` - Choice between (``curvefit`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
-  * ``numberOfThreads``* - Integer value
+  * ``numberOfThreads`` - Integer value
 * ``maConfigs``
-  * ``method``* - Choice between (``1`` | ``2``) [1 for laplace; 2 for MCMC] (Default 1)
-  * ``modelConfigs``*
-    * ``@type``* - Choice between (``power`` | ``exp`` | ``hill``)
-    * ``expModel``* - Choice between ( ``3`` | ``5``) [Only for exponential] 
-  * ``bmdsInputConfig``*
-    * ``constantVariance``* - Choice between (``true`` | ``false``) 
-    * ``bmrFactor``* - Numeric value
-  * ``inputCategory``* - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
+  * ``method`` - Choice between (``1`` | ``2``) [1 for laplace; 2 for MCMC] (Default 1)
+  * ``modelConfigs``
+    * ``@type`` - Choice between (``power`` | ``exp`` | ``hill``)
+    * ``expModel`` - Choice between ( ``3`` | ``5``) [Only for exponential] 
+  * ``bmdsInputConfig``
+    * ``constantVariance`` - Choice between (``true`` | ``false``) 
+    * ``bmrFactor`` - Numeric value
+  * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
-  * ``numberOfThreads``* - Integer value
+  * ``numberOfThreads`` - Integer value
 * ``categoryAnalysisConfigs``
-  * ``@type``* - Choice between (``gene`` | ``defined`` | ``go`` | ``pathway``)
+  * ``@type`` - Choice between (``gene`` | ``defined`` | ``go`` | ``pathway``)
   * ``inputName`` - If not specified, then all bmd analysis is run
   * ``outputName`` - If not specified, then default name is assigned
-  * ``removePromiscuousProbes``* - Choice between (``true`` | ``false``)
-  * ``removeBMDGreaterHighDose``* - Choice between (``true`` | ``false``)
-  * ``identifyConflictingProbeSets``* - Choice between (``true`` | ``false``)
-  * ``correlationCutoffForConflictingProbeSets``* - Numeric value
+  * ``removePromiscuousProbes`` - Choice between (``true`` | ``false``)
+  * ``removeBMDGreaterHighDose`` - Choice between (``true`` | ``false``)
+  * ``identifyConflictingProbeSets`` - Choice between (``true`` | ``false``)
+  * ``correlationCutoffForConflictingProbeSets`` - Numeric value
   * ``bmdPValueCutoff`` - Numeric value
   * ``bmdBMDLRatioMin`` - Numeric value
   * ``bmduBMDRatioMin`` - Numeric value
@@ -132,11 +134,11 @@ The full list of fields for each section can be found below:
   * ``nFoldBelowLowestDose`` - Numeric value
   * ``maxFoldChange`` - Numeric value
   * ``prefilterPValueMin`` - Numeric value
-  * ``probeFilepath``* - File path to probe to gene mapping [Only for defined]
-  * ``categoryFilepath``* - File path to the gene to category mapping [Only for defined]
+  * ``probeFilepath`` - File path to probe to gene mapping [Only for defined]
+  * ``categoryFilepath`` - File path to the gene to category mapping [Only for defined]
   * ``deduplicateGeneSets`` - Choice between (``true`` | ``false``)
-  * ``goCategory``* - Choice between (``universal`` | ``biological_process`` | ``molecular_function`` | ``cellular components``) [Only for GO]
-  * ``signalingPathway``* - Choice between (``REACTOME`` | ``BIOPLANET``) [Only for pathway]
+  * ``goCategory`` - Choice between (``universal`` | ``biological_process`` | ``molecular_function`` | ``cellular components``) [Only for GO]
+  * ``signalingPathway`` - Choice between (``REACTOME`` | ``BIOPLANET``) [Only for pathway]
 
 
 
