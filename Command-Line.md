@@ -57,7 +57,7 @@ The full list of fields for each section can be found below:
   * ``outputName`` - If not specified, assigns a default name
   * ``pValueCutoff`` - Numeric value between 0 - 1
   * ``useMultipleTestingCorrection`` - Choice between (``true`` | ``false``)
-  * ``filterOutControlGenes`* - Choice between (``true`` | ``false``)
+  * ``filterOutControlGenes` - Choice between (``true`` | ``false``)
   * ``useFoldChange`` - Choice between (``true`` | ``false``)
   * ``foldChange`` - Numeric value
   * ``foldChangeLotel`` - Numeric value
