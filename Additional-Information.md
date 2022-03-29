@@ -227,41 +227,42 @@ Supported Microarrays and Next Generation Sequencing Platforms
 </tr>
 
 <tr class="odd">
-<td><a href="https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/12/human-grch37-hg19-refseq-annotation-update/>hg19_RefSeq</a></td>
+<td><a href="https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/12/human-grch37-hg19-refseq-annotation-update/">hg19_RefSeq</a></td>
 <td>hg19_RefSeq</td>
 <td>RefSeq</td>
 <td><em>Homo sapiens</em></td>
 </tr>
 <tr class="even">
-<td><a href="https://uswest.ensembl.org/Homo_sapiens/Info/Annotation</a>hg38_Ensemble</td>
+<td><a href="https://uswest.ensembl.org/Homo_sapiens/Info/Annotation"</a>hg38_Ensemble</td>
 <td>hg38_Ensembl</td>
 <td>Ensembl</td>
 <td><em>Homo sapiens</em></td>
 </tr>
 <tr class="odd">
-<td><a href="https://www.sciome.com/genie/>Human_Genie</a></td>
+<td><a href="https://www.sciome.com/genie/">Human_Genie</a></td>
 <td>Human_Genie</td>
 <td>Genie</td>
 <td><em>Homo sapiens</em></td>
 </tr>
 <tr class="even">
-<td><a href="https://uswest.ensembl.org/Mus_musculus/Info/Annotation/>mm10_Ensemble</a></td>
+<td><a href="https://uswest.ensembl.org/Mus_musculus/Info/Annotation/">mm10_Ensemble</a></td>
 <td>mm10_Ensemble</td>
 <td>Ensembl</td>
 <td><em>Mus musculus</em></td>
 </tr>
 <tr class="odd">
-<td><a href="https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/12/human-grch37-hg19-refseq-annotation-update/>mm10_RefSeq</a></td>
+<td><a href="https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/12/human-grch37-hg19-refseq-annotation-update/">mm10_RefSeq</a></td>
 <td>mm10_RefSeq</td>
 <td>RefSeq</td>
 <td><em>Mus musculus</em></td>
 </tr>
 <tr class="even">
-<td><a href="https://www.sciome.com/genie/>Rat_Genie</a></td>
+<td><a href="https://www.sciome.com/genie/">Rat_Genie</a></td>
 <td>Rat_Genie</td>
 <td>Genie</td>
 <td><em>Homo sapiens</em></td>
 </tr>
+
 </tbody>
 </table>
 
