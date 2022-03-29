@@ -64,7 +64,7 @@ Project files are saved in `.bm2` format or alternatively in `.json` format (muc
 
 BMDExpress can analyze any continuous dose-response data. An example video on how to perform analysis on nongenomic data can be found [here](https://youtu.be/AhZHLbkLAuA).
 
-Finally, [IVIVE](functional-classifications#IVIVE) is an adjunct functionality provided with BMDExpress as a convenience for additional post-processing of *in vitro* transcriptomic data.
+Finally, [toxicokinetic(TK) modeling](functional-classifications#IVIVE), both IVIVE and forward TK is an adjunct functionality provided with BMDExpress as a convenience for additional post-processing of in vivo (in the case of forward TK) and *in vitro* transcriptomic data (in the case of IVIVE).
 
 Tutorial Videos
 ---------------
