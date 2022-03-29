@@ -262,7 +262,6 @@ Supported Microarrays and Next Generation Sequencing Platforms
 <td>Genie</td>
 <td><em>Homo sapiens</em></td>
 </tr>
-
 </tbody>
 </table>
 
