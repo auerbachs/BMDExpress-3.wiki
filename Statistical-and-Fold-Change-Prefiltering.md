@@ -34,6 +34,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
+- **Note:** The curve fit prefilter is the only prefilter that will work with expression data where there is only one replicate per dose level, however the paired NOTEL/LOTEL calculations will fail as expected due to lack of biological replicates
 
 ![Popup CFprefilter parameters](media/popup-cfprefit-parameters.png?raw=true)
 
@@ -51,6 +52,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
+- **Note:** The one-way ANOVA along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
 ![Popup ANOVA parameters](media/popup-anova-parameters.png?raw=true)
 
@@ -71,6 +73,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
+- **Note:** The Williams trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
 ![Popup Williams Trend Test parameters](media/popup-williams-parameters.png?raw=true.png)
 
@@ -92,6 +95,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
+- **Note:** The Oriogen trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level
 
 ![Popup ORIOGEN parameters](media/popup-oriogen-parameters.png?raw=true)
 
