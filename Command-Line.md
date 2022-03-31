@@ -15,9 +15,13 @@ The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpres
 
 
 ### Example Configuration Files
--   [Example config file that reads expression data from a directory. ](https://github.com/auerbachs/BMDExpress-2/blob/master/analyze-config1.json)
+-   [README] (files/README)
 
--   [Example config file that reads expression data from specified files. ](https://github.com/auerbachs/BMDExpress-2/blob/master/analyze-config2.json)
+-   [Example config file that reads expression data from a directory. ](files/analyze-config1.json)
+
+-   [Example config file that reads expression data from specified files. ](files/analyze-config2.json)
+
+-   [Example config file that reads expression data from specified files. ](files/analyze-config3.json)
 
 -   [Defined category analysis files to use with example analyze config files. ](https://github.com/auerbachs/BMDExpress-2/blob/master/defined-category-for-example-cli-analyze.zip)
 
