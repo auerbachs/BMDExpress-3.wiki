@@ -75,9 +75,7 @@ Model Equations for continuous models implemented in BMDExpress 3 are shown belo
 
 **Note:** For the the exponential models, "sign" is the adverse direction
 
-**Note2:** Exponential models are intolerant of negative data values, hence if the user plans to use the models data must be normalized accordingly.
-
-**Note3:** Exponential and Power models require atleast 2 biological replicates at each dose level in order to be fit to the data. Other models (Hill and polynomial models) will run when there is only one replicate at each dose level.
+**Note2:** Unlike BMDExpress2, BMDExpress3 allows the modeling of data with single replicates at each dose level and all models are tolerant of negative values, hence it is now possible to model control ratio/subtracted data
 
 ### Parameters
 
