@@ -15,7 +15,8 @@ The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpres
 
 
 ### Example Configuration Files
--   [README ] (files/README)
+
+-   [README](files/README)
 
 -   [Example config file that reads expression data from a directory. ](files/analyze-config1.json)
 
