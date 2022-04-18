@@ -30,9 +30,10 @@ Lists expression data and any pre-filtering in the current workflow.
 
 ### Method
 
-- Bayesian model averaging (BMA) is application of Bayesian inference to model selection and combined estimation (i.e., averaging across models). When using Bayesian approach to model fitting parameter constraints can be applied based on prior knowledge therefore decreasing the possibility of model fits that are of low plausibility. Once individual model fits are obtained BMA averages across models based on posterior probabilities. 
-- **ToxicR MAP/Laplace Bayesian MA:** This approach to model averaging employs Laplace approximation for estimating model parameters and determining posterior probabilities for the individual model
-- **ToxicR MCMC Bayesian MA:** This approach to model averaging employs Markov chain Monte Carlo approximation for estimating model parameters and determining posterior probabilities for the individual model
+- Bayesian model averaging (BMA) applies Bayesian inference to model selection and combines estimation across multiple models by averaging across models. When using the Bayesian approach to model fitting, we define priors that place low prior probability on model fits of low plausibility. Once individual model fits are obtained, BMA averages are based on posterior probabilities across models.
+- **ToxicR MAP/Laplace Bayesian MA:** This approach to model averaging uses maximum a-posteriori estimation (MAP), which uses the mode of the posterior distribution as the parameter estimate.  Laplace approximations to the posterior are then used for constructing confidence bounds.
+- **ToxicR MCMC Bayesian MA:** This approach employs Markov chain Monte Carlo for estimating model parameters and confidence intervals.
+- In both situations (Laplace and MCMC), posterior model probabilities are estimated using the Laplace approximation to the posterior weights. These values can be thought of as the posterior belief that the model is true given the data.
 
 ### Continuous Models
 
