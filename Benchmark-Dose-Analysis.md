@@ -86,7 +86,7 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
 - **BMR Type:** Standard deviation or relative deviation.
 - **Variance:** Choose whether constant or non-constant variance is used in the modeling.
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. The recommended default BMR factor is 1 (equivalent to 1 standard deviation), consistent with EPA recommendations for continuous data. 
-- **BMDU/L Estimation Method:** Two options for estimating the upper and lower bounds of the BMD. The EPA preferred method is "profile likelihood" which is computationally and mathematically more rigorous. The second method is the Wald method which is computationally more efficient but is considered less mathematically rigorous. The use of the Wald method is in part what made the FastBMD [https://www.fastbmd.ca/] software faster than previous versions of BMDExpress.
+- **BMDU/L Estimation Method:** Two options for estimating the upper and lower bounds of the BMD. The EPA preferred method is "profile likelihood" which is computationally and mathematically more rigorous. The second method is the Wald method which is computationally more efficient but is considered less mathematically rigorous. The use of the Wald method is in part what made the [FastBMD] (https://www.fastbmd.ca/) software faster than previous versions of BMDExpress.
 
 #### Model Selection
 
