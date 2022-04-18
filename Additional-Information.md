@@ -227,7 +227,7 @@ Supported Microarrays and Next Generation Sequencing Platforms
 </tr>
 
 <tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_000001635.20">hg19_RefSeq</a></td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_105.20201022">hg19_RefSeq</a></td>
 <td>hg19_RefSeq</td>
 <td>RefSeq</td>
 <td><em>Homo sapiens</em></td>
