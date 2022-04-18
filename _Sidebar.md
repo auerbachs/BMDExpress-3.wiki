@@ -26,7 +26,8 @@
     - [Statistical Filtering Visualizations](Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options; EPA Parametric](Benchmark-Dose-Analysis/#benchmark-dose-data-options)
-    - [Benchmark Dose Data Options; Sciome GCurveP Non-Parametric](Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
+    - [Benchmark Dose Data Options; Bayesian Model Averaging Non-Parametric](Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
+    - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
     - [Benchmark Dose Results](Benchmark-Dose-Analysis/#benchmark-dose-results)
     - [Benchmark Dose Visualizations](Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
     - [Benchmark Dose Analysis Visualization Filters](Benchmark-Dose-Analysis#benchmark-dose-analysis-visualization-filters#benchmark-dose-analysis-visualization-filters)
