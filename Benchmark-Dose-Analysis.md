@@ -184,7 +184,7 @@ In the case of Bayesian MA, there are columns similar to the MLE/BMDS models, pl
 - **MA Power Posterior Probability:** the posterior probability of the power model
 - **MA Exp 3 Posterior Probability:** the posterior probability of the exp3 model
 - **MA Exp 5 Posterior Probability:** the posterior probability of the exp5 model
--**Note:** the "best" results (e.g. Best BMD) when using the BMA corresponding the model average results
+- **Note:** the "best" results (e.g. Best BMD) when using the BMA corresponding the model average results
 
 
 
