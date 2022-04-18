@@ -20,7 +20,7 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 
 BMDExpress 3 is available for Windows, Mac and Linux operating systems, however BMD results may vary to a small extent across these operating systems due floating point calculations having some variability across code compiled for different platforms. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
 
-### Benchmark Dose Data Options (ToxicR model averaging (MA))
+### ToxicR model averaging (MA)
 
 ![Popup BMD](media/popup-bmd-toxicr.png)
 
@@ -54,13 +54,17 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. The recommended default BMR factor is 1 (equivalent to 1 standard deviation), consistent with EPA recommendations for continuous data. 
 - **BMDU/L Estimation Method:** 
 
-### Benchmark Dose Data Options (BMDS/EPA parametric curve fitting)
+### EPA BMDS models
 
 ![Popup BMD](media/popup-bmd.png)
 
 ### Data Options
 
 Lists expression data and any pre-filtering in the current workflow.
+
+### Method
+
+- This method entails first fitting multiple parametric maximum likelihood estimate (MLE) models to the data, then selecting the single best model that describes the data and determining the estimated BMD, BMDL and BMDU values. In depth descriptions of these models and the model selection approach/criteria can be found in the [EPA BMDS guidance document](https://www.epa.gov/sites/production/files/2018-09/documents/bmds_3.0_user_guide.pdf)
 
 #### Continuous Models
 
