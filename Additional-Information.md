@@ -227,7 +227,7 @@ Supported Microarrays and Next Generation Sequencing Platforms
 </tr>
 
 <tr class="odd">
-<td><a href="https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/12/human-grch37-hg19-refseq-annotation-update/">hg19_RefSeq</a></td>
+<td><a href="https://www.ncbi.nlm.nih.gov/datasets/genomes/?acc=GCF_000001405.25&term=&utm_source=blog&utm_medium=referral&utm_campaign=GRCh37_update&utm_term=datasets">hg19_RefSeq</a></td>
 <td>hg19_RefSeq</td>
 <td>RefSeq</td>
 <td><em>Homo sapiens</em></td>
