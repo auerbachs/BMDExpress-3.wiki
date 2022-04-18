@@ -173,6 +173,20 @@ In the case of GCurveP, there are columns similar to the BMDS models, plus GCurv
 - **fitValue:** fraction of original signal preserved after GCurveP treatment
 - **Excecution Complete:** true or false; indicates whether computation completed under the selected initial conditions
 
+In the case of Bayesian MA, there are columns similar to the MLE/BMDS models, plus specific results relates to Bayesian modeling and averaging:
+- **MA BMD:** Model average BMD
+- **MA BMDL:** Model average BMDL
+- **MA BMDU:** Model average BMDU
+- **MA adverseDirection:** Model average direction of change (i.e., does the dose-response curve show an increasing or decreasing trend)
+- **MA BMD/BMDL:** BMD/BMDL ratio of the average model
+- **MA Execution Complete:** Indicates if model averaging was successfully completed
+- **MA Hill Posterior Probability:** the posterior probability of the hill model
+- **MA Power Posterior Probability:** the posterior probability of the power model
+- **MA Exp 3 Posterior Probability:** the posterior probability of the exp3 model
+- **MA Exp 5 Posterior Probability:** the posterior probability of the exp5 model
+
+
+
 ### Curve Viewer
 
 Each probeset ID is a hyperlink to a separate window that displays a plot of the corresponding dose response behavior and model fit curves.
