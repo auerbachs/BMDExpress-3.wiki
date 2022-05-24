@@ -40,7 +40,7 @@
         - [Signaling Pathway Analysis](Functional-Classifications#functional-classification-categories)
          - [Defined Category Analysis](Functional-Classifications#functional-classification-categories)
     - [Functional Classification Setup](Functional-Classifications#functional-classification-setup)
-    - [IVIVE](Functional-Classifications#in-vitro-in-vivo-extrapolation-ivive)
+    - [Toxicokinetics](Functional-Classifications#in-vitro-in-vivo-extrapolation-ivive)
     - [Functional Classification Results](Functional-Classifications#functional-classification-results)
     - [Functional Classification Visualizations](Functional-Classifications#functional-classification-visualizations)
     - [Functional Classification Filters](Functional-Classifications#functional-classification-filters)
