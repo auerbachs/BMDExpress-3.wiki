@@ -65,9 +65,10 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 **Note:** The setup screen for a Gene Ontology Analysis is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
 
-- **Functional Classification Setup Options**
+<details>
+  <summary>Click to see Functional Classification setup options.</summary>
 
-     - **Is the Data In Vitro:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
+     - **Load Toxicokinetic Parameters:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to *in vivo* oral equivalent doses, or if you would like to perform forward toxicokinetic modeling to estimate internal dose, then tick "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become active.
      - **Remove promiscuous probes:** When selected probes that map to more than one gene are removed from the functional classification analysis
      - **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets/features where the BMD is greater than the highest dose. Removing these probesets/features removes BMDS that are based on extrapolation beyond the measured dose range.
      - **Remove BMD with p-Value &lt; Cutoff:** Remove probesets/features where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff. A likelihood ratio test is used to test whether the dose-related changes in mean response are significantly different from the fitted model values. If the p-value is low, there is a significant difference and therefore the model does not adequately describe the data. On the other hand, a high p value (> 0.1) indicates that the model appears to be adequate to describe the data.
@@ -85,17 +86,31 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
     - **Multiple features mapping to the same gene:**  Functional classification analyses are inherently gene-based while microarrays or other gene expression technology are based on probesets or probes (aka, features). In most cases there is only one probe or probe set per gene. In some cases, due to alternative splicing or annotation differences multiple features (probes/probesets) representing the same gene are incorporated into a gene expression platform.  When this occurs the software determines the average of the BMD, BMDL and BMDU values of the multiple features and assigns those values to the gene (identical to averaging for Individual Gene Analysis).
 
-    - **Identify Conflicting features:**  Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes that map to the same gene conflict. To identify genes with potentially conflicting probesets or probes, the user must check the `Identify Conflicting Probesets` box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
+    - **Identify Conflicting features:**  Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes that map to the same gene conflict. To identify genes with potentially conflicting probesets or probes, the user must check the _*Identify Conflicting Probesets*_ box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
 
     - **Correlation cutoff for conflicting features:** Genes with probe sets or probes not matching the minimum correlation cutoff are identified in the output.
 
-### In Vitro In Vivo Extrapolation (IVIVE)/ Reverse Toxicokinetics
+</details>
+<br />
+
+## Toxicokinetic Analysis
+BMDExpress provides a toxicokinetic workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) without the need for the user to perform additional work.
+
+Switch on TK calculation by ticking "Load Toxicokinetic Parameters".
+### *In Vitro In Vivo* Extrapolation (IVIVE)/Reverse TK
 
 [Video demonstrating how to perform IVIVE analysis](https://youtu.be/0TrTMHz0OOY)
 
 The IVIVE feature provides a conversion of the user’s in vitro concentration data (or what can be thought of as blood levels) to an oral daily dose equivalent (or what can be thought of as an external dose). The oral daily dose equivalent allows for the direct comparison of in vitro experimental data to in vivo exposures (i.e. external dose levels) of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
 
+
+BMDExpress IVIVE models the 3 compartment steady-state model from HTTK v1.8, and calculates the [oral equivalent](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) for the summary fields of the category analysis results. Oral equivalent refers to the oral dose in humans that would produce the BMD(x) result.
+
 The [HTTK R-package contains many options](https://www.jstatsoft.org/article/view/v079i04) to estimate equivalent doses. Within BMDExpress, the IVIVE oral equivalent doses are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) and the 3 compartment steady-state model. This model estimates the constant administered oral equivalent dose per day that would lead to blood level equivalent to benchmark dose estimated for a pathway or gene from the in vitro data. Important general HTTK model assumptions include: 100% bioavailability, and chemical leaves the body either by passive glomerular filtration or metabolism (changed into a metabolite). Default values for input parameters are used, with the exception of those provided by the user:
+
+<details>
+  <summary>Click to see input parameters.</summary>
+
 - **MW:** molecular weight (g/mol)
 - **LogP:** lipophilicity
 - **pK<sub>a</sub> Donor:** pH(s) at which hydrogen acceptor sites (if any) are at equilibrium
@@ -106,14 +121,54 @@ The [HTTK R-package contains many options](https://www.jstatsoft.org/article/vie
 - **Output units:** desired output units (mg/kg/day or mmol/kg/day) 
 - **Quantile:** desired concentration quantile to sample (between 0-1). Note that 95th concentration quantile is the same population as the 5th dose quantile. For more protective estimates, this parameter is by default to the 0.95 quantile
 - **Species:** species desired for the oral equivalent estimation (human, rat, rabbit, dog, mouse)
+</details>  <br />
 
 BMDExpress carries with it an embedded database of chemical identifiers, with properties (MW, LogP, pK<sub>a</sub> Donor, pK<sub>a</sub> Acceptor, CL<sub>int</sub>, FU<sub>p</sub>). It is derived from the default table provided by the [HTTK package](https://www.rdocumentation.org/packages/httk/versions/1.8), [Sipes et al. 2017](http://footnote), and [ICE 2.0 OPERA](http://reference).
 
-To perform an IVIVE analysis, first confirm that IVIVE analysis is appropriate; that the data is from an *in vitro* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. Once on the Toxicokinetic Modeling tab, select TK analysis Type, "IVIVE/Reverse TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
+To perform an IVIVE analysis, first confirm that IVIVE analysis is appropriate; that the data is from an *in vitro* experiment. On the Toxicokinetic Modeling tab, select TK analysis Type, "IVIVE/Reverse TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
 
 ![Popup FC ivive search](media/popup-fc-ivive-search.png)
 
 ![Popup FC ivive](media/popup-fc-ivive-options.png)
+
+### Forward Toxicokinetics
+
+[Video demonstrating how to perform Forward TK analysis](https://youtu.be)
+
+The Forward TK feature provides the ability to estimate the blood level (internal dose) of an externally dosed chemical. 
+
+<details>
+  <summary>Click to show description of the method.</summary>
+  
+- The ‘httk’ R package contains 4 models for toxicokinetic modeling: compartmental models with one, two, or three compartments, as well as a full PBTK (physiologically-based toxicokinetic) model.
+- The models are based on differential equations. Solving these differential equations for a large set of chemicals over a complicated dosing regime can take lots of time.
+- However, there is a simple closed-form solution for the equations of one-compartment model. The solution for one dose at one time can be extended to a closed-form solution for a dosing regime consisting of multiple equal doses with equal spacing between the doses. 
+- This solution can be used to find the time at which the dosed chemical reaches maximum concentration and the concentration at that time.
+- Required model parameters describe the dose schedule (amount, number of times administered, spacing, and final time of the study) and the kinetics of the chemical (volume of distribution, rate of gut absorption, and rate of elimination.
+- Reference:
+Pearce, Setzer, Strope, Sipes, and Wambaugh, ‘httk: R package for high-throughput toxicokinetics’, 2017, Jornal of Statistical Software v. 79 (4), doi:10.18637/jss.v079.i04
+
+</details>
+<br />
+
+<details>
+  <summary>Click to show required parameters.</summary>
+  - effective dose (D)
+  - number of times the dose is administered (n)
+  - interval between times of administration of doses (S, units h)
+  - volume of distribution (Vd)- rate of absorption from the gut (kg, units h-1)
+  - rate of elimination from the body compartment (ke, units h-1)
+  - time at end of experiment (tfinal, h, measured from the time of the first dose).
+</details>
+<br />
+
+To perform a Reverse Toxicokinetic analysis, first confirm that RT analysis is appropriate; that the data is from an *in vivo* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. On the Toxicokinetic Modeling tab, select TK analysis Type, "Forward TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.    
+
+![Popup FC ivive search](media/popup-fc-forwardtk-search.png)
+
+![Popup FC ivive](media/popup-fc-forwardtk-options.png)
+
+
 
 **Order of precedence for retrieving a chemical’s properties from the embedded DB:**  
 For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not in the Sipes paper, we retrieve it from ICE 2.0 OPERA predictions table.
@@ -127,6 +182,9 @@ BMDExpress models the 3 compartment steady-state model, which assumes constant o
 [Video describing functional classification results](https://www.youtube.com/watch?v=2SJaGNVzQ-8&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=11)
 
 The tabular output from functional classification analysis consists of an identifier together with selected descriptors and summary values for each of the categories.
+
+<details>
+  <summary>Click to view list of functional classification results.</summary>
 
 - **Analysis:** When multiple selections have been made in the Data Selection Area, the Analysis column contains the experiment's name as displayed in the Data Selection Area.
 - **GO/Pathway/Gene Set ID:** Category identifier. In the case of GO ID, may be double-clicked to open the corresponding AmiGO web page for the chosen category.
@@ -249,8 +307,11 @@ The tabular output from functional classification analysis consists of an identi
 - **Percent Genes With Overall Direction Up:** Fraction of genes that are up-regulated based on adverse direction up of genes.
 - **Percent Genes With Overall Direction Down:** Fraction of genes that are down-regulated based adverse direction down of genes.
 - **Percent Genes With Overall Direction Conflict:** Fraction of genes that have probes that are both down and up-regulated (i.e. one probe down-regulated and another up-regulated).
+</details>  <br />
+ 
+<details>
+  <summary>Click to view IVIVE results.</summary>
 
-BMDExpress 2.0 IVIVE models the 3 compartment steady-state model from HTTK v1.8, and calculates the [oral equivalent](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) for the summary fields of the category analysis results. Oral equivalent refers to the oral dose in humans that would produce the BMD(x) result.
 - **Oral Equivalent BMD Mean:** Oral equivalent dose corresponding to the mean benchmark dose (BMD) for the genes in the category.
 - **Oral Equivalent BMDL Mean:** Oral equivalent dose corresponding to the mean benchmark dose lower confidence limit (BMDL) for the genes in the category.
 - **Oral Equivalent BMDU Mean:** Oral equivalent dose corresponding to the mean benchmark dose upper confidence limit (BMDU) for the genes in the category. 
@@ -266,10 +327,33 @@ BMDExpress 2.0 IVIVE models the 3 compartment steady-state model from HTTK v1.8,
 - **Oral Equivalent BMD Tenth Percentile:** Oral equivalent dose corresponding to the benchmark dose (BMD) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the IVIVE calculation is in addition to the tenth percentile used for the BMD calculation.
 - **Oral Equivalent BMDL Tenth Percentile:** Oral equivalent dose corresponding to the minimum benchmark dose lower confidence limit (BMDL) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the IVIVE calculation is in addition to the tenth percentile used for the BMD calculation.
 - **Oral Equivalent BMDU Tenth Percentile:** Oral equivalent dose corresponding to the minimum benchmark dose upper confidence limit (BMDL) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the IVIVE calculation is in addition to the tenth percentile used for the BMD calculation.
+</details> <br />
 
-### Functional Classification Visualizations
+<details>
+  <summary>Click to view Forward TK results.</summary>
+- **Forward PK BMD Mean Dose:** 
+- **Forward PK BMDL Mean Dose:** 
+- **Forward PK BMDU Mean Dose:** 
+- **Forward PK BMD Median Dose:** 
+- **Forward PK BMDL Median Dose:** 
+- **Forward PK BMDU Median Dose:** 
+- **Forward PK BMD Minimum Dose:** 
+- **Forward PK BMDL Minimum Dose:** 
+- **Forward PK BMDU Minimum Dose:** 
+- **Forward PK BMD Fifth Percentile Dose:**
+- **Forward PK BMDL Fifth Percentile Dose:** 
+- **Forward PK BMDU Fifth Percentile Dose:** 
+- **Forward PK BMD Tenth Percentile Dose:** 
+- **Forward PK BMDL Tenth Percentile Dose:** 
+- **Forward PK BMDU Tenth Percentile Dose:** 
 
-Default visualizations are:
+</details>
+<br />  
+
+### Functional Classification Visualizations  
+<br />
+<details>
+  <summary>Click to view default visualizations</summary>
 
 - **BMD Median Accumulation Plot:** A data point represents the number of gene sets (or probes in the BMD Analysis results view) that have BMD &lt;= the corresponding value on the horizontal axis. Note: Sudden y-axis jumps in the accumulation plot are indicative of multiple gene sets having the same median or mean BMD, BMDL or BMDU. Mouse over the spot at the bottom of the sudden increase to see the gene sets with the same BMD values.
 
@@ -331,6 +415,8 @@ Additional visualizations are available by clicking on `Select Chart View` dropd
     - BMD Median Vs. BMDL Median
     - BMD Mean Vs. BMDL Mean
     - BMDU Mean Vs. BMD Mean
+
+</details> <br />
 
 ### Functional Classification Filters
 
