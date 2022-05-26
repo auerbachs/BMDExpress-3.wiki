@@ -93,7 +93,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 </details>
 <br />
 
-## Toxicokinetic Analysis
+### Toxicokinetic Analysis
 BMDExpress provides a toxicokinetic workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) without the need for the user to perform additional work.
 
 Switch on TK calculation by ticking "Load Toxicokinetic Parameters".
