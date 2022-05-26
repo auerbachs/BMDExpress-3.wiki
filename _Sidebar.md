@@ -1,7 +1,7 @@
 * [[Home]]
     - [Basic Workflow](Home#basic-workflow)
     - [Tutorial Videos](Home#tutorial-videos)
-* [[Overview of the Main View]]
+* [[Overview-of-the-Main-View]]
     - [Main Toolbar](Overview-of-the-Main-View#main-toolbar)
         + [File](Overview-of-the-Main-View#file)
         + [Tools](Overview-of-the-Main-View#tools)
