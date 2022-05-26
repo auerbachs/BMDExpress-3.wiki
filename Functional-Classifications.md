@@ -149,13 +149,6 @@ The Forward TK (FTK) feature provides the ability to estimate the blood level (i
 <br />
 
 To perform a forward toxicokinetic analysis, first confirm that FTK analysis is appropriate; that the data is from an *in vivo* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. On the Toxicokinetic Modeling tab, select TK analysis type, "Forward TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with values database included with BMDExpress. with that chemicals properties and auto populate input fields that will then be passed to the one compartment model and used to calculate the estimated internal dose cMax.    
-<<<<<<< HEAD
-=======
-
-![Popup FC ivive search](media/popup-fc-ivive-search.png)
-
-![Popup FC ivive](media/popup-fc-ivive-options.png)
->>>>>>> f9efb81ef601d553bf29dafbc28c2ef9f3bf0515
 
 ![Popup FC forwardtk search](media/popup-fc-forwardtk-search.png)
 
@@ -322,8 +315,6 @@ The tabular output from functional classification analysis consists of an identi
 
 <details>
   <summary>Click to view Forward TK results.</summary>
-<<<<<<< HEAD
-<<<<<<< HEAD
 
 - **Forward PK BMD Mean Dose:** 
 - **Forward PK BMDL Mean Dose:** 
@@ -341,28 +332,7 @@ The tabular output from functional classification analysis consists of an identi
 - **Forward PK BMDL Tenth Percentile Dose:** 
 - **Forward PK BMDU Tenth Percentile Dose:** 
 </details> <br />  
-=======
-=======
->>>>>>> f9efb81ef601d553bf29dafbc28c2ef9f3bf0515
-- **Forward PK BMD Mean Dose: Modeled internal dose cMax BMD mean
-- **Forward PK BMDL Mean Dose: Modeled internal dose cMax BMDL mean
-- **Forward PK BMDU Mean Dose: Modeled internal dose cMax BMDU mean 
-- **Forward PK BMD Median Dose: Modeled internal dose cMax BMD median 
-- **Forward PK BMDL Median Dose: Modeled internal dose cMax BMDL median
-- **Forward PK BMDU Median Dose: Modeled internal dose cMax BMDU median 
-- **Forward PK BMD Minimum Dose: Modeled internal dose cMax BMD minimum dose 
-- **Forward PK BMDL Minimum Dose: Modeled internal dose cMax BMDL minimum dose 
-- **Forward PK BMDU Minimum Dose: Modeled internal dose cMax BMDU minimum dose
-- **Forward PK BMD Fifth Percentile Dose: Modeled internal dose cMax BMD fifth percentile dose
-- **Forward PK BMDL Fifth Percentile Dose: Modeled internal dose cMax BMDL fifth percentile dose 
-- **Forward PK BMDU Fifth Percentile Dose: Modeled internal dose cMax BMDU fifth percentile dose  
-- **Forward PK BMD Tenth Percentile Dose: Modeled internal dose cMax BMD tenth percentile dose 
-- **Forward PK BMDL Tenth Percentile Dose: Modeled internal dose cMax BMDL tenth percentile dose  
-- **Forward PK BMDU Tenth Percentile Dose: Modeled internal dose cMax BMDU tenth percentile dose 
 
-</details>
-<br />  
->>>>>>> f9efb81ef601d553bf29dafbc28c2ef9f3bf0515
 
 ### Functional Classification Visualizations  
 <br />
