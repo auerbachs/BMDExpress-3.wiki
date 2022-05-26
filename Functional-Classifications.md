@@ -135,21 +135,7 @@ To perform an IVIVE analysis, first confirm that IVIVE analysis is appropriate; 
 
 [Video demonstrating how to perform Forward TK analysis](https://youtu.be)
 
-The Forward TK feature provides the ability to estimate the blood level (internal dose) of an externally dosed chemical. 
-
-<details>
-  <summary>Click to show description of the method.</summary>
-  
-- The ‘httk’ R package contains 4 models for toxicokinetic modeling: compartmental models with one, two, or three compartments, as well as a full PBTK (physiologically-based toxicokinetic) model.
-- The models are based on differential equations. Solving these differential equations for a large set of chemicals over a complicated dosing regime can take lots of time.
-- However, there is a simple closed-form solution for the equations of one-compartment model. The solution for one dose at one time can be extended to a closed-form solution for a dosing regime consisting of multiple equal doses with equal spacing between the doses. 
-- This solution can be used to find the time at which the dosed chemical reaches maximum concentration and the concentration at that time.
-- Required model parameters describe the dose schedule (amount, number of times administered, spacing, and final time of the study) and the kinetics of the chemical (volume of distribution, rate of gut absorption, and rate of elimination.
-- Reference:
-Pearce, Setzer, Strope, Sipes, and Wambaugh, ‘httk: R package for high-throughput toxicokinetics’, 2017, Jornal of Statistical Software v. 79 (4), doi:10.18637/jss.v079.i04
-
-</details>
-<br />
+The Forward TK (FTK) feature provides the ability to estimate the blood level (internal dose) of an externally dosed chemical. The forward toxicokinetic calculations for maximum concentration (Cmax) use the exact solution of the equations of the one-compartment model that is used in the ‘httk’ R package (Pearce et al. 2017). The solution assumes that doses are each of the same amount and are administered as a gavage dose at fixed intervals. Parameters required for the calculation are 1) effective dose (D), 2) number of times the dose is administered (n), 3) interval between times of administration of doses (S, units h), 4) volume of distribution (Vd), 5) rate of absorption from the gut (kg, units h-1), 6) rate of elimination from the body compartment (ke, units h-1), and 7) time at end of experiment (tfinal, h, measured from the time of the first dose). The effective dose may be different from the actual administered dose because of adjustment for bioavailability.
 
 <details>
   <summary>Click to show required parameters.</summary>
@@ -162,7 +148,7 @@ Pearce, Setzer, Strope, Sipes, and Wambaugh, ‘httk: R package for high-through
 </details>
 <br />
 
-To perform a Reverse Toxicokinetic analysis, first confirm that RT analysis is appropriate; that the data is from an *in vivo* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. On the Toxicokinetic Modeling tab, select TK analysis Type, "Forward TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.    
+To perform a forward toxicokinetic analysis, first confirm that FTK analysis is appropriate; that the data is from an *in vivo* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. On the Toxicokinetic Modeling tab, select TK analysis type, "Forward TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with values database included with BMDExpress. with that chemicals properties and auto populate input fields that will then be passed to the one compartment model and used to calculate the estimated internal dose cMax.    
 
 ![Popup FC ivive search](media/popup-fc-forwardtk-search.png)
 
@@ -175,7 +161,7 @@ For a given chemical and a given property we first look for the property value i
 
 The user has the option to override any or all parameters via manual entry into the text fields. If a chemical is not present in the database, values must be entered manually.
 
-BMDExpress models the 3 compartment steady-state model, which assumes constant oral infusion and 100% absorbtion, and calculates the oral equivalent for the [summary fields of the category analysis results](#ivive-3-compartment-model-output).
+For FTK BMDExpress employs a one compartment model, which assumes constant oral infusion and 100% absorbtion, and calculates the oral equivalent for the [summary fields of the category analysis results](#ivive-3-compartment-model-output).
 
 ### Functional Classification Results
 
@@ -331,21 +317,21 @@ The tabular output from functional classification analysis consists of an identi
 
 <details>
   <summary>Click to view Forward TK results.</summary>
-- **Forward PK BMD Mean Dose:** 
-- **Forward PK BMDL Mean Dose:** 
-- **Forward PK BMDU Mean Dose:** 
-- **Forward PK BMD Median Dose:** 
-- **Forward PK BMDL Median Dose:** 
-- **Forward PK BMDU Median Dose:** 
-- **Forward PK BMD Minimum Dose:** 
-- **Forward PK BMDL Minimum Dose:** 
-- **Forward PK BMDU Minimum Dose:** 
-- **Forward PK BMD Fifth Percentile Dose:**
-- **Forward PK BMDL Fifth Percentile Dose:** 
-- **Forward PK BMDU Fifth Percentile Dose:** 
-- **Forward PK BMD Tenth Percentile Dose:** 
-- **Forward PK BMDL Tenth Percentile Dose:** 
-- **Forward PK BMDU Tenth Percentile Dose:** 
+- **Forward PK BMD Mean Dose: Modeled internal dose cMax BMD mean
+- **Forward PK BMDL Mean Dose: Modeled internal dose cMax BMDL mean
+- **Forward PK BMDU Mean Dose: Modeled internal dose cMax BMDU mean 
+- **Forward PK BMD Median Dose: Modeled internal dose cMax BMD median 
+- **Forward PK BMDL Median Dose: Modeled internal dose cMax BMDL median
+- **Forward PK BMDU Median Dose: Modeled internal dose cMax BMDU median 
+- **Forward PK BMD Minimum Dose: Modeled internal dose cMax BMD minimum dose 
+- **Forward PK BMDL Minimum Dose: Modeled internal dose cMax BMDL minimum dose 
+- **Forward PK BMDU Minimum Dose: Modeled internal dose cMax BMDU minimum dose
+- **Forward PK BMD Fifth Percentile Dose: Modeled internal dose cMax BMD fifth percentile dose
+- **Forward PK BMDL Fifth Percentile Dose: Modeled internal dose cMax BMDL fifth percentile dose 
+- **Forward PK BMDU Fifth Percentile Dose: Modeled internal dose cMax BMDU fifth percentile dose  
+- **Forward PK BMD Tenth Percentile Dose: Modeled internal dose cMax BMD tenth percentile dose 
+- **Forward PK BMDL Tenth Percentile Dose: Modeled internal dose cMax BMDL tenth percentile dose  
+- **Forward PK BMDU Tenth Percentile Dose: Modeled internal dose cMax BMDU tenth percentile dose 
 
 </details>
 <br />  
