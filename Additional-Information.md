@@ -269,13 +269,12 @@ Supported Microarrays and Next Generation Sequencing Platforms
 Incorporated Software/Databases
 -------------------------------
 
-- [JFreeChart](http://www.jfree.org/jfreechart/). [LGPL license](http://www.gnu.org/licenses/lgpl.html).
-    - JFreeChart Copyright © 2000-2009 by Object Refinery Limited and Contributors.
-- [Reactome Pathway Database](http://www.reactome.org/). \[Creative Common Attribution 4.0 International License\](http://www.reactome.org/pages/about/license-agreement/).
-- [Gene Ontology](http://www.geneontology.org/). \[Creative Commons Attribution 4.0 Unported License\](http://www.geneontology.org/page/use-and-license).
-- [DONLP2 optimizer](http://www.mathematik.tu-darmstadt.de/fbereiche/numerik/staff/spellucci/DONLP2/) - DONLP2 and DONLP2_INTV_DYN -- Copyright by P. Spellucci. DONLP2 is restricted to non-commercial use by the author's copyright.
+- [JFreeChart Copyright © 2000-2009 by Object Refinery Limited and Contributors](http://www.jfree.org/jfreechart/). [LGPL license](http://www.gnu.org/licenses/lgpl.html).
 
-- [install4j](https://www.ej-technologies.com/products/install4j/overview.html) -- BMDExpress 2 installation packages are generated with install4j's multi-platform installer builder.
+- [Reactome Pathway Database](http://www.reactome.org/). [Creative Common Attribution 4.0 International License](http://www.reactome.org/pages/about/license-agreement/).
+- [Gene Ontology](http://www.geneontology.org/). [Creative Commons Attribution 4.0 Unported License](http://www.geneontology.org/page/use-and-license).
+
+- [install4j](https://www.ej-technologies.com/products/install4j/overview.html).
 
 Citations
 ---------
@@ -308,7 +307,7 @@ Collaborators
 
 [Sciome](https://www.sciome.com/) (Lead support contract)
 - [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead Programmer)
-- [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/) (Lead Analyst)
+- [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/) (Lead Analyst/Designer)
 - Shyam Patel 
 - [Arpit Tandon](https://www.linkedin.com/in/arpit-tandon-59b8445/)
 - [Alex Sedykh](https://www.linkedin.com/in/alexander-sedykh-3a994750/)
