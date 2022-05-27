@@ -125,13 +125,14 @@ Results are tabulated in the results table. Output consists of:
 - **NOTEL:** <u>*N*</u>o <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Highest dose at which there was not an observed transcriptional effect for a transcript/gene.
 - **LOTEL:** <u>*L*</U>owest <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Lowest dose at which there was an observed transcriptional change a the transcript/gene.
 
-![Main ANOVA complete](master/media/main-anova-complete.png?raw=true)
+![Main ANOVA complete](media/main-anova-complete.png)
 
 At the top of the main panel, there is a set of [toggles](overview-of-the-main-view.md#toggles-panel) that control various aspects of the prefilter analysis results view.
 
 ### Prefilter Visualizations
 
-The default visualizations are:
+<details>
+  <summary>Click to show default visualizations.</summary>
 
 - **Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value***
 
@@ -157,6 +158,9 @@ There are more visualizations available after clicking on `Select Graph View` dr
 - **Venn Diagram**
 
 ![Popup venn](media/popup-venn.png?raw=true)
+
+</details>
+<br />
 
 ### Table and Visualization Filters
 

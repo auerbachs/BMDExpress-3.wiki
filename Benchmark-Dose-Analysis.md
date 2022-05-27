@@ -147,7 +147,10 @@ Results are tabulated in the bottom half of the window:
 - **Genes:** All genes included in probe/probe set.
 - **Gene Symbols:** Gene symbols included in probe/probe set.
 
-When BMDS is used for curve fitting, there are columns for the "Best" model, and the other models that were computed:
+When BMDS is used for curve fitting, there are columns for the "Best" model, and the other models that were computed.
+
+<details>
+  <summary>Click to show list of result columns.</summary>
 
 - **BMD:** Benchmark dose
 - **BMDL:** Lower bound of the 95% confidence interval of the benchmark dose
@@ -170,14 +173,26 @@ When BMDS is used for curve fitting, there are columns for the "Best" model, and
 - For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow the user to recapitulate the model equations.
 - There is also a corresponding set of columns for the "Best" fit model (i.e., BMD, BMDL, BMDU, fitPValue, fitLogLikeihood, AIC, BMD/BMDL, BMDU/BMDL, Prefilter P-value, Prefilter Adjusted P-value, Max Fold Change, Max Fold Change Absolute value),
 - **FC Dose Level _n_:** Fold change at dose _n_.
+
+</details>
+
+
 - For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
-In the case of GCurveP, there are columns similar to the BMDS models, plus GCurveP-specific results:
+*With GCurveP*, there are columns similar to the BMDS models, plus GCurveP-specific results:
 
+<details>
+  <summary>Click to show GCurveP results list.</summary>
 - **fitValue:** fraction of original signal preserved after GCurveP treatment
 - **Excecution Complete:** true or false; indicates whether computation completed under the selected initial conditions
+</details>
+<br />
 
-In the case of Bayesian MA, there are columns similar to the MLE/BMDS models, plus specific results relates to Bayesian modeling and averaging:
+*And, for Bayesian MA*, there are columns similar to the MLE/BMDS models, plus specific results relates to Bayesian modeling and averaging:
+
+<details>
+  <summary>Click to show Bayesian MA results list.</summary>
+
 - **MA BMD:** Model average BMD
 - **MA BMDL:** Model average BMDL
 - **MA BMDU:** Model average BMDU
@@ -189,8 +204,8 @@ In the case of Bayesian MA, there are columns similar to the MLE/BMDS models, pl
 - **MA Exp 3 Posterior Probability:** the posterior probability of the exp3 model
 - **MA Exp 5 Posterior Probability:** the posterior probability of the exp5 model
 - **Note:** the "best" results (e.g. Best BMD) when using the BMA are the same as the model average results
-
-
+</details>
+<br />
 
 ### Curve Viewer
 
