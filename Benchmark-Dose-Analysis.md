@@ -170,6 +170,10 @@ When BMDS is used for curve fitting, there are columns for the "Best" model, and
 - **LOTEL:** Lowest Observable Transcriptional Effect Level; lowest dose resulting in transcriptional change in a transcript/gene.
 - **FC Dose Level** _\<n\>_**:** fold change at each dose level _n_
 - **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected in the BMD analysis set up. "0" indicates the Hill model was not flagged
+- **Model Residual 1-x:** abs (Dose group average value-model value at dose level). Used to calculate coefficient of determination (Rsquared)
+- **Model RSquared:** Coefficient of determination. An alternative metric to the GGOF p-value for evaluation of model fit to the data. Models with values >0.6 typically show acceptable fits upon visual inspection.
+- **Model is Step Function:** Indicates that the model exhibits step function change > predefined fraction, i.e., the model the model changed between 2 dose groups is > the predefined fraction in the BMD modeling set up
+- **Model is Step Function With Step Function Less Than Lowest Dose:** Indicates that the model exhibits step function change > predefined fraction between the first (typically vehicle) and the second dose (usually the lowest non-0 dose), i.e., the model the model changed between the vehicle and fist dose level is > the predefined fraction in the BMD modeling set up
 - For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow the user to recapitulate the model equations.
 - There is also a corresponding set of columns for the "Best" fit model (i.e., BMD, BMDL, BMDU, fitPValue, fitLogLikeihood, AIC, BMD/BMDL, BMDU/BMDL, Prefilter P-value, Prefilter Adjusted P-value, Max Fold Change, Max Fold Change Absolute value),
 - **FC Dose Level _n_:** Fold change at dose _n_.
