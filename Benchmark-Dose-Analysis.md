@@ -21,15 +21,15 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 BMDExpress 3 is available for Windows, Mac and Linux operating systems, however BMD results may vary to a small extent across these operating systems due floating point calculations having some variability across code compiled for different platforms. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
 
 ### ToxicR model averaging (MA)
-- ToxicR model averaging is a Bayesian model averaging (BMA) approach that applies Bayesian inference to model selection and combines estimation across multiple models by averaging across models. When using the Bayesian approach to model fitting, we define priors that place low prior probability on model fits of low plausibility. Once individual model fits are obtained, BMA averages are based on posterior probabilities across models. Model averaging is rapidly becoming the prefered method for performing dose-response modeling with number regulatory organizations including [NIOSH](https://www.cdc.gov/niosh/docs/2020-106/default.html), [WHO](https://www.who.int/docs/default-source/food-safety/publications/chapter5-dose-response.pdf?sfvrsn=32edc2c6_5) and [EFSA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009819/) indicating their support for the use of model averaging approaches.
+- ToxicR MA is a Bayesian model averaging (BMA) approach that applies Bayesian inference to model selection and combines estimation across multiple models by averaging across models. When using the Bayesian approach to model fitting, we define priors that place low prior probability on model fits of low plausibility. Once individual model fits are obtained, BMA averages are based on posterior probabilities across models. Model averaging is rapidly becoming the preferred method for performing dose-response modeling with number regulatory organizations including [NIOSH](https://www.cdc.gov/niosh/docs/2020-106/default.html), [WHO](https://www.who.int/docs/default-source/food-safety/publications/chapter5-dose-response.pdf?sfvrsn=32edc2c6_5) and [EFSA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009819/) indicating their support for the use of model averaging approaches.
 
 ![Popup BMD](media/popup-bmd-toxicr.png)
 
-### Data Options
+### ToxicR MA Data Options
 
 Lists expression data and any pre-filtering in the current workflow.
 
-### Method
+### ToxicR MA Method
 
 - **ToxicR MAP/Laplace Bayesian MA:** This approach to model averaging uses maximum a-posteriori estimation (MAP), which uses the mode of the posterior distribution as the parameter estimate.  Laplace approximations to the posterior are then used for constructing confidence bounds.
 - **ToxicR MCMC Bayesian MA:** This approach employs Markov chain Monte Carlo for estimating model parameters and confidence intervals.
@@ -48,7 +48,7 @@ Model Equations for continuous models implemented in ToxicR (BMDS 3) are shown b
 - **Exponential 3:**   `μ(dose)=a*exp⁡(sign* (b*dose)^d)`
 - **Exponential 5:**   `μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))`
 
-### Parameters
+### ToxicR Model Averaging Parameters
 
 - **Variance:** Choose whether to use constant or non-constant variance in the modeling. 
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. The recommended default BMR factor is 1 (equivalent to 1 standard deviation), consistent with EPA recommendations for continuous data. 
@@ -58,15 +58,15 @@ Model Equations for continuous models implemented in ToxicR (BMDS 3) are shown b
 
 ![Popup BMD](media/popup-bmd.png)
 
-### Data Options
+### EPA BMDS Data Options
 
 Lists expression data and any pre-filtering in the current workflow.
 
-### Method
+### EPA BMDS Method
 
 - This method entails first fitting multiple parametric maximum likelihood estimate (MLE) models to the data, then selecting the single best model that describes the data and determining the estimated BMD, BMDL and BMDU values. In depth descriptions of these models and the model selection approach/criteria can be found in the [EPA BMDS guidance document](https://www.epa.gov/sites/production/files/2018-09/documents/bmds_3.0_user_guide.pdf)
 
-#### Continuous Models
+#### EPA BMDS Continuous Models
 
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models available is automatically determined by the unique number of doses comprising the dose-response data. Any single model or combination of models may be chosen.
 
@@ -83,7 +83,7 @@ Model Equations for continuous models implemented in BMDExpress 3 are shown belo
 
 **Note2:** Unlike BMDExpress2, BMDExpress3 allows the modeling of data with single replicates at each dose level and all models are tolerant of negative values, hence it is now possible to model control ratio/subtracted data
 
-### Parameters
+### EPA BMDS Parameters
 
 Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS and also found in ToxicR. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
 
@@ -94,7 +94,7 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
 - **Monotonic Poly2:** Checking the box constrains the Poly2 model to being monotonic
 - **Step Function Threshold:** Identifies models that change between any two dose levels at or more than the fraction of the total response selected by the user. For example, a value of 0.6 would identify curve fits that change between two dose levels by an amount equal to or greater than 60% of the total response across the entire study. This can be used to identify implausible (i.e. step function) fits to the data, which can then be removed in subsequent analysis steps. Values between 0.5 and 0.6 are typically effective for identifying implausible fits. However, caution should be exercised when applying the step function threshold to studies with five or fewer dose levels. Specifically, it is advisable to visually inspect the fitted data to ensure that probes with plausible responses or fits are not inadvertently removed when applying the step function as a filter in subsequent analyses. Additionally, when using the step function threshold, it is important to verify that the dose range for the study was appropriate. That is, the dose range should have been low enough to capture all plausible responses. If a plausible dose with no transcriptional effect was not achieved, the application of the step function threshold might incorrectly identify true responses as step functions at the lower end of the dose-response curve. These may inadvertently be removed later in the analysis if the step function threshold is used as a filter.
 
-#### Model Selection
+#### EPA BMDS Model Selection
 
 - **BMDL and BMDU:** Statistical lower and upper bounds on the computed benchmark dose. Choose whether to compute, and whether to include in best model selection criteria.
 - **Best Poly Model Test:**
@@ -109,7 +109,7 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
     - *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based on a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model. Note: With this option the user will need to enter a value in the "Modify BMD of flagged Hill as Best Models with Fraction of Minimum BMD". The default value for this parameter is 0.5. Warning: we do not recommend doing this if the object is to identify individual feature or gene BMD values because this can provide an inaccurate estimate of potency. 
     - *Select Next Best Model with P-Value &gt; 0.05*: The next best model will be selected that meets both the minimum AIC value and a goodness-of-fit p-Value &gt; 0.05. If another model can not be identified to replace the flagged Hill model a BMD, BMDL and BMDU value is assigned to the probe that equals 0.5*the lowest BMD, BMDL and BMDU of the best models after excluding the flagged Hill models. 
 
-### Multiple Threads
+### EPA BMDS Multiple Threads
 
 - **Number of threads:** This option allows the user to perform multiple model fit computations in parallel by utilizing multiple CPU cores. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies. Try different values to optimize in your particular situation. Open a processor monitoring utility, and observe processor utilization. Typically, utilization of >80% can be achieved when setting the number of threads to be several to 10-fold greater than the number of processor cores. The default recommendation for the number of threads is 4 times the number of cores that are available. The recommendation is less than this if the user plans to carry out additional computational tasks while modeling is being performed.
     - *N.B. increasing processor utilization by BMDExpress will hinder interactive responsiveness.*
