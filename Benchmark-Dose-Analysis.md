@@ -37,7 +37,7 @@ Lists expression data and any pre-filtering in the current workflow.
 - The Laplace and MCMC Bayesian model averaging approaches employed in BMDExpress 3 are taken from the corresponding modeling approaches in package [ToxicR package](https://github.com/NIEHS/ToxicR). The ToxicR modeling package and associated methods has undergone peer review and has been [published](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997717/). The statistical/mathematical basis of the ToxicR model averaging approach has also been [published](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9799099/).
 - 
 
-### Continuous Models
+### Continuous Models used in ToxicR model averaging
 
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models available is automatically determined by the unique number of doses comprising the dose-response data. Any single model or combination of models may be chosen.
 
