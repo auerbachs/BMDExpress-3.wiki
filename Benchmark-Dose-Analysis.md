@@ -21,6 +21,7 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 BMDExpress 3 is available for Windows, Mac and Linux operating systems, however BMD results may vary to a small extent across these operating systems due floating point calculations having some variability across code compiled for different platforms. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
 
 ### ToxicR model averaging (MA)
+- ToxicR model averaging is a Bayesian model averaging (BMA) approach that applies Bayesian inference to model selection and combines estimation across multiple models by averaging across models. When using the Bayesian approach to model fitting, we define priors that place low prior probability on model fits of low plausibility. Once individual model fits are obtained, BMA averages are based on posterior probabilities across models. Model averaging is rapidly becoming the prefered method for performing dose-response modeling with number regulatory organizations including [NIOSH](https://www.cdc.gov/niosh/docs/2020-106/default.html), [WHO](https://www.who.int/docs/default-source/food-safety/publications/chapter5-dose-response.pdf?sfvrsn=32edc2c6_5) and [EFSA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009819/) indicating their support for the use of model averaging approaches.
 
 ![Popup BMD](media/popup-bmd-toxicr.png)
 
@@ -30,7 +31,6 @@ Lists expression data and any pre-filtering in the current workflow.
 
 ### Method
 
-- Bayesian model averaging (BMA) applies Bayesian inference to model selection and combines estimation across multiple models by averaging across models. When using the Bayesian approach to model fitting, we define priors that place low prior probability on model fits of low plausibility. Once individual model fits are obtained, BMA averages are based on posterior probabilities across models. Model averaging is rapidly becoming the prefered method for performing dose-response modeling with number regulatory organizations including [NIOSH](https://www.cdc.gov/niosh/docs/2020-106/default.html), [WHO](https://www.who.int/docs/default-source/food-safety/publications/chapter5-dose-response.pdf?sfvrsn=32edc2c6_5) and [EFSA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009819/) indicating their support for the use of model averaging approaches.
 - **ToxicR MAP/Laplace Bayesian MA:** This approach to model averaging uses maximum a-posteriori estimation (MAP), which uses the mode of the posterior distribution as the parameter estimate.  Laplace approximations to the posterior are then used for constructing confidence bounds.
 - **ToxicR MCMC Bayesian MA:** This approach employs Markov chain Monte Carlo for estimating model parameters and confidence intervals.
 - In both situations (Laplace and MCMC), posterior model probabilities are estimated using the Laplace approximation to the posterior weights. These values can be thought of as the posterior belief that the model is true given the data.
@@ -50,8 +50,6 @@ Model Equations for continuous models implemented in ToxicR (BMDS 3) are shown b
 
 ### Parameters
 
-Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0). For all exponential, power and the Hill models the power parameter is restricted to be >= 1. For the linear and poly models power is a fixed value defined by the degree of the polynomial.
- 
 - **Variance:** Choose whether to use constant or non-constant variance in the modeling. 
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. The recommended default BMR factor is 1 (equivalent to 1 standard deviation), consistent with EPA recommendations for continuous data. 
 - **BMDU/L Estimation Method:** 
