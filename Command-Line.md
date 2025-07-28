@@ -133,6 +133,7 @@ The full list of fields for each section can be found below:
   * ``identifyConflictingProbeSets`` - Choice between (``true`` | ``false``)
   * ``correlationCutoffForConflictingProbeSets`` - Numeric value
   * ``bmdPValueCutoff`` - Numeric value
+  * ``bmdRSquaredCutoff`` - Numberic value
   * ``bmdBMDLRatioMin`` - Numeric value
   * ``bmduBMDRatioMin`` - Numeric value
   * ``bmduBMDLRatioMin`` - Numeric value
