@@ -82,6 +82,8 @@ The full list of fields for each section can be found below:
     * ``expModel`` - Choice between (``3`` | ``5``) [Only for exponential]
     * ``degree`` - Choice between (``1``) [Only for poly, only linear supported]
   * ``constantVariance`` - Choice between (``true`` | ``false``) [Only for CurveFit]
+  * ``bmrFactor`` - Numeric Value [Only for CurveFit]
+  * ``poly2BmrFactor`` - Numeric Value [Only for CurveFit]
 * ``bmdsConfigs``
   * ``modelConfigs``
     * ``@type`` - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
