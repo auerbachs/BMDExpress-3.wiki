@@ -142,7 +142,7 @@ The full list of fields for each section can be found below:
   * ``maxGenesInSet`` - Integer value
   * ``removeStepFunction`` - Choice between (``true`` | ``false``)
   * ``removeStepFunctionWithBMDLower``  - Choice between (``true`` | ``false``)
-  * ``removeAdverseDirection`` - Integer value
+  * ``removeAdverseDirection`` - Choice between (``1`` | ``-1`` | ``0`` | ``null``) [1 for UP; -1 for DOWN; 0 or null both directions;]
   * ``maxFoldChange`` - Numeric value
   * ``prefilterPValueMin`` - Numeric value
   * ``probeFilepath`` - File path to probe to gene mapping [Only for defined]
