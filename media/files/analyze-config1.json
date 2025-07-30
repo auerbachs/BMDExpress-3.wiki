@@ -21,7 +21,7 @@
          "foldChangeLotel":1.5,
          "pValueLotel":0.05,
          "lotelTest":2,
-         "numberOfThreads":34
+         "numberOfThreads":4
       },
       {
          "@type":"williams",
@@ -34,7 +34,7 @@
          "foldChangeLotel":1.5,
          "pValueLotel":0.05,
          "lotelTest":2,
-         "numberOfThreads":34
+         "numberOfThreads":4
       },
       {
          "@type":"curvefit",
@@ -46,7 +46,10 @@
          "foldChangeLotel":1.5,
          "pValueLotel":0.05,
          "lotelTest":2,
-         "numberOfThreads":34,
+         "bmrFactor":1.021,
+         "poly2BmrFactor":1.021,
+         "constantVariance":true,
+         "numberOfThreads":4,
          "modelConfigs":[
             {
                "@type":"hill"
@@ -57,6 +60,10 @@
             {
                "@type":"poly",
                "degree":1
+            },
+            {
+               "@type":"poly",
+               "degree":2
             },
             {
                "@type":"exp",
@@ -105,7 +112,7 @@
             "bmrFactor":1.349
          },
          "inputCategory":"williams",
-         "numberOfThreads":34
+         "numberOfThreads":4
       },
       {
          "modelConfigs":[
@@ -129,15 +136,7 @@
             },
             {
                "@type":"exp",
-               "expModel":2
-            },
-            {
-               "@type":"exp",
                "expModel":3
-            },
-            {
-               "@type":"exp",
-               "expModel":4
             },
             {
                "@type":"exp",
@@ -157,7 +156,7 @@
             "bmrFactor":1.349
          },
          "inputCategory":"anova",
-         "numberOfThreads":34
+         "numberOfThreads":4
       }
    ],
    "categoryAnalysisConfigs":[
@@ -166,6 +165,7 @@
          "removePromiscuousProbes":true,
          "removeBMDGreaterHighDose":true,
          "bmdPValueCutoff":0.1,
+         "bmdRSquaredCutoff":0.5,
          "bmdBMDLRatioMin":null,
          "bmduBMDRatioMin":null,
          "bmduBMDLRatioMin":20.0,
@@ -179,6 +179,7 @@
          "removePromiscuousProbes":true,
          "removeBMDGreaterHighDose":true,
          "bmdPValueCutoff":0.1,
+         "bmdRSquaredCutoff":0.5,
          "bmdBMDLRatioMin":null,
          "bmduBMDRatioMin":null,
          "bmduBMDLRatioMin":20.0,
@@ -192,6 +193,7 @@
          "removePromiscuousProbes":true,
          "removeBMDGreaterHighDose":true,
          "bmdPValueCutoff":0.1,
+         "bmdRSquaredCutoff":0.5,
          "bmdBMDLRatioMin":null,
          "bmduBMDRatioMin":null,
          "bmduBMDLRatioMin":20.0,
