@@ -138,6 +138,11 @@ The full list of fields for each section can be found below:
   * ``bmduBMDRatioMin`` - Numeric value
   * ``bmduBMDLRatioMin`` - Numeric value
   * ``nFoldBelowLowestDose`` - Numeric value
+  * ``minGenesInSet`` - Integer value
+  * ``maxGenesInSet`` - Integer value
+  * ``removeStepFunction`` - Choice between (``true`` | ``false``)
+  * ``removeStepFunctionWithBMDLower``  - Choice between (``true`` | ``false``)
+  * ``removeAdverseDirection`` - Integer value
   * ``maxFoldChange`` - Numeric value
   * ``prefilterPValueMin`` - Numeric value
   * ``probeFilepath`` - File path to probe to gene mapping [Only for defined]
