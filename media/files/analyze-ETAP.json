@@ -53,12 +53,10 @@
          ],
          "bmdsBestModelSelection":{
             "bestPolyTest":2,
-            "pValueCutoff":0.05,
             "bmdlBMDUUse": 1,
             "flagHillWithKParameter":true,
             "kParameterValue":3,
-            "bestModelSelectionWithFlaggedHill":2,
-            "modifyFlaggedHillWithFractionMinBMD":0.05
+            "bestModelSelectionWithFlaggedHill":2
          },
          "bmdsInputConfig":{
             "constantVariance":true,

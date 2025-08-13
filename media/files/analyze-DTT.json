@@ -1,113 +1,107 @@
 {
-   "bm2FileName":"/path/to/myfile.bm2",
-   "jsonExportFileName":"/path/to/myfile.json",
-   "overwrite":true,
-   "expressionDataConfigs":[
+   "bm2FileName": "/path/to/myfile.bm2",
+   "jsonExportFileName": "/path/to/myfile.json",
+   "overwrite": true,
+   "expressionDataConfigs": [
       {
-         "inputFileName":"/path/to/data/",
-         "hasHeaders":true,
-         "logTransformation":"BASE2",
-         "platform":"S1500_Plus_Human"
+         "inputFileName": "/path/to/data/",
+         "hasHeaders": true,
+         "logTransformation": "BASE2",
+         "platform": "S1500_Plus_Human"
       }
    ],
-   "preFilterConfigs":[
+   "preFilterConfigs": [
       {
-         "@type":"williams",
-         "pValueCutoff":0.05,
-         "useMultipleTestingCorrection":false,
-         "filterOutControlGenes":true,
-         "useFoldChange":true,
-         "numberOfPermutations":10000,
-         "foldChange":1.25,
-         "foldChangeLotel":1.5,
-         "pValueLotel":0.05,
-         "lotelTest":2,
-         "numberOfThreads":4
+         "@type": "williams",
+         "pValueCutoff": 0.05,
+         "useMultipleTestingCorrection": false,
+         "filterOutControlGenes": true,
+         "useFoldChange": false,
+         "numberOfPermutations": 10000,
+         "foldChangeLotel": 1.5,
+         "pValueLotel": 0.05,
+         "lotelTest": 2,
+         "numberOfThreads": 4
       },
       {
-         "@type":"curvefit",
+         "@type": "curvefit",
          "inputCategory": "williams",
-         "pValueCutoff":0.05,
-         "useMultipleTestingCorrection":false,
-         "filterOutControlGenes":true,
-         "useFoldChange":true,
-         "foldChange":1.25,
-         "foldChangeLotel":2.0,
-         "pValueLotel":0.05,
-         "lotelTest":2,
-         "bmrFactor":1.581,
-         "poly2BmrFactor":5.000,
-         "constantVariance":true,
-         "numberOfThreads":4,
-         "modelConfigs":[
+         "pValueCutoff": 0.05,
+         "useMultipleTestingCorrection": false,
+         "filterOutControlGenes": true,
+         "useFoldChange": false,
+         "foldChangeLotel": 2.0,
+         "pValueLotel": 0.05,
+         "lotelTest": 2,
+         "bmrFactor": 1.581,
+         "constantVariance": true,
+         "numberOfThreads": 4,
+         "modelConfigs": [
             {
-               "@type":"hill"
+               "@type": "hill"
             },
             {
-               "@type":"power"
+               "@type": "power"
             },
             {
-               "@type":"poly",
-               "degree":1
+               "@type": "poly",
+               "degree": 1
             },
             {
-               "@type":"poly",
-               "degree":2
+               "@type": "exp",
+               "expModel": 5
             },
             {
-               "@type":"exp",
-               "expModel":5
-            },
-            {
-               "@type":"exp",
-               "expModel":3
+               "@type": "exp",
+               "expModel": 3
             }
          ]
       }
    ],
-   "maConfigs":[
+   "maConfigs": [
       {
-         "method":1,
-         "modelConfigs":[
+         "method": 1,
+         "modelConfigs": [
             {
-               "@type":"hill"
+               "@type": "hill"
             },
             {
-               "@type":"power"
+               "@type": "power"
             },
             {
-               "@type":"exp",
-               "expModel":5
+               "@type": "exp",
+               "expModel": 5
             },
             {
-               "@type":"exp",
-               "expModel":3
+               "@type": "exp",
+               "expModel": 3
             }
          ],
-         "bmdsInputConfig":{
-            "constantVariance":true,
+         "bmdsInputConfig": {
+            "constantVariance": true,
             "bmrType": 2,
-            "bmrFactor":0.25
+            "bmrFactor": 0.25
          },
-         "inputCategory":"curvefit_prefilter",
-         "numberOfThreads":4
+         "inputCategory": "curvefit_prefilter",
+         "numberOfThreads": 4
       }
    ],
 
 
    "categoryAnalysisConfigs":[
       {
-         "@type":"go",
-         "removePromiscuousProbes":true,
-         "removeBMDGreaterHighDose":false,
-         "bmdRSquaredCutoff":0.6,
-         "bmdBMDLRatioMin":10.0,
-         "removeStepFunction": true,
+         "@type": "go",
+         "removePromiscuousProbes": true,
+         "removeBMDGreaterHighDose": false,
+         "bmdRSquaredCutoff": 0.6,
+         "bmdBMDLRatioMin": 10.0,
+         "removeStepFunction": false,
+         "removeStepFunctionWithBMDLower": true,
          "minGenesInSet":40,
 	 "maxGenesInSet": 500, 
-         "identifyConflictingProbeSets":true,
-         "correlationCutoffForConflictingProbeSets":0.5,
-         "goCategory":"universal"
+         "identifyConflictingProbeSets": true,
+         "correlationCutoffForConflictingProbeSets": 0.5,
+         "goCategory": "biological_process"
       }
    ]
 }
