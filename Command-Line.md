@@ -24,6 +24,10 @@ The BMDExpress 3 Command Line gives access to the full workflow of the BMDExpres
 
 -   [Example config file that reads expression data from specified files. ](media/files/analyze-config3.json)
 
+-   [Example config file representing DTT workflow ](media/files/analyze-DTT.json)
+
+-   [Example config file representing ETAP workflow ](media/files/analyze-ETAP.json)
+
 -   [Defined category analysis files to use with example analyze config files. ](media/files/defined-category-for-example-cli-analyze.zip)
 
 -   [Expression data files to use with example analyze config files. ](media/files/expression-data-for-example-cli-analyze.zip)
