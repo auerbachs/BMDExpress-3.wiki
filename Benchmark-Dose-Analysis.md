@@ -17,7 +17,7 @@ To perform BMD computations, select complete or filtered data set(s) from the *D
 [Document describing ToxicR Model Averaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC9997717/)
 
 
-### Benchmark Dose Data Options (BMDS/EPA parametric curve fitting)
+### Benchmark Dose Data Options (EPA BMDS Models)
 
 ![Popup BMD](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-bmd.png)
 
@@ -49,19 +49,17 @@ Model Equations for continuous models from the EPA BMDS software that are implem
 
 #### Parameters
 
-Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
-
-- **Maximum Iterations:** A convergence criterion for the model.
+Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0). Hill,Power and all exponential models the power parameter is restriction >1. For all exponential models and the Hill model power is restricted to be >= 1.For poly models power is a fixed value defined by the degree of the polynomial. Confidence level = 95%
 - **Confidence Level:** The statistical lower confidence limit applied to the BMD estimated by the model. The resultant lower bound on the BMD is the benchmark dose lower confidence limit (BMDL). 
 - **Constant Variance:** Assumption of what the spread of the data is across different dose levels. A constant variance (homoscedasticity) assumption posits that the variability of the response is the same at all doses. In contrast, a non-constant variance (heteroscedasticity) assumption allows the variability to change as the dose increases, often being modeled as proportional to a power of the mean response. In the case of transcriptomic data most of the time it is log transformed to meet assumptions of common statistical tests, hence it homoscedastic (exhibits constant variance) in most cases. Options are constant or non-constant.
-- **BMR Type:** Standard deviation or relative deviation. 
+- **BMR Type:** Standard deviation or relative deviation.  A relative deviation BMR is a specific percentage change from the fitted value at control. In contrast, an SD-based BMR defines the response as a change from the fitted value at control that is equal to a multiple of the standard deviation of the model. 
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation or relative deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. With continuous data EPA recommends the use of a standard deviation BMR type with a BMR factor is 1 (equivalent to 1 standard deviation) when the critical effect size is unknown. In case of gene expression (i.e. [EPA ETAP standards](https://www.epa.gov/etap)) the recommended BMR factor is 1.349. In the case of relative deviation (equivalent to a modelled fold change) in the context of gene expression thresholds can vary but empirical assessment indicates a 25% (1.25 fold change) to 50% (1.5 fold change) generally provide reliable results that tend to have greater repeatability compared to standard deviation-based BMR values.
-- **Restrict Power:** The parameter “Restrict Power” is only applied to Power model. It allows the user to restrict the power parameter to be >= 1. The default setting is restricting the power to >= 1.
-    - **Note:** For all exponential models and the Hill model power is restricted to be >= 1. For the linear and poly models power is a fixed value defined by the degree of the polynomial.
+- **BMDU/L Estimation Method:** The Wald method first approximates the variance of the BMD estimate and then uses that variance to construct a confidence interval, typically assuming a normal distribution for the estimate. In contrast, the Profile Likelihood method does not rely on a single variance estimate but instead calculates the confidence limits by finding the range of BMD values for which the log-likelihood of the model does not fall too far below its maximum value. Options: Profile likelihood or Wald/Ewald Method. 
+- **Monotonic Poly2:** When selected the poly2 model is restricted to monotonicity.
+- **Step-Function Threshold:** This evaluates the fitted curve to determine if there is a percentage of overall change that takes place between 2 dose levels (i.e. it identifies the curves that exhibit rapid/large change between two adjacent dose levels). For example if the setting is 0.5 that would identify fits where 50% or more of the response occurs between 2 dose levels based on the fit of the model.  This identifies curves that are potentially biologically implausible, that said, use of this metric in subsequent analysis steps should be carefully considered particularly when a study employs broad dose spacing (e.g. 10-fold) or a limited number of dose levels (e.g.<=5).
 
 #### Model Selection
-
-- **BMDL and BMDU:** Statistical lower and upper bounds on the computed benchmark dose. Choose whether to compute, and whether to include in best model selection criteria.
+- **BMDL and BMDU:** Statistical lower and upper bounds on the computed benchmark dose. Choose whether to compute, and whether to include in best model selection criteria. Options: Compute and utilize BMD and BMDL in best model selection; Compute and utilize BMD, BMDL and BMDU in best model selection; Compute but ignore non-convergence in best model selection; Do not compute
 - **Best Poly Model Test:**
     - *Nested Chi Square:* A nested likelihood ratio test is used to select among the linear and polynomial (2° polynomial, 3° polynomial, etc.) models followed by an Akaike information criterion (AIC) comparison (i.e., the model with the lowest AIC is selected) among the best nested model, the Hill model and the power model.
     - *Lowest AIC:* A completely AIC-based selection process is performed.
@@ -130,7 +128,7 @@ Allows user to select models they would like use to fit the data. The default is
 - **Note:** ToxicR model averaging employs priors in the curve fitting process. Those priors are as follows: 
 
 #### Parameters
-- **BMR Type:** Standard deviation or relative deviation.
+- **BMR Type:** Standard deviation or relative deviation. A relative deviation BMR is a specific percentage change from the fitted value at control. In contrast, an SD-based BMR defines the response as a change from the fitted value at control that is equal to a multiple of the standard deviation of the model. 
 - **Variance:** Assumption of what the spread of the data is across different dose levels. A constant variance (homoscedasticity) assumption posits that the variability of the response is the same at all doses. In contrast, a non-constant variance (heteroscedasticity) assumption allows the variability to change as the dose increases, often being modeled as proportional to a power of the mean response. In the case of transcriptomic data most of the time it is log transformed to meet assumptions of common statistical tests, hence it homoscedastic (exhibits constant variance) in most cases. Options are constant or non-constant.
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation or relative deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. With continuous data EPA recommends the use of a standard deviation BMR type with a BMR factor is 1 (equivalent to 1 standard deviation) when the critical effect size is unknown. In case of gene expression (i.e. [EPA ETAP standards](https://www.epa.gov/etap)) the recommended BMR factor is 1.349. In the case of relative deviation (equivalent to a modelled fold change) in the context of gene expression thresholds can vary but empirical assessment indicates a 25% (1.25 fold change) to 50% (1.5 fold change) generally provide reliable results that tend to have greater replicate study repeatability compared to standard deviation-based BMR values.
 - **Step-Function Threshold:** This evaluates the fitted curve to determine if there is a percentage of overall change that takes place between 2 dose levels (i.e. it identifies the curves that exhibit rapid/large change between two adjacent dose levels). For example if the setting is 0.5 that would identify fits where 50% or more of the response occurs between 2 dose levels based on the fit of the model.  This identifies curves that are potentially biologically implausible, that said, use of this metric in subsequent analysis steps should be carefully considered particularly when a study employs broad dose spacing (e.g. 10-fold) or a limited number of dose levels (e.g.<=5).
@@ -147,11 +145,10 @@ Allows user to select models they would like use to fit the data. The default is
 Results are tabulated in the bottom half of the window:
 
 - **Probe ID:** Unique identifier for probe/probe set ID.
-- **Genes:** All genes included in probe/probe set.
+- **Entrez Gene IDs:** Entrez Gene ID(s) that map to a probe. Hyperlinked to Entrez Gene page.
 - **Gene Symbols:** Gene symbols included in probe/probe set.
 
 When BMDS is used for curve fitting, there are columns for the "Best" model, and the other models that were computed:
-
 - **BMD:** Benchmark dose
 - **BMDL:** Lower bound of the 95% confidence interval of the benchmark dose
 - **BMDU:** Upper bound of the 95% confidence interval of the benchmark dose
@@ -165,7 +162,7 @@ When BMDS is used for curve fitting, there are columns for the "Best" model, and
 - **Prefilter P-Value:** statistical cutoff in probe selection step
 - **Prefilter Adjusted P-Value:** statistical cutoff in probe selection step, with adjustment applied
 - **Max Fold Change:** maximum fold change of all probes selected for BMD computation
-- **Max Fold Change Absolute Value**
+- **Max Fold Change Absolute Value:** Absolute value of the maximum fold change of all probes selected for BMD computation
 - **NOTEL:** No Observed Transcriptional Effect Level; highest dose that does not cause a transcriptional change in a transcript/gene.
 - **LOTEL:** Lowest Observable Transcriptional Effect Level; lowest dose resulting in transcriptional change in a transcript/gene.
 - **FC Dose Level** _\<n\>_**:** fold change at each dose level _n_
