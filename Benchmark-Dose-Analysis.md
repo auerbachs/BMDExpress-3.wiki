@@ -148,7 +148,7 @@ Results are tabulated in the bottom half of the window:
 - **Entrez Gene IDs:** Entrez Gene ID(s) that map to a probe. Hyperlinked to Entrez Gene page.
 - **Gene Symbols:** Gene symbols included in probe/probe set.
 
-When BMDS is used for curve fitting, there are columns for the "Best" model, and the other models that were computed:
+When EPA BMDS models are used for curve fitting, there are columns for the "Best" model, and the other models that were computed:
 - **BMD:** Benchmark dose
 - **BMDL:** Lower bound of the 95% confidence interval of the benchmark dose
 - **BMDU:** Upper bound of the 95% confidence interval of the benchmark dose
@@ -172,7 +172,7 @@ When BMDS is used for curve fitting, there are columns for the "Best" model, and
 - **FC Dose Level _n_:** Fold change at dose _n_.
 - For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
-In the case of GCurveP, there are columns similar to the BMDS models, plus GCurveP-specific results:
+In the case of GCurveP, there are columns similar to the EPA BMDS model results, plus GCurveP-specific results:
 
 - **fitValue:** fraction of original signal preserved after GCurveP treatment
 - **Excecution Complete:** true or false; indicates whether computation completed under the selected initial conditions
@@ -244,9 +244,9 @@ Finally, you export an image of the plot by right clicking on the image and sele
 
 The default visualizations are:
 
-- **BMDS Model Counts**
+- **EPA BMDS Model Counts**
 
-    ![BMDS model counts](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/bmds-model-counts.png?raw=true)
+    ![EPA BMDS model counts](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/bmds-model-counts.png?raw=true)
 - **Best BMD Vs. Best BMDL**
 
     ![Best BMD Best BMDL](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
