@@ -29,7 +29,7 @@
     - [Benchmark Dose Data Options; ToxicR Model Averaging](Benchmark-Dose-Analysis/#benchmark-dose-data-options-toxicr-model-averaging-ma)
     - [Benchmark Dose Data Options; EPA BMDS modelling](Benchmark-Dose-Analysis/#benchmark-dose-data-options)
     - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
-    - [Benchmark Dose Results](Benchmark-Dose-Analysis/#benchmark-dose-results)
+    - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-results)
     - [Benchmark Dose Visualizations](Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
     - [Benchmark Dose Analysis Visualization Filters](Benchmark-Dose-Analysis#benchmark-dose-analysis-visualization-filters#benchmark-dose-analysis-visualization-filters)
     - [GcurveP](GcurveP)
