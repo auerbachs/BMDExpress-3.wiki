@@ -26,8 +26,8 @@
     - [Data Filtering Results](Statistical-and-Fold-Change-Prefiltering#data-filtering-results)
     - [Statistical Filtering Visualizations](Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
+    - [Benchmark Dose Data Options; EPA BMDS modelling](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-data-options-epa-bmds-models)
     - [Benchmark Dose Data Options; ToxicR Model Averaging](Benchmark-Dose-Analysis/#benchmark-dose-data-options-toxicr-model-averaging-ma)
-    - [Benchmark Dose Data Options; EPA BMDS modelling](Benchmark-Dose-Analysis/#benchmark-dose-data-options)
     - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
     - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-results)
     - [Benchmark Dose Visualizations](Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
