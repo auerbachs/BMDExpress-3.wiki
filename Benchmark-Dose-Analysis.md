@@ -228,10 +228,31 @@ This section provides a summary of the single model that best fits the data acco
 - **Best BMDU/BMDL** and **Best BMDU/BMD**: These ratios are precision metrics for the best model. The `BMDU/BMDL` ratio is particularly useful, as a value of 1 indicates perfect precision, while a larger value indicates a wider confidence interval and more uncertainty.
 - **All other Best**-specific outputs (e.g., `RSquared`, `Z-Score`, `Fold Change`) provide the same detailed information as the individual model outputs, but they are focused on the one best-fitting model.
 
-In the case of GCurveP, there are columns similar to the EPA BMDS model results, plus GCurveP-specific results:
+GCurveP Model Specific Outputs
+GCurveP BMD, GCurveP BMDL, GCurveP BMDU: These are the core BMD estimates derived from the G-CurveP method. They represent the point of departure and its confidence bounds.
 
-- **fitValue:** fraction of original signal preserved after GCurveP treatment
-- **Excecution Complete:** true or false; indicates whether computation completed under the selected initial conditions
+GCurveP BMR: This is the specific Benchmark Response value used for the G-CurveP calculation. Unlike standard models, it is often expressed in terms of a biological change rather than a standard deviation.
+
+GCurveP fitValue: A metric used to assess the quality of the G-CurveP fit.
+
+GCurveP BMD AUC, GCurveP BMDL AUC, GCurveP BMDU AUC: These outputs provide a BMD based on the Area Under the Curve (AUC) of the dose-response plot. This is a unique feature of G-CurveP. The AUC is a holistic measure of the overall response magnitude across the dose range. A BMD based on AUC is useful for comparing the total impact of different chemicals.
+
+GCurveP BMD wAUC, GCurveP BMDL wAUC, GCurveP BMDU wAUC: The w indicates a weighted AUC, where the area is weighted by the dose. This gives more importance to responses at higher doses. These values are useful for understanding the dose-weighted impact.
+
+GCurveP adverseDirection: This indicates whether the G-CurveP fit predicts an overall up- or down-regulation of the gene.
+
+GCurveP BMD/BMDL: This is a precision metric for the G-CurveP BMD.
+
+GCurveP Execution Complete: A flag indicating if the model-fitting process was successful.
+
+GCurveP Baseline: The estimated baseline gene expression at zero dose.
+
+GCurveP Weighted STD DEV: The weighted standard deviation of the response, which provides a measure of the data's variability that the model accounts for.
+
+GCurveP Is Step Function Less Than Lowest Dose: A flag for non-ideal fits that show a sharp, step-like change below the lowest tested dose.
+
+Parameters Not Calculated with G-CurveP
+Best Z-Score, Best Modelled Response BMR Multiples, Best BMD/Low Dose, Best BMD/High Dose, Best BMD Response/Low Dose Response, Best BMD Response/High Dose Response, Best Model Fold Change: These parameters are typically calculated from standard parametric models (like Hill or Power). The G-CurveP method uses a different, non-parametric approach and does not produce these specific outputs. This is important to note for documentation, as it explains why certain columns are blank or flagged as "Not calculated."
 
 #### Curve Viewer
 
