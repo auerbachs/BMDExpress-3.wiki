@@ -38,7 +38,7 @@ The BMDExpress 3 Command Line gives access to the full workflow of the BMDExpres
 
 ``--config-file``
 
-The configuration file has four main configuration sections which are ``expressionDataConfigs``, ``preFilterConfigs``, ``bmdsConfigs``, and ``categoryAnalysisConfigs``.
+The configuration file has five main configuration sections which are ``expressionDataConfigs``, ``preFilterConfigs``, ``bmdsConfigs``, ``maConfigs`` and ``categoryAnalysisConfigs``.
 
 The ``expressionDataConfigs`` section is used to detail the initial input file containing the expression data. It contains fields to describe the platform the data comes from as well as whether or not the data was log transformed or not. Each instance of this section will create a single expression data output in the final bm2 file. 
 
