@@ -253,7 +253,7 @@ This section provides a summary of the single model that best fits the data acco
 
 - **GCurveP Is Step Function Less Than Lowest Dose**: A flag for non-ideal fits that show a sharp, step-like change below the lowest tested dose.
 
-*** Parameters Not Calculated with G-CurveP
+### Parameters Not Calculated with G-CurveP
 - **Best Z-Score, Best Modelled Response BMR Multiples, Best BMD/Low Dose, Best BMD/High Dose, Best BMD Response/Low Dose Response, Best BMD Response/High Dose Response, Best Model Fold Change**: These parameters are typically calculated from standard parametric models (like Hill or Power). The G-CurveP method uses a different, non-parametric approach and does not produce these specific outputs. This is important to note for documentation, as it explains why certain columns are blank or flagged as "Not calculated."
 
 #### Curve Viewer
