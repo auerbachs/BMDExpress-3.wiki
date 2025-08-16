@@ -171,132 +171,54 @@ The tabular output from functional classification analysis consists of an identi
 
 <details>
   <summary>Click to view list of functional classification results.</summary>
+BMD Express 3's **Functional Classification** tool is a powerful results interpretation feature. It moves beyond individual gene analysis to examine dose-response relationships at a higher level, focusing on **gene sets** rather than single genes. The core idea is to see if a group of genes that share a common function (e.g., a biological process, a signaling pathway) shows a collective response to a chemical exposure. This is called **enrichment analysis**.
 
-- **Analysis:** When multiple selections have been made in the Data Selection Area, the Analysis column contains the experiment's name as displayed in the Data Selection Area.
-- **GO/Pathway/Gene Set ID:** Category identifier. In the case of GO ID, may be double-clicked to open the corresponding AmiGO web page for the chosen category.
-- **GO Level:** The level in the hierarchy of the specific GO category.
-- **GO/Pathway/Gene Set Name:** Name of the GO category, Reactome pathway, or user-defined gene set name.
-- **All Genes (Expression Data):** Total number of genes in the loaded "Expression Data" that are on the selected array and that have been assigned to the category/pathway. **Note1:** It is sometimes the case that the end user will perform a statistical filter outside of BMDExpress and then only load the "Expression Data" for those probes that pass the filter. This column is meant to reflect the category gene counts of the filtered data loaded by the user. **Note2:** The number in this column can differ from "All Genes(Platform)" for a number of reasons, 1) a fraction of probes on the platform were contained in the Expression Data File, 2) In the case where all probes on platform were contained in the expression data file, the user likely selected "Remove Promiscuous Probes" in the Functional Classification set up and are therefore no longer associated with the gene set. 
-- **All Genes (Platform):** Total number of genes on the selected array that have been assigned to the category/pathway.
-- **Input Genes:** Total number of genes that passed the pre-filter (e.g. ANOVA) and BMD analyses that were assigned to the category and included in Functional Classification analysis.
-- **Genes with BMD &lt;= Highest Dose:** Number of genes that have BMD values &lt; highest dose.
-- **Genes with BMD p-Value &gt;=:** Number of genes with fit p-values&gt; the designated value in the set up.
-- **Genes with BMD/BMDL &lt;=:** Number of genes with BMD/BMDL ratios &lt; than the designated value in the set up.
-- **Genes with BMDU/BMD &lt;=:** Number of genes with BMDU/BMD ratios &lt; than the designated value in the set up.
-- **Genes with BMDU/BMDL &lt;=:** Number of genes with BMDU/BMDL ratios &lt; than the designated value in the set up.
-- **Genes with BMD &lt;= N-Fold Lowest Positive Dose:** Number of genes with BMD values &gt; N-fold below the lowest positive dose.
+The tool first partitions all responsive genes into predefined classes. It then runs a **Fisher's Exact Test** to see if a particular class is **significantly enriched** with responsive genes. Finally, it provides summary statistics for the BMD values of all the genes within that enriched class, giving you a comprehensive picture of the toxicity at a functional level. 
 
-- **Genes that Passed All Filters:** Total number of genes that passed all [filters](overview-of-the-main-view.md#filters-panel) if they are are applied.
-- **Fisher’s Exact Left-tailed P-Value:** P-value of the enrichment analysis of the gene sets that indicates significant under representation of responsive genes in a gene set. Calculations are based on All genes(platform).
-- **Fisher’s Exact Right-tailed P-Value:** P-value of the enrichment analysis of the gene sets that indicates significant over representation of responsive genes in a gene set. Calculations are based on All genes(platform).
-- **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets  based on Fischer's Exact Two-Tailed test. A low p-value here could indicate either significant over or under representation based on what would be expected by random chance. Calculations are based on All genes(platform).
+***
 
-    The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is described here](http://mathworld.wolfram.com/FishersExactTest.html).
+### 1. GO, Pathway, and Gene Classification
 
-    |                 | **\# genes related to Category Term** | **\# genes not related to Category Term** |
-    |-----------------|---------------------------------------|-------------------------------------------|
-    | **with BMD**    | *a*                                   | *b*                                       |
-    | **without BMD** | *c*                                   | *d*                                       |
+These three classification types are all very similar in their output parameters, but they differ in the gene sets they analyze.
 
-    The parameters are:
+- **GO (Gene Ontology)**: The Gene Ontology is a widely used classification system for gene products. It organizes genes into a hierarchical structure based on their **Molecular Function**, **Biological Process**, and **Cellular Component**. Analyzing BMDs by GO term helps you understand if a specific biological process, like "oxidative stress" or "apoptosis," is sensitive to the chemical.
+- **Pathway**: This option groups genes into known biological pathways, such as those from the **KEGG** or **Reactome** databases. This is useful for identifying if a particular signaling cascade, metabolic pathway, or disease-related pathway is being affected by the exposure.
+- **Gene**: This is a unique classification where each individual gene is its own "class." It's essentially a way to run the BMD analysis for individual genes within the functional classification framework. The outputs will be similar to the main BMD analysis, but presented in a summary format.
 
-    1. Number of genes that are related to the Category term that have a BMD value and pass all filters applied in functional classification set up.
-    2. Number of genes that are not related to the Category term that have a BMD value and pass all filters applied in functional classification set up.
-    3. Number of genes that are related to the Category term that do not have a BMD value.
-    4. Number of genes that are not related to the Category term and do not have a BMD value.
+***
 
-    For each category returned by the Category Analysis we ran the test for by creating the 2x2 matrix and passing it to the Fisher's Exact Test function.
-- **Fisher's A parameter:** Number of genes that are related to the Category term that have a BMD value and pass all filters applied in functional classification set up.
-- **Fisher's B parameter:** Number of genes that are not related to the Category term that have a BMD value and pass all filters applied in functional classification set up.
-- **Fisher's C parameter:** Number of genes that are related to the Category term that do not have a BMD value.
-- **Fisher's D parameter:** Number of genes that are not related to the Category term and do not have a BMD value.
-- **Percentage:** The percentage of the total number of genes on the array (All Genes (Platform)) that were used as input from the *Benchmark Dose Analysis* and had a reportable BMD based on the filter criteria in the setup of the Functional Classification.
-- **Gene IDs:** The Entrez Gene identifiers from the probe/probe sets used as input from the *Benchmark Dose Analysis*.
-- **Gene Symbols:** The unique gene symbols linked to Gene IDs used as input from the “Benchmark Dose Analysis
-- **Probe IDs**: The Affymetrix probe set or Agilent probe identifiers used as input from the *Benchmark Dose Analysis*.
-- **Genes with Conflicting Probe Sets:** If the “Identify Conflicting Probe Sets” option was selected, the Entrez Gene identifiers of genes with conflicting probe sets or probes will be displayed. The correlation coefficient for each identifier is provided in parentheses.
-- **BMD Mean:** The mean benchmark dose (BMD) for the genes in the category. This is the mean for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMD Median:** The median benchmark dose (BMD) for the genes in the category. This is the median for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMD Minimum:** The minimum benchmark dose (BMD) for the genes in the category. This is the minimum for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMD Standard Deviation:** The standard deviation of the benchmark dose (BMD) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMD wMean:** The weighted mean benchmark dose (BMD) for the genes in the category. This is the mean for only those genes that had a calculated BMD with the goodness-of-fit *p*-value from the *Benchmark Dose Analysis* as the weight.
-- **BMD wSD:** The standard deviation of the benchmark dose (BMD) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD with the goodness-of-fit *p*-value from the *Benchmark Dose Analysis* as the weight.
-- **BMDL Mean:** The mean benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the mean for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMDL Median:** The median benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the median for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMDL Minimum:** The minimum benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the minimum for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMDL Standard Deviation:** The standard deviation of the benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
-- **BMDL wMean:** The weighted mean benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the mean for only those genes that had a calculated BMD with the goodness-of-fit *p*-value from the *Benchmark Dose Analysis* as the weight.
-- **BMDL wSD:** The standard deviation of the benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD with the goodness-of-fit *p*-value from the *Benchmark Dose Analysis* as the weight.
-- **BMDU Mean:** The mean benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the mean for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
-- **BMDU Median:** The median benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the median for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
-- **BMDU Minimum:** The minimum benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the minimum for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
-- **BMDU Standard Deviation:** The standard deviation of the benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
-- **BMDU wMean:** The weighted mean benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the mean for only those genes that had a calculated BMD with the goodness-of-fit p-value from the *Benchmark Dose Analysis* as the weight.
-- **BMDU wSD:** The standard deviation of the benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD with the goodness-of-fit p-value from the *Benchmark Dose Analysis* as the weight.
-- **5th Percentile Index:** This is the Nth gene number that represents the 5th percentile for all the genes in the category. The value is zero-based and a 0.5 value means that it falls between two values. For example if there are 100 genes in a category the 5th gene would represent the 5th percentile. If there were 50 genes in a category then the 2nd or 3rd gene (represented in the table as "1.5") would represent the 5th percentile
-- **BMD at 5th Percentile of Total Genes:** The benchmark dose (BMD) at the 5th percentile for all genes in the GO category/Gene set (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes exhibited dose responsive behavior and passed all filters, the 15 genes would be rank ordered by their BMDs and the BMD corresponding to the 5th ranked gene would be selected as the BMD of the GO category/gene set.
-- **BMDL at 5th Percentile of Total Genes:** The benchmark dose lower bound (BMDL) at the 5th percentile for all genes in the GO category/Gene set (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes exhibited dose responsive behavior and passed all filters, the 15 genes would be rank ordered by their BMDLs and the BMDL corresponding to the 5th ranked gene would be selected as the BMDL of the GO category/gene set.
-- **BMDU at 5th Percentile of Total Genes:** The benchmark dose upper bound (BMDU) at the 5th percentile for all genes in the GO category/Gene set (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes exhibited dose responsive behavior and passed all filters, the 15 genes would be rank ordered by their BMDUs and the BMDU corresponding to the 5th ranked gene would be selected as the BMDU of the GO category/gene set.
-- **10th Percentile Index:** This is the Nth gene number that represents the 10th percentile for all the genes in the category. The value is zero-based and a 0.5 value means that it falls between two values. For example if there are 100 genes in a category the 10th gene would represent the 10th percentile.
-- **BMD at 10th Percentile of Total Genes:** The benchmark dose (BMD) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes were run in the Benchmark Dose Analyses, the 15 genes would be rank ordered by their BMDs and the BMD for the 10th gene would be selected.
-- **BMDL at 10th Percentile of Total Genes:** The benchmark dose lower bound (BMDL) at the 10th percentile for all genes in the GO category/Gene set (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes exhibited dose responsive behavior and passed all filters, the 15 genes would be rank ordered by their BMDLs and the BMDL corresponding to the 10th ranked gene would be selected as the BMDL of the GO category/gene set.
-- **BMDU at 10th Percentile of Total Genes:** The benchmark dose upper bound (BMDU) at the 10th percentile for all genes in the GO category/Gene set (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes exhibited dose responsive behavior and passed all filters, the 15 genes would be rank ordered by their BMDUs and the BMDU corresponding to the 10th ranked gene would be selected as the BMDU of the GO category/gene set.
-- **BMD List:** List of BMD values for genes in the set.
-- **BMDL List:** List of BMD values for genes in the set.
-- **BMDU List:** List of BMDU values for genes in the set.
-- **Probes with Adverse Direction Up:** The number of probe sets or probes in the GO category for which the final adverse direction was in the up (i.e., increased) direction.
-- **Probes with Adverse Direction Down:** The number of probe sets or probes in the GO category for which the final adverse direction was in the down (i.e., decreased) direction.
-- **Genes with Adverse Direction Up:** Number of genes in a set that exhibit adverse direction up.
-- **Genes Up List:** Genes (Entrez Gene IDs) with an *up* adverse direction.
-- **Genes Up Probes List:** Probes/probe sets with an *up* adverse direction.
-- **Genes Up BMD Mean:** BMD means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMD Median:** BMD medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up SD:** BMD standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMDL Mean:** BMDL means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMDL Median:** BMDL medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMDL SD:** BMDL standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMDU Mean:** BMDU means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMDU Median:** BMDU medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **Genes Up BMDU SD:** BMDU standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
-- **BMD List (up):** Semi-colon separated list of BMD values. Corresponds with the *Genes Up List*.
-- **BMDL List (up):** Semi-colon separated list of BMDL values. Corresponds with the *Genes Up List*.
-- **BMDU List (up):** Semi-colon separated list of BMDU values. Corresponds with the *Genes Up List*.
-- **Genes with Adverse Direction Down:** Number of genes in a set that exhibit adverse direction down.
-- **Genes Down List:** Genes (Entrez Gene IDs) with a *down* adverse direction.
-- **Genes Down Probes List:** Probes/probe sets with a *down* adverse direction.
-- **Genes Down BMD Mean:** BMD means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMD Median:** BMD medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down SD:** Standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMDL Mean:** BMDL Means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMDL Median:** BMDL Medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMDL SD:** BMDL standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMDU Mean:** BMDU means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMDU Median:** BMDU medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **Genes Down BMDU SD:** BMDU standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
-- **BMD List (Down):** BMD values. Corresponds with the *Genes Down List*.
-- **BMDL List (Down):** BMDL values. Corresponds with the *Genes Down List*.
-- **BMDU List (Down):** BMDU values. Corresponds with the *Genes Down List*.
-- **Genes with Adverse Direction Down:** List of genes in which adverse direction of model was down.
-- **Genes Conflict List:** Genes (Entrez Gene IDs) with probes that were not correlated above the designated threshold in the set up for the Functional Classification.
-- **Genes Conflict Probes List:** Probes mapping to the same gene that were not correlated above the designated threshold in the set up for the Functional Classification.
-- **BMD List (Conflict):** BMD values from the conflicted probes.
-- **BMDL List (Conflict):** BMDL values from the conflicted probes.
-- **BMDU List (Conflict):** BMDU values from the conflicted probes.
-- **Model Counts:** Semi-colon separated entries for model counts denoting the model, total number of genes for that model, and the percentage of total model fits that model accounts for (e.g., Hill 2,2(0.25); etc…).
-- **Mean Fold Change:** Mean fold change of the absolute value of the fold change values for the genes in the category.
-- **Total Fold Change:** Summed fold change of the absolute value of the fold change values for the genes in the category.
-- **Standard Deviation Fold Change:** Standard deviation of the absolute value of the fold change values for the genes in the category
-- **Median Fold Change:** Median fold change of the absolute value of the fold change values for the genes in the category.
-- **Lower Bound of the 95% confidence interval-BMD:** Lower bound of the 95% confidence interval of the BMD values (assumes normal distribution)
-- **Upper Bound of the 95% confidence interval-BMD:** Upper bound of the 95% confidence interval of the BMD values (assumes normal distribution)
-- **Lower Bound of the 95% confidence interval-BMDL:** Lower bound of the 95% confidence interval of the BMDL values (assumes normal distribution)
-- **Upper Bound of the 95% confidence interval-BMDL:** Upper bound of the 95% confidence interval of the BMDL values (assumes normal distribution)
-- **Lower Bound of the 95% confidence interval-BMDU:** Lower bound of the 95% confidence interval of the BMDU values (assumes normal distribution)
-- **Upper Bound of the 95% confidence interval-BMDU:** Upper bound of the 95% confidence interval of the BMDU values (assumes normal distribution)
-- **Overall Direction:** "Up" indicates > 60% genes in the category show up-regulation, "Down" indicates >60% show down-regulation and "Conflict" indicates neither "Up" or "Down" criteria were met.
-- **Percent Genes With Overall Direction Up:** Fraction of genes that are up-regulated based on adverse direction up of genes.
-- **Percent Genes With Overall Direction Down:** Fraction of genes that are down-regulated based adverse direction down of genes.
-- **Percent Genes With Overall Direction Conflict:** Fraction of genes that have probes that are both down and up-regulated (i.e. one probe down-regulated and another up-regulated).
+### 2. Common Outputs (Shared Across All Classification Types)
+
+- **GO/Pathway/Gene Set/Gene ID and Name**: These are the identifiers and names of the functional class being analyzed (e.g., a specific GO term or a KEGG pathway name).
+- **GO Level**: This output is specific to **GO** analysis and indicates the hierarchical level of the GO term. Lower levels are more specific, while higher levels are broader.
+- **All Genes (Expression Data)** and **All Genes (Platform)**: These values represent the total number of genes in the original expression dataset and on the microarray platform. They provide context for the size of the gene universe.
+- **Input Genes**: The total number of genes that passed the prefilter step and were used for the BMD analysis.
+- **Genes with BMD <= Highest Dose** and **Genes with BMD/BMDL <= X**: These are user-defined filters used to select only the most relevant genes. The first filters for genes with a BMD within the tested dose range, and the second filters for genes with a high-precision BMD.
+- **Genes That Passed All Filters**: The number of genes in the current class that met all the filtering criteria.
+- **Fisher's A, B, C, D Parameters**: These are the four numbers from the **Fisher's Exact Test contingency table**. They are crucial for understanding the enrichment of the gene set.
+    - **A**: The number of genes in the class that passed the filters.
+    - **B**: The number of genes not in the class that passed the filters.
+    - **C**: The number of genes in the class that did not pass the filters.
+    - **D**: The number of genes not in the class that did not pass the filters.
+- **Fisher's Exact Left, Right, Two Tail P-Value**: These are the results of the Fisher's Exact Test. The **two-tail p-value** is the most common and indicates if the class is significantly enriched with responsive genes. A low p-value (e.g., < 0.05) suggests a significant enrichment.
+- **Percentage**: The percentage of genes in the class that passed the filters.
+- **Entrez Gene IDs, Gene Symbols, Probe IDs**: Lists of the identifiers for all the genes included in the current functional class.
+- **Genes with Conflicting Probesets**: The number of genes where multiple probesets on the microarray gave conflicting results (e.g., one was up-regulated and another was down-regulated).
+- **BMD/BMDL/BMDU Mean, Median, Minimum, Standard Deviation, wMean, wSD**: These are the summary statistics for the BMD, BMDL, and BMDU values of all the genes within the functional class. The mean and median provide a central tendency, while the standard deviation gives a measure of spread. The **wMean** (weighted mean) and **wSD** (weighted standard deviation) are weighted by the quality of the model fit. These values provide a single, representative point of departure for the entire functional group. The **minimum** values are often of interest for identifying the most sensitive genes within a class.
+- **Percentile Index, BMD/BMDL/BMDU at 5th and 10th Percentile**: These values identify the BMDs at the 5th and 10th percentiles for all genes in the analysis, or for genes within a specific class. They represent the BMDs of the most sensitive genes and are often used as a more conservative point of departure for risk assessment.
+- **BMD/BMDL/BMDU List**: A list of all the individual BMD values for the genes in the functional class.
+- **Probes with Adverse Direction Up/Down, Genes with Adverse Direction Up/Down**: The number of probes and genes that are either up- or down-regulated. This helps you understand the overall direction of the biological effect.
+- **Genes Up/Down Lists and Probes Lists**: Lists of the identifiers for genes and probes that are either up- or down-regulated.
+- **Genes Up/Down BMD/BMDL/BMDU Mean, Median, SD**: Summary statistics for BMD, BMDL, and BMDU values, broken down by the direction of regulation. This allows you to see if up-regulated genes are, on average, more or less sensitive than down-regulated genes.
+- **BMD/BMDL/BMDU list (up/down)**: Lists of the individual BMD values, broken down by direction.
+- **Genes with Adverse Conflict Count, Genes Conflict List**: The number of genes with a conflicting direction of regulation (e.g., some probes are up, others are down).
+- **Model Counts**: A tally of how many times each type of BMD model (e.g., Hill, Power) was the best-fitting model for the genes in this class.
+- **Mean, Median, Min, Max, Standard Deviation Fold Change**: Summary statistics for the fold change values of the genes in the class.
+- **Confidence Intervals for BMD/BMDL/BMDU**: These values provide a confidence range for the mean BMD, BMDL, and BMDU values for the entire gene set, offering a measure of uncertainty for the group-level summary.
+- **Overall Direction, Percent Genes With Overall Direction Up/Down/Conflict**: These metrics provide a high-level summary of the most prevalent direction of regulation within the class.
+- **Genes with BMD RSquared >= X**: The number of genes in the class whose best-fitting model had an R-squared value above a user-defined threshold. This is a quality control filter.
+- **Min/Median/Max/Mean Model Fold Change**: Summary statistics for the modeled fold change values at the BMD.
+- **Min/Median/Max/Mean Z-Score**: Summary statistics for the Z-scores, indicating the standardized magnitude of response for the group.
 </details>  <br />
  
 <details>
