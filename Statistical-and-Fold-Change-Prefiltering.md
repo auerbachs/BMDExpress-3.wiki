@@ -109,22 +109,63 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 
 Results are tabulated in the results table. Output consists of:
 
-- **Probe ID:** Unique identifier for the probe/probe set in the row.
-- **Gene ID:** List of genes included in unique probe/probe set.
-- **Gene Symbol:** Gene symbols included in probe/probe set.
-- **Df1:** Between dose group degrees of freedom (ANOVA only)
-- **Df2:** Within dose group degrees of freedom (ANOVA only)
-- **F-Value:** F-value from the one-way ANOVA. An F-value is defined as the variation between sample means / variation within the samples.
-- **Unadjusted P-Value:** Nominal P-value from the test performed
-- **Adjusted P-Value:** P-value following Benjamini-Hochberg correction
-- **Max Fold Change:** Maximum value for all fold change dose levels.
-- **Max Fold Change Unsigned:** Absolute value of the Maximum value for all fold change dose levels.
-- **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
-- **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and "D" indicates down-regulation. Each dose is compared to the previous dose. For example if you run a 4 dose study including "0" dose the profile of UUD indicates that the probe trend increased for the first 2 positive dose levels and decreased at the 3rd (ORIOGEN only)
-- **NOTEL/LOTEL T-Test p-Value level _n_:** (ORIOGEN and Williams only)
-- **NOTEL:** <u>*N*</u>o <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Highest dose at which there was not an observed transcriptional effect for a transcript/gene.
-- **LOTEL:** <u>*L*</U>owest <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Lowest dose at which there was an observed transcriptional change a the transcript/gene.
+The **prefilter step** in BMD Express is the first stage of the analysis workflow, designed to quickly identify which gene expression datasets show a statistically significant response to dose. This initial screening process allows you to filter out thousands of genes that show no effect, making the subsequent, more computationally intensive BMD modeling much faster. There are four different prefilter tests available, each with its own statistical approach.
 
+***
+
+### 1. One-Way ANOVA
+
+The **One-Way ANOVA (Analysis of Variance)** prefilter is a classic statistical test that compares the means of three or more groups to determine if there are significant differences between them. In the context of a dose-response study, it tests whether there are statistically significant differences in gene expression between the control group and any of the treated dose groups. A significant p-value from an ANOVA test suggests that a dose-dependent change is occurring, though it doesn't specify the dose where the effect starts or if the effect is monotonic.
+
+- **Df1, Df2**: The degrees of freedom for the F-test. **Df1** is the number of treatment groups minus one, and **Df2** is the total number of samples minus the number of treatment groups. These values are used to determine the statistical significance of the F-value.
+- **F-Value**: The F-statistic from the ANOVA test. A higher F-value indicates a greater difference between the group means relative to the variability within the groups.
+- **Unadjusted P-Value**: The raw p-value from the ANOVA test. A low p-value (e.g., < 0.05) suggests a significant difference between at least one of the dose groups and the control.
+- **Adjusted P-Value**: The p-value after applying a multiple testing correction (e.g., Benjamini-Hochberg). This is the more reliable value for determining significance when analyzing thousands of genes simultaneously.
+- **Max Fold Change**: The maximum observed fold change across all dose levels. It provides a quick look at the largest biological effect.
+- **Max Fold Change Unsigned**: The absolute value of the maximum fold change, useful for ranking genes by magnitude of response regardless of direction.
+- **FC Dose Level 1-8**: The fold change values at each specific dose level. These are the raw, observed data points that show the expression change at each dose.
+- **NOTEL/LOTEL T-Test p-Value Level 1-8**: These are the p-values from a two-sample t-test comparing each individual dose group to the control group. A p-value below the significance threshold at a specific level helps determine the **Lowest Observed Effect Level (LOTEL)**, and the highest dose with an insignificant p-value determines the **No Observed Effect Level (NOTEL)**.
+- **NOTEL**: The highest dose at which no statistically significant effect was observed.
+- **LOTEL**: The lowest dose at which a statistically significant effect was observed.
+
+***
+
+### 2. Williams Trend Test
+
+The **Williams Trend Test** is a specific type of statistical test used for dose-response data. It's designed to detect a **monotonic (unidirectional)** dose-response relationship. It tests whether the mean response increases or decreases with increasing dose. This is a more powerful and appropriate test than a general ANOVA if you expect the response to consistently change with dose. 
+
+- **Unadjusted P-Value, Adjusted P-Value**: These are the raw and multiple-testing-corrected p-values from the Williams trend test. A significant p-value indicates a statistically significant monotonic trend. This is the primary output for filtering.
+- **Max Fold Change, Max Fold Change Unsigned**: Same as the ANOVA prefilter, these provide the maximum observed biological effect.
+- **FC Dose Level 1-8**: The raw fold change values at each dose level.
+- **NOTEL/LOTEL T-Test p-Value Level 1-8**: These t-test p-values are used to identify the NOTEL and LOTEL, similar to the ANOVA prefilter.
+- **NOTEL, LOTEL**: The No-Observed-Effect Level and Lowest-Observed-Effect Level determined by the t-tests.
+
+***
+
+### 3. Curve-Fit Prefilter
+
+The **Curve-Fit Prefilter** is a more sophisticated approach that actually fits a dose-response model to each gene's data, but with simplified statistical criteria. It's essentially a fast, preliminary BMD analysis. It checks if a good-fitting BMD model can be found and if the resulting BMDL is below a certain threshold. It's useful for finding genes that not only show a response but also fit a predictable dose-response curve.
+
+- **Best Model**: The name of the dose-response model (e.g., Hill, Power, Exponential) that provided the best fit to the data for this gene.
+- **Best BMD, Best BMDL**: The Benchmark Dose and its lower confidence limit from the best-fitting model. These are preliminary estimates and are not as rigorously vetted as the final BMD analysis results.
+- **Goodness of Fit**: This is a statistical metric (often a p-value or a goodness-of-fit value) that indicates how well the best-fitting model describes the data.
+- **Max Fold Change, Max Fold Change Unsigned**: Same as the other prefilters.
+- **FC Dose Level 1-8**: The raw fold change values at each dose.
+- **NOTEL/LOTEL T-Test p-Value Level 1-8**: These p-values are used to determine the NOTEL and LOTEL.
+- **NOTEL, LOTEL**: The No-Observed-Effect Level and Lowest-Observed-Effect Level.
+
+***
+
+### 4. Oriogen
+
+The **Oriogen** prefilter is a non-parametric method specifically designed for analyzing complex, non-monotonic gene expression data, often referred to as "omics" data. It works by identifying a dose-response "profile" for each gene and then comparing that profile to a null distribution to determine significance. It is particularly useful for detecting effects that do not follow a simple, predictable trend, such as U-shaped or inverted U-shaped curves.
+
+- **Unadjusted P-Value, Adjusted P-Value**: The raw and multiple-testing-corrected p-values from the Oriogen test. A significant p-value indicates that the gene's dose-response profile is statistically different from a null profile (i.e., it is responsive to dose).
+- **Max Fold Change, Max Fold Change Unsigned**: Same as the other prefilters.
+- **FC Dose Level 1-8**: The raw fold change values at each dose.
+- **Profile**: A unique output for Oriogen. This is a code or identifier that represents the specific dose-response pattern (e.g., a simple monotonic increase, a U-shaped curve, etc.) that the algorithm identified for the gene. This is very useful for categorizing and interpreting the type of response.
+- **NOTEL/LOTEL T-Test p-Value Level 1-8**: These p-values are used to determine the NOTEL and LOTEL.
+- **NOTEL, LOTEL**: The No-Observed-Effect Level and Lowest-Observed-Effect Level.
 ![Main ANOVA complete](media/main-anova-complete.png)
 
 At the top of the main panel, there is a set of [toggles](overview-of-the-main-view.md#toggles-panel) that control various aspects of the prefilter analysis results view.
