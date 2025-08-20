@@ -116,6 +116,7 @@ The full list of fields for each section can be found below:
     * ``constantVariance`` - Choice between (``true`` | ``false``)
     * ``bmrFactor`` - Numeric value
     * ``bmdUBmdLEstimationMethod`` Choice between (``1`` | ``2``) [1 for Profile Likelihood; 2 for Wald, Ewald Method] (Default = 1)
+    * ``stepFunctionThreshold`` - Numberic value
   * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
@@ -128,6 +129,7 @@ The full list of fields for each section can be found below:
   * ``bmdsInputConfig``
     * ``constantVariance`` - Choice between (``true`` | ``false``) 
     * ``bmrFactor`` - Numeric value
+    * ``stepFunctionThreshold`` - Numberic value
   * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
