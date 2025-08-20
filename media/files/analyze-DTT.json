@@ -80,7 +80,8 @@
          "bmdsInputConfig": {
             "constantVariance": true,
             "bmrType": 2,
-            "bmrFactor": 0.25
+            "bmrFactor": 0.25,
+            "stepFunctionThreshold": 0.5
          },
          "inputCategory": "curvefit_prefilter",
          "numberOfThreads": 4
