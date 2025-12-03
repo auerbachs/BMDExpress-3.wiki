@@ -99,7 +99,8 @@
          "removeBMDGreaterHighDose":true,
          "bmdRSquaredCutoff":0.6,
          "bmdBMDLRatioMin":10.0,
-         "removeStepFunction": true,
+         "removeStepFunction":false,
+		 "removeStepFunctionWithBMDLower":true,
          "minGenesInSet":40,
 		 "maxGenesInSet": 500, 
          "identifyConflictingProbeSets":true,
@@ -112,7 +113,8 @@
          "removeBMDGreaterHighDose":true,
          "bmdRSquaredCutoff":0.6,
          "bmdBMDLRatioMin":10.0,
-         "removeStepFunction": true,
+         "removeStepFunction":false,
+		 "removeStepFunctionWithBMDLower":true,
          "identifyConflictingProbeSets":true,
          "correlationCutoffForConflictingProbeSets":0.5
       }
