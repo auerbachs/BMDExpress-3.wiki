@@ -142,45 +142,60 @@ Allows user to select models they would like use to fit the data. The default is
 ### Benchmark Dose Results
 ![Main BMD results](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-bmd-results.png?raw=true)
 
-Results are tabulated in the bottom half of the window:
+***Results are tabulated in the bottom half of the window.***
 
-### Common Outputs (Across All Models)
+### Common Outputs (Across All Models). 
+***Note that this section describes the results obtained for the Best model. For each individual model that has been used, BMDexpress provides an output column for each of the terms listed here. Within each model’s subsection (directly following the Common Outputs section), we will discuss the outputs that are specific to a given model. ***
 
-- **Genes Symbols**: These are the universally recognized, human-readable names for genes (e.g., TP53, BRCA1). They are crucial for connecting the statistical output to its biological meaning. By seeing which genes are affected, you can interpret the data in the context of known biological pathways and functions.
-- **Max Fold Change**: This value represents the **largest magnitude of change** in gene expression observed at any dose level in the experiment. It gives you a quick snapshot of the maximum biological response. Its best use is to quickly identify genes that show a strong response to the substance, regardless of the dose at which it occurred.
-- **Max Fold Change Absolute Value**: This is the absolute value of the `Max Fold Change`. It is best used for ranking genes based on the sheer magnitude of their response, without regard to whether the gene was up- or down-regulated.
-- **Best ABS Modelled Response BMR Multiples**: This value is the absolute benchmark response (BMR) multiple from the single best-fitting model. It indicates the size of the modeled response over the entirety of the dose response based on multiples of response at the BMD.
-- **Best ABS Model Fold Change**: This is the absolute value of the fold change over the entirety of best fitting modelled response. It can be use as an alternative to the max fold change. In estimating the fold change it accounts for the entirety of the response as opposed to the best max fold change which only represents the max fold change observed with all dose group pairwise comparisons.
-- **Best ABS Z-Score**: The absolute Z-score from the best-fitting model provides a standardized measure of the magnitude of the response at the BMD. It's useful for comparing the strength of the effect across different genes, as it's normalized to the gene's variability.
-- **Prefilter P-Value** and **Prefilter Adjusted P-Value**: These values come from a preliminary statistical test (e.g., ANOVA, Williams) to identify genes that show any significant dose-response before running the more complex BMD models. The adjusted p-value accounts for multiple testing, making it more reliable for identifying truly responsive genes. They inform on which genes are plausibily dose-responsive and worth further consideration.
-- **NOTEL** and **LOTEL**: The **No-Observed-Effect Level (NOTEL)** is the highest dose with no statistically significant change. The **Lowest-Observed-Effect Level (LOTEL)** is the lowest dose with a significant change. These are traditional, non-modeled metrics that provide a simple dose-based summary of the response. These are calculated in the prefilter and carried through the analysis so they can be easily reviewed by the the user. They are useful for an initial, look at the data through a more traditional pair-wise lens.
-- **FC Dose Level 1-8**: These are the observed fold change values at each experimental dose level. They are best used to visualize the raw data and see how gene expression changes across the dose range before any modeling is applied.
+- **Probe ID** — A unique identifier for a specific probe on the platform used for the transcriptomics experiment. This identifier allows a user to trace the BMD calculation back to a single, specific probe.
+- **Entrez Gene IDs** — A unique and stable identifier for a gene, assigned by the National Center for Biotechnology Information (NCBI). Provides a non-ambiguous link to a wealth of public information about a gene's function and biological role, which helps in interpreting the toxicological significance of the BMD.   
+- **Genes Symbols**— These are the universally recognized, official, human-readable names for genes (e.g., TP53, BRCA1). They are crucial for connecting the statistical output to its biological meaning. By seeing which genes are affected, you can interpret the data in the context of known biological pathways and functions.
+- **Best Model** — The name of the dose-response model that was selected as the best fit to the data. For the EPA BMDS models, the best model selection is based on either lowest AIC or Nested Chi Square, as specified by the user. For ToxicR Model Averaging, the “Model Average” is automatically selected as the best model. The model listed in this column is used for all "Best" calculations. Knowing which model was selected helps a user understand the shape of the dose-response curve. If no model can calculate a BMD (or BMDL/U does not converge), then “none” is listed as the best model.  
+- **Best BMD** — The Benchmark Dose value for the best-fitting model. This is the primary output of the analysis, providing a dose estimate for a specified BMR value (in standard deviation or relative deviation, selected by the user).
+**Best BMDL** — The lower limit of the 95% confidence interval around the Benchmark Dose for the best-fitting model. The confidence interval is calculated using either profile likelihood or Wald (Ewald) estimation, as specified by the user. The BMDL is a conservative estimate, providing a lower bound on the dose that could cause the benchmark response. It is often the primary value used for regulatory risk assessment. 
+**Best BMDU** — The upper limit of the 95% confidence interval around the Benchmark Dose for the best-fitting model. The confidence interval is calculated using either profile likelihood or Wald (Ewald) estimation, as specified by the user. Provides an upper bound on the plausible BMD value.
+- **Best fitPValue** — Global goodness of fit measure. Small p-values indicate that the model poorly fits the data. [More specifically, the model identified by AIC is further compared with the dose response from a fully saturated model (unconstrained model that is free from any functional form or trajectory constraints) using a conventional likelihood ratio test statistic. Smaller p-values indicate that the identified model does not fit the data as well as the saturated model; hence, it is possible to devise a better fitting model.] EPA ETAP  best practices recommended using a fitPValue greater than 0.1 to filter out poor fitting models. However, more recently, the R squared value introduced in BMDExpress3 is recommended by the NIEHS Division of Translation Toxicology (DTT) guidelines for assessing adequate model fits compared to the input (observed) data. 
+- **Best fitLogLikelihood** — The logarithm of the likelihood function for the best-fitting model. Log likelihood is a statistical measure that quantifies how well a model explains the observed data. The fitLogLikelihood is used in calculating the AIC. It is used in the comparisons of models; a higher value indicates a better-fitting model.
+- **Best AIC** — The Akaike Information Criterion for the best-fitting model.  Given a set of dose-response models for a probe set/gene the AIC estimates the quality of each model relative to the other models. A lower AIC value indicates a better balance between model fit and model complexity. The best model is typically selected based on having the lowest AIC among all valid models.
+- **Best adverseDirection** — Indicates the direction of the dose response trend predicted by the best-fitting model (positive for increasing expression, negative for decreasing expression). Provides crucial biological context for the BMD, informing whether the effect is a gene activation or suppression.
+- **Best BMD/BMDL** — The ratio of the BMD to the corresponding lower 95% confidence limit of the BMD. A measure of the uncertainty in the BMD estimate. A value closer to 1 indicates less uncertainty and a more precise estimate. EPA ETAP guidelines use a threshold of 20 on this value as one of the criteria to obtain the significantly dose responsive probes [REFERENCE].  To be more stringent and have better control over the noise in the data one can decrease this threshold, for example to 10, which is currently done in the NIEHS DTT pipeline  .
+- **Best BMDU/BMDL** — The ratio of the upper confidence limit to the lower confidence limit of the BMD estimate. Provides a measure of the total width of the 95% confidence interval, indicating the overall precision of the BMD estimate. When applied, typically a threshold of 40 is used on this value as one of the criteria to obtain the significantly dose responsive probes [REFERENCE].  
+- **Best BMDU/BMD** — The ratio of the upper confidence limit to the BMD. Another measure of uncertainty, providing insight into the upward range of potential BMD values. Like the Best BMD/BMDL, a threshold can be applied, however, in practice the lower end of the dose curve is generally of higher interest.
+- **Best RSquared** — The R-squared value for the best-fitting model. Represents the proportion of the total variation in the data that is explained by the model. A value close to 1 indicates a good fit. Or in other words, the higher the R-squared value, the better the fit. R squared values greater than 0.6 are currently recommended by the NIEHS Division of Translation Toxicology (DTT) guidelines for assessing adequate model fits compared to the input (observed) data. 
+- **Best Is Step Function** — A flag (true/false) indicating whether the best-fitting model resembles  a step-function-like shape. Indicates a rapid increase/decrease in a small dose range, followed by a plateau. Should not be used with less than 5 doses. This is meant to weed out genes/probes that do not display a shape typically found in biology.
+- **Best Is Step Function Less Than Lowest Dose** — A flag indicating whether the step function-like response (i.e. the rapid change) occurs at a dose below the lowest tested dose. Warns that the BMD may be less reliable because the effect occurs outside the dose range of the experiment.
+- **Best Z-Score** — The Z-score for the best-fitting model. A measure of the statistical significance of the dose-response relationship. Calculated as the difference between the response at the maximum tested dose and the minimum tested dose, divided by the standard deviation. It provides a standardized measure of the response across the doses. Since it is normalized to a probe’s variability, this value is useful for comparing the effect across different probes/genes. The Z-Score is positive for probes with increasing trends and negative for decreasing trends.
+- **Best ABS Z-Score**: The absolute Z-score from the best-fitting model provides the magnitude of the Z-score without the direction. 
+- **Best Modelled Response BMR Multiples**: This value is the benchmark response (BMR) multiple from the single best-fitting model (i.e., the number of BMRs it takes to increase/decrease the baseline (control) response to the maximal response observed in the modeled curve). It indicates the size and direction of the modeled response over the entirety of the dose range based on multiples of the change in response at the BMD compared to the response at dose=0.
+- **Best ABS Modelled Response BMR Multiples**: This value is the absolute benchmark response (BMR) multiple from the single best-fitting model. It indicates the size of the modeled response over the entirety of the dose range based on multiples of response at the BMD.
+- **Best Model Fold Change**: A model-predicted value for the maximum effect observed in the experiment. This is the fold change (up or down) calculated at the y-axis value along the entirety of best fitting modelled response curve that is furthest from the y-axis predicted values for the controls (dose=0). It can be used as an alternative to the max fold change since the max fold change only considers pairwise comparisons of the input data between each dose group and control. 
+- **Best ABS Model Fold Change**: This is the absolute value of the Best Model Fold Change described above. 
+- **Best BMD/Low Dose** — The ratio of the BMD to the lowest dose tested in the experiment. Indicates whether the BMD falls within or outside of the tested dose range. A value less than 1 suggests the BMD is below the lowest dose in the study.
+- **Best BMD/High Dose** — The ratio of the BMD to the highest dose tested in the experiment. Indicates whether the BMD falls within or outside of the tested dose range. A value less than 1 suggests the BMD is below the highest dose in the study. A value close to 1 indicates that the mathematical dose-response model is being heavily influenced by the high-dose results. A value greater than 1 indicates that the BMD is above the highest dose in the study.
+- **Best BMD Response/Low Dose Response** — The ratio of the response at the BMD to the response at the lowest dose, as predicted by the best-fitting model. Response refers to the unlogged expression value predicted by the best model at a specific dose value along the curve (i.e. at the BMD and lowest dose). It helps a user understand where the BMD response falls relative to the response at the highest dose.
+- **Best BMD Response/High Dose Response** — The ratio of the response at the BMD to the response at the highest dose, as predicted by the best-fitting model. It helps a user understand where the BMD response falls relative to the response at the highest dose.
+- **Prefilter P-Value** and **Prefilter Adjusted P-Value**: These values come from a preliminary statistical test (e.g., ANOVA, Williams). For example: William’s trend test is used to identify genes that show a monotonic increase/decrease in expression with increase in dose.  The Prefilter P-Value can be used as an initial screen to determine which genes to feed into the complex BMD models. The adjusted p-value accounts for multiple testing, making it more reliable for identifying truly responsive genes. The p-values inform on which genes are plausibly dose-responsive and worth further consideration.
+- **Max Fold Change**: This value represents the **largest magnitude of change** in gene expression observed at any dose level in the experiment. It can be positive or negative.  It provides a quick snapshot of the maximum biological response in either direction. It can be used to quickly identify genes that show a strong up/down response, regardless of the dose at which it occurred.
+- **Max Fold Change Absolute Value**: This is the absolute value of the `Max Fold Change`. It is best used for ranking genes based on the sheer magnitude of their response, without regard to whether the gene was up- or down-regulated. A threshold of 1.5 is often applied to focus on genes with a noticeable effect.
+- **FC Dose Level 1, 2, 3, etc.**: These are the observed fold change values at each experimental dose level compared to control. They are best used to visualize the raw data and see how gene expression values change across the dose range before any modeling is applied.
+- **NOTEL** and **LOTEL**: The **No-Observed-Effect Level (NOTEL)** is the highest dose with no statistically significant change. The **Lowest-Observed-Effect Level (LOTEL)** is the lowest dose with a significant change. These are traditional, non-modeled metrics that provide a simple dose-based summary of the response. These are calculated in the prefilter and carried through the analysis so they can be easily reviewed by the user. They are useful for an initial look at the data through a more traditional pair-wise lens.
 
 ***
 
+### ToxicR (Model Averaging, and EPA BMDS) Specific Outputs
+
+***Model* Execution Complete**: A flag indicating successful model fitting.
+***Model* Parameter Sign**: Indicates the direction of the dose-response relationship for the model; direction of the effect on the probe.  
+***Model* Residual  1, 2, 3, etc.**: The difference between the observed value and the value predicted by the model at a specific dose level. Examining the residuals at each dose level helps assess the quality of the model fit. Large residuals suggest a poor fit at that specific dose.
+
+
 ### Hill Model Specific Outputs
 
-The Hill model is a four-parameter sigmoid function often used for data that exhibits a clear dose-response curve with a saturation point. 
-
-- **Hill BMD, Hill BMDL, Hill BMDU**: These are the core BMD estimates derived specifically from fitting the Hill model. They are interpreted as the dose that causes a specific response and the uncertainty around that dose.
-- **Hill fitPValue, Hill fitLogLikelihood, Hill AIC**: These metrics assess the quality of the Hill model's fit. The p-value tells you if the model is a statistically plausible fit, while the AIC is used to compare the Hill model's performance against other models for the same gene.
-- **Hill adverseDirection**: This indicates if the Hill model predicts an increase or decrease in gene expression with increasing dose.
-- **Hill BMD/BMDL**: This ratio is a measure of the precision of the Hill model's BMD estimate. A value close to 1 indicates high precision.
-- **Flagged Hill**: A flag indicating if the Hill model fit failed to meet certain quality criteria. This is a crucial quality control output.
-- **Hill Parameter Intercept, Hill Parameter v, Hill Parameter n, Hill Parameter k**: These are the actual mathematical parameters of the Hill equation.
+- **Hill Parameters**
     - **Intercept**: The baseline response at zero dose.
     - **v**: The maximum response, or asymptote, of the curve.
     - **n**: The Hill coefficient, which controls the **steepness** of the curve. A high value indicates a very steep, switch-like response.
     - **k**: The dose that produces a half-maximal response (EC50). These parameters are best used for a detailed understanding of the curve's shape and to compare the mechanisms of action for different chemicals.
-- **Hill Execution Complete**: A flag indicating successful model fitting.
-- **Hill RSquared**: The proportion of variance explained by the Hill model.
-- **Hill Residual 1-9**: These values are the differences between the observed data and the Hill model's predictions at each dose. They are useful for diagnostics, to see where the model might be a poor fit.
-- **Hill Is Step Function Less Than Lowest Dose**: A flag for non-ideal fits where the model predicts a sharp change below the lowest tested dose.
-- **Hill Z-Score** and **Hill ABS Z-Score**: Standardized and absolute standardized responses at the BMD, respectively, for the Hill model.
-- **Hill Modelled Response BMR Multiples** and **Hill ABS Modelled Response BMR Multiples**: These quantify the size of the response at the Hill BMD relative to the BMR.
-- **Hill BMD/Low Dose, Hill BMD/High Dose**: These ratios provide context for the Hill BMD within the experimental dose range.
-- **Hill BMD Response/Low Dose Response** and **Hill BMD Response/High Dose Response**: These ratios compare the modeled response at the BMD to the responses at the lowest and highest doses, respectively.
-- **Hill Fold Change, Hill ABS Fold Change**: The fold change and its absolute value at the Hill BMD. These are key for biological interpretation.
 
 ***
 
@@ -188,49 +203,45 @@ The Hill model is a four-parameter sigmoid function often used for data that exh
 
 The Power model is a simpler model with a `power` parameter that allows for linear or non-linear relationships.
 
-- **Power BMD, BMDL, BMDU, fitPValue, fitLogLikelihood, AIC, adverseDirection, BMD/BMDL**: These are analogous to the Hill model outputs but are derived specifically from the Power model fit.
 - **Power Parameter control, Power Parameter slope, Power Parameter power**: These are the model's parameters.
     - **control**: The baseline response at zero dose.
     - **slope**: The rate of response change.
     - **power**: The exponent that controls the curve's shape. A power of 1 is linear, while a power greater than 1 results in an accelerating curve. These are useful for understanding the mathematical form of the dose-response relationship.
-- All other **Power**-specific outputs (e.g., `Execution Complete`, `RSquared`, `Residuals`, `Z-Score`, `Fold Change`) are interpreted similarly to the Hill model outputs, but for the Power model.
 
 ***
+### Polynomial Model Specific Outputs
+
+- **Linear Parameters**
+    - **beta_0**: The baseline response at zero dose.
+    - **beta_1**: The slope, or rate of response change, of the curve.
+- **Additional Poly Parameters**
+    - **beta_2, 3, etc.**: Additional estimates for the betas up to the degree of the polynomial.
+
+***
+
 
 ### Exponential Model 3 & 5 Specific Outputs
 
-These models are flexible and can handle more complex shapes, including U-shaped or inverted U-shaped responses.
+Exponential models are flexible and can handle more complex shapes, including U-shaped or inverted U-shaped responses.
 
-- **Exp 3 BMD, BMDL, BMDU, etc.**: The core outputs are interpreted identically to the Hill and Power models, but they are based on the Exponential 3 model fit.
-- **Exp 3 Parameter sign, a, b, d**: These are the mathematical parameters of the Exponential 3 model, which control the direction, scale, rate, and steepness of the curve.
-- **Exp 5 BMD, BMDL, BMDU, etc.**: The outputs for the Exponential 5 model are also interpreted similarly.
 - **Exp 5 Parameter a, b, c, d**: These are the parameters of the Exponential 5 model, which provides even greater flexibility in curve fitting than the Exp 3 model. These parameters are best utilized when standard models fail to provide a good fit.
+- **Exp 3 Parameter sign, a, b, d**: These are the mathematical parameters of the Exponential 3 model, which control the direction, scale, rate, and steepness of the curve.
+
 
 ***
-
 ### Model Averaging (MA) Specific Outputs
 
-Model averaging is a robust method that combines the results from multiple models to get a more stable and reliable estimate. 
+- **MA Hill Posterior Probability**: The posterior probability of the Hill model in the Bayesian model averaging. This value represents the weight assigned to the Hill model based on how well it fits the data compared to other models. A higher probability indicates a stronger contribution of that model to the final model-averaged result.
 
-- **MA BMD, MA BMDL, MA BMDU**: These are the final, robust BMD estimates from the model averaging process. They are a weighted average of the BMDs from all the fitted models, with the weights determined by the posterior probabilities. They are best utilized as the most reliable and model-independent BMD estimates.
-- **MA adverseDirection, MA BMD/BMDL, MA Execution Complete**: These are the composite results from the model averaging process.
-- **MA Hill Posterior Probability, MA Power Posterior Probability, etc.**: These are the key outputs of model averaging. They represent the probability that a specific model is the "best" model for the data. They tell you which models are contributing most to the final averaged BMD and provide insight into model uncertainty.
-- **All other MA**-specific outputs (e.g., `RSquared`, `Residuals`, `Z-Score`, `Fold Change`) are composite metrics that summarize the dose-response relationship based on the weighted average of all the models.
+- **MA Power Posterior Probability**: The posterior probability of the Power model in the Bayesian model averaging. This indicates the weight given to the Power model in the overall average.
 
-***
+- **MA Exp 3 Posterior Probability**: The posterior probability of the Exponential 3 model in the Bayesian model averaging. Indicates the weight given to the Exp 3 model.
 
-### Best Model Summary Outputs
-
-This section provides a summary of the single model that best fits the data according to the AIC or another selection criterion.
-
-- **Best Model**: The name of the single model (e.g., "Hill" or "Power") that was chosen as the best fit.
-- **Best BMD, BMDL, BMDU, fitPValue, fitLogLikelihood, AIC**: These are the outputs from the single best-fitting model. They are the primary values you would use if you chose a single-model approach instead of model averaging.
-- **Best BMDU/BMDL** and **Best BMDU/BMD**: These ratios are precision metrics for the best model. The `BMDU/BMDL` ratio is particularly useful, as a value of 1 indicates perfect precision, while a larger value indicates a wider confidence interval and more uncertainty.
-- **All other Best**-specific outputs (e.g., `RSquared`, `Z-Score`, `Fold Change`) provide the same detailed information as the individual model outputs, but they are focused on the one best-fitting model.
+- **MA Exp 5 Posterior Probability**: The posterior probability of the Exponential 5 model in the Bayesian model averaging. Indicates the weight given to the Exp 5 model.
 
 ***
 
-### GCurveP Model Specific Outputs
+### GCurveP Model Specific Outputs 
 - **GCurveP BMD, GCurveP BMDL, GCurveP BMDU**: These are the core BMD estimates derived from the G-CurveP method. They represent the point of departure and its confidence bounds.
 
 - **GCurveP BMR**: This is the specific Benchmark Response value used for the G-CurveP calculation. Unlike standard models, it is often expressed in terms of a biological change rather than a standard deviation.
@@ -253,8 +264,11 @@ This section provides a summary of the single model that best fits the data acco
 
 - **GCurveP Is Step Function Less Than Lowest Dose**: A flag for non-ideal fits that show a sharp, step-like change below the lowest tested dose.
 
+***
+
 ### Parameters Not Calculated with G-CurveP
-- **Best Z-Score, Best Modelled Response BMR Multiples, Best BMD/Low Dose, Best BMD/High Dose, Best BMD Response/Low Dose Response, Best BMD Response/High Dose Response, Best Model Fold Change**: These parameters are typically calculated from standard parametric models (like Hill or Power). The G-CurveP method uses a different, non-parametric approach and does not produce these specific outputs. This is important to note for documentation, as it explains why certain columns are blank or flagged as "Not calculated."
+
+- **Best Z-Score, Best Modelled Response BMR Multiples, Best BMD/Low Dose, Best BMD/High Dose, Best BMD Response/Low Dose Response, Best BMD Response/High Dose Response, Best Model Fold Change**: The G-CurveP method uses a different, non-parametric approach and does not produce these specific outputs. This is important to note for documentation, as it explains why certain columns are blank or flagged as "Not calculated."
 
 ***
 
