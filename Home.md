@@ -46,7 +46,7 @@ Basic Workflow
 
 - ToxicR Model Averaging (introduced in version 3)
 - Sciome GCurveP (non-parametric)
-- EPA BMDS (deprecated)
+- EPA BMDS Models (updated to use models from ToxicR in version 3)
 
 ToxicR is an R package that utilizes the core functionality of the Benchmark Dose Software from US EPA (BMDS 3.2), together with BMDExpress 3, developed by the NIEHS (National Toxicology Program; NTP). It provides [model averaging through a Bayesean approach](files/MA.pdf).
 
