@@ -14,6 +14,20 @@ Use the checkboxes on the left side of the popup to choose which annotation(s) t
 
 ![Popup update annotations](media/popup-update-annotations.png?raw=true)
 
+If you are blocked from downloading the annotations due to IT security do the following:
+
+Step 1.  Download the entire annotation dataset @ https://apps.sciome.com/bmdexpress3/annotations.zip
+ 
+Step 2. Go to the directory C:\<User>\bmdexpress3
+
+Step 3. If there is not a “data” directory in there, create it.
+
+Step 4. Unzip the contents of annotations.zip into C:\<User>\bmdexpress3\data\
+
+Step 5. Make sure that the directory structure look correct.  There should be a directory C:\<User>\bmdexpress3\data\annotations\ with contents that look like the following.
+ 
+
+
 Import Dose-Response Data
 -------------------------
 
