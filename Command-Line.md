@@ -34,7 +34,7 @@ The BMDExpress 3 Command Line gives access to the full workflow of the BMDExpres
 
 
 
-``bmdexpress2-cmd analyze --config-file``
+``bmdexpress3-cmd analyze --config-file``
 
 ``--config-file``
 
@@ -55,21 +55,22 @@ The full list of fields for each section can be found below:
 (* indicate required fields)
 * ``bm2FileName`` - The file name of the bm2 file that will be outputted
 * ``jsonExportFileName`` - The file name of the json export file
-* ``overwrite`` - Choice between (``true`` | ``false``)
-* ``basePath`` – override the default base path for storing meta data and annotation files for bmdexpress3. The default location is in the user home directory under "bmdexpress3."  This option allows localization of file input/output for running many instances of the application in massive parallel on many compute nodes.
+* ``overwrite`` - Whether to overwrite the contents of the specified bm2 files if it already exists, choice between (``true`` | ``false``)
+* ``basePath`` – Override the default base path for storing meta data and annotation files for bmdexpress3. The default location is in the user home directory under "bmdexpress3."  This option allows localization of file input/output for running many instances of the application in massive parallel on many compute nodes.
 * ``expressionDataConfigs``
   * ``inputFileName`` - The file or directory with files to import
+  * ``hasHeaders`` - Whether the input file(s) have a header row, choice between (``true`` | ``false``)
+  * ``logTransformation`` - Log transformation that has been applied to the input data, choice between (``NONE`` | ``BASE2`` | ``BASE10`` | ``NATURAL``)
   * ``outputName`` - If not specified, the imported filename will be used
   * ``platform`` - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-3/wiki/Additional-Information#supported-microarrays))
-  * ``logTransformation``* - Choice between (``NONE`` | ``BASE2`` | ``BASE10`` | ``NATURAL``)
 * ``preFilterConfigs``
   * ``@type`` - Choice between (``anova`` | ``williams`` | ``oriogen`` | ``curvefit``)
   * ``inputName`` - If not specified, runs filter on all expression data sets
   * ``outputName`` - If not specified, assigns a default name
-  * ``pValueCutoff`` - Numeric value between 0 - 1
-  * ``useMultipleTestingCorrection`` - Choice between (``true`` | ``false``)
-  * ``filterOutControlGenes` - Choice between (``true`` | ``false``)
-  * ``useFoldChange`` - Choice between (``true`` | ``false``)
+  * ``pValueCutoff`` - Numeric value between 0 - 1. Only results meeting this criteria will be outputted.
+  * ``useMultipleTestingCorrection`` - Whether the ``pValueCutoff`` should be applied to the adjusted p-value, choice between (``true``=adjusted | ``false``=unadjusted)
+  * ``filterOutControlGenes` - Choice between (``true`` | ``false``). Only results meeting this criteria will be outputted.
+  * ``useFoldChange`` - Choice between (``true`` | ``false``). Only results meeting this criteria will be outputted.
   * ``foldChange`` - Numeric value
   * ``foldChangeLotel`` - Numeric value
   * ``pValueLotel`` - Numeric value
@@ -118,7 +119,7 @@ The full list of fields for each section can be found below:
     * ``bmdUBmdLEstimationMethod`` Choice between (``1`` | ``2``) [1 for Profile Likelihood; 2 for Wald, Ewald Method] (Default = 1)
     * ``stepFunctionThreshold`` - Numberic value
   * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
-  * ``inputName`` - If not specified, runs all “inputCategory” datasets
+  * ``inputName`` - If not specified, runs all ``inputCategory`` datasets
   * ``outputName`` - If not specified, outputs default name
   * ``numberOfThreads`` - Integer value
 * ``maConfigs``
@@ -131,15 +132,15 @@ The full list of fields for each section can be found below:
     * ``bmrFactor`` - Numeric value
     * ``stepFunctionThreshold`` - Numberic value
   * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
-  * ``inputName`` - If not specified, runs all “inputCategory” datasets
+  * ``inputName`` - If not specified, runs all ``inputCategory`` datasets
   * ``outputName`` - If not specified, outputs default name
   * ``numberOfThreads`` - Integer value
 * ``categoryAnalysisConfigs``
   * ``@type`` - Choice between (``gene`` | ``defined`` | ``go`` | ``pathway``)
   * ``inputName`` - If not specified, then all bmd analysis is run
   * ``outputName`` - If not specified, then default name is assigned
-  * ``removePromiscuousProbes`` - Choice between (``true`` | ``false``)
-  * ``removeBMDGreaterHighDose`` - Choice between (``true`` | ``false``)
+  * ``removePromiscuousProbes`` - Choice between (``true`` | ``false``). Only probes meeting this criteria will be included in the analysis.
+  * ``removeBMDGreaterHighDose`` - Choice between (``true`` | ``false``). Only probes meeting this criteria will be included in the analysis.
   * ``identifyConflictingProbeSets`` - Choice between (``true`` | ``false``)
   * ``correlationCutoffForConflictingProbeSets`` - Numeric value
   * ``bmdPValueCutoff`` - Numeric value
@@ -168,7 +169,7 @@ The full list of fields for each section can be found below:
 
 The query command lets you print the names of all analyses from a given group out to the command line. This command takes two inputs, ``analysis-group``, ``input-bm2`` with the following form:
 
-``bmdexpress2-cmd query --analysis-group <GROUP> --input-bm2 <BM2FILE>``
+``bmdexpress3-cmd query --analysis-group <GROUP> --input-bm2 <BM2FILE>``
 
 ``input-bm2`` : This is the bm2 file that contains the project you are working on
 
@@ -179,7 +180,7 @@ The query command lets you print the names of all analyses from a given group ou
 
 The export command lets you export specific analyses from a given project out to a file. This command takes three inputs, ``analysis-group``, ``input-bm2``, ``output-file``, with an optional fourth, ``analysis-name``. If the ``analysis-name`` is left out, then all the analyses in the group are exported into a single file. The specific command has the following form:
 
-``bmdexpress2-cmd export --analysis-group <GROUP> [--analysis-name <NAME>] --input-bm2 <BM2FILE> --output-file-name <OUTPUT>``
+``bmdexpress3-cmd export --analysis-group <GROUP> [--analysis-name <NAME>] --input-bm2 <BM2FILE> --output-file-name <OUTPUT>``
 
 ``input-bm2`` : This is the bm2 file that contains the project you are working on
 
@@ -195,13 +196,23 @@ The export command lets you export specific analyses from a given project out to
 
 The delete command lets you delete specific analyses from a given project. This command takes three inputs, ``analysis-group``, ``analysis-name``, and ``input-bm2`` in the following form:
 
-``bmdexpress2-cmd delete --analysis-group <GROUP> --analysis-name <NAME> --input-bm2 <BM2FILE>``
+``bmdexpress3-cmd delete --analysis-group <GROUP> --analysis-name <NAME> --input-bm2 <BM2FILE>``
 
 ``input-bm2`` : This is the bm2 file that contains the project you are working on
 
 ``analysis-group``: Choice from (``expression`` | ``anova`` | ``williams`` | ``oriogen`` | ``bmd`` | ``categorical``)
 
 ``analysis-name``: The name of the specific analysis that you want to delete
+
+
+
+## Combine
+
+The combine command lets you combine all contents of multiple bm2 files into one bm2 file. This command takes two inputs, ``input-bm2-files`` and ``output-file-name`` in the following form:
+
+``input-bm2-files``: List the bm2 files to combine
+
+``output-file-name``: The file name of the combined bm2 file that will be outputted
 
 
 
