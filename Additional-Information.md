@@ -17,10 +17,10 @@ Supported Microarrays and Next Generation Sequencing Platforms
 
 | ID | Name | Provider | Species |
 | --- | --- | --- | --- |
-| [[Apis_Mellifera_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Apis_Mellifera_Genie | Genie | *Apis mellifera* |
-| [[canFam_ROS_1.0_Ensembl](https://www.ensembl.org/Canis_lupus_familiaris/Info/Index)](https://www.ensembl.org/Canis_lupus_familiaris/Info/Index) | canFam_ROS_1.0_Ensembl | Ensembl | *Canis lupus familiaris* |
-| [[canFam5_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/3218611)](https://www.ncbi.nlm.nih.gov/assembly/3218611) | canFam5_RefSeq | RefSeq | *Canis lupus familiaris* |
-| [[canFam6_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/8227741)](https://www.ncbi.nlm.nih.gov/assembly/8227741) | canFam6_RefSeq | RefSeq | *Canis lupus familiaris* |
+| [Apis_Mellifera_Genie](https://www.sciome.com/genie/)] | Apis_Mellifera_Genie | Genie | *Apis mellifera* |
+| [canFam_ROS_1.0_Ensembl](https://www.ensembl.org/Canis_lupus_familiaris/Info/Index) | canFam_ROS_1.0_Ensembl | Ensembl | *Canis lupus familiaris* |
+| [canFam5_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/3218611) | canFam5_RefSeq | RefSeq | *Canis lupus familiaris* |
+| [canFam6_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/8227741) | canFam6_RefSeq | RefSeq | *Canis lupus familiaris* |
 | [[Cyprinodon_variegatus_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Cyprinodon_variegatus_Genie | Genie | *Cyprinodon variegatus* |
 | [[danRer10_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/210611)](https://www.ncbi.nlm.nih.gov/assembly/210611) | danRer10_RefSeq | RefSeq | *Danio rerio* |
 | [[danRer11_Ensembl](http://www.ensembl.org/Danio_rerio/Info/Index)](http://www.ensembl.org/Danio_rerio/Info/Index) | danRer11_Ensembl | Ensembl | *Danio rerio* |
