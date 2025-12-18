@@ -26,7 +26,7 @@ Step 4. Unzip the contents of annotations.zip into C:\<User>\bmdexpress3\data\
 
 Step 5. Make sure that the directory structure looks correct.  There should be a directory C:\<User>\bmdexpress3\data\annotations\ with contents that look like the following.
  
-<img width="296" height="258" alt="image" src="https://github.com/user-attachments/assets/3c96ebe8-87e0-460e-aca7-291a195247a1" />
+![Annotations directory structure](media/annotations-directory-structure.png)
 
 
 Import Dose-Response Data

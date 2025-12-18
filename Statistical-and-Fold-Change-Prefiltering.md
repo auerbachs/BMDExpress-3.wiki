@@ -78,7 +78,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 - **Note:** The Williams trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
-![Popup Williams Trend Test parameters](media/popup-williams-parameters.png?raw=true.png)
+![Popup Williams Trend Test parameters](media/popup-williams-parameters.png)
 
 ### ORIOGEN Options
 - Note: you may need to enlarge the set box to see all setting options
