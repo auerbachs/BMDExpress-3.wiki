@@ -309,6 +309,8 @@ Collaborators
 - [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead Programmer)
 - [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/) (Lead Analyst/Designer)
 - Shyam Patel 
+- [Dhiral Phadke](https://www.linkedin.com/in/dhiral-phadke-28716251/)
+- [Michele Balik-Meisner](https://www.linkedin.com/in/michele-balik-meisner-phd-a3b52699/)
 - [Arpit Tandon](https://www.linkedin.com/in/arpit-tandon-59b8445/)
 - [Alex Sedykh](https://www.linkedin.com/in/alexander-sedykh-3a994750/)
 - Deepak Mav
