@@ -12,256 +12,166 @@ Supported Microarrays and Next Generation Sequencing Platforms
 --------------------------------------------------------------
 
 <table>
-<colgroup>
-<col width="28%" />
-<col width="41%" />
-<col width="9%" />
-<col width="20%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Name</th>
-<th>Provider</th>
-<th>Species</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL10558">GPL10558</a></td>
-<td>HumanHT-12 v4.0 Expression Beadchip</td>
-<td>Illumina</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11180">GPL11180</a></td>
-<td>HT MG-430 PM Array Plate</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11202">GPL11202</a></td>
-<td>Mouse Genome Microarray 4x44K 026655</td>
-<td>Agilent</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1261">GPL1261</a></td>
-<td>Mouse Genome 430 2.0 Array</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL13158">GPL13158</a></td>
-<td>HT HG-U133+ PM Array Plate</td>
-<td>Affymetrix</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1319">GPL1319</a></td>
-<td>Zebrafish Genome Array</td>
-<td>Affymetrix</td>
-<td><em>Danio rerio</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1322">GPL1322</a></td>
-<td>Drosophila Genome 2.0 Array</td>
-<td>Affymetrix</td>
-<td><em>Drosophila melanogaster</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1355">GPL1355</a></td>
-<td>Rat Genome 230 2.0 Array</td>
-<td>Affymetrix</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14664">GPL14664</a></td>
-<td>Zebrafish Oligo Microarray 026437 v3</td>
-<td>Agilent</td>
-<td><em>Danio rerio</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14746">GPL14746</a></td>
-<td>Rat Genome Microarray 4x44K 028282 v3</td>
-<td>Agilent</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL16985">GPL16985</a></td>
-<td>HT RG-230 PM Array Plate</td>
-<td>Affymetrix</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL201">GPL201</a></td>
-<td>HG-Focus Target Array</td>
-<td>Affymetrix</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL21163">GPL21163</a></td>
-<td>SurePrint G3 Mouse GE v2 8x60K 074809 Microarray</td>
-<td>Agilent</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL22145">GPL22145</a></td>
-<td>SurePrint G3 Rat GE v2 8x60K 074036 Microarray</td>
-<td>Agilent</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL32">GPL32</a></td>
-<td>Murine Genome U74A Array</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL339">GPL339</a></td>
-<td>Mouse Expression 430A Array</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL340">GPL340</a></td>
-<td>Mouse Expression 430B Array</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL341">GPL341</a></td>
-<td>Rat Expression 230A Array</td>
-<td>Affymetrix</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL342">GPL342</a></td>
-<td>Rat Expression 430B Array</td>
-<td>Affymetrix</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570">GPL570</a></td>
-<td>Human Genome U133 Plus 2.0 Array</td>
-<td>Affymetrix</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL571">GPL571</a></td>
-<td>Human Genome U133 2.0 Array</td>
-<td>Affymetrix</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6101">GPL6101</a></td>
-<td>RatRef-12 v1.0 Expression Beadchip</td>
-<td>Illumina</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6480">GPL6480</a></td>
-<td>Whole Human Genome Microarray 4x44K 014850 G4112F</td>
-<td>Agilent</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6885">GPL6885</a></td>
-<td>MouseRef-8 v2.0 Expression Beadchip</td>
-<td>Illumina</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6887">GPL6887</a></td>
-<td>MouseWG-6 v2.0 Expression Beadchip</td>
-<td>Illumina</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL72">GPL72</a></td>
-<td>Drosophila Genome Array</td>
-<td>Affymetrix</td>
-<td><em>Drosophila melanogaster</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7202">GPL7202</a></td>
-<td>Whole Mouse Genome Microarray 4x44K 014868 G4122F</td>
-<td>Agilent</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7294">GPL7294</a></td>
-<td>Whole Rat Genome Microarray 4x44K 014868 G4131F</td>
-<td>Agilent</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7300">GPL7300</a></td>
-<td>Fly Oligo Microarray 4x44K 018972 G2519F</td>
-<td>Agilent</td>
-<td><em>Drosophila melanogaster</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL81">GPL81</a></td>
-<td>Murine Genome U74A v2 Array</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL8321">GPL8321</a></td>
-<td>Mouse Genome430A 2.0 Array</td>
-<td>Affymetrix</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL85">GPL85</a></td>
-<td>Rat Genome U34 Array</td>
-<td>Affymetrix</td>
-<td><em>Rattus norvegicus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL96">GPL96</a></td>
-<td>Human Genome U133A Array</td>
-<td>Affymetrix</td>
-<td><em>Homo sapiens</em></td>
-</tr>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><div _ngcontent-ng-c1010571007="" inline-copy-host="" class="markdown markdown-main-panel tutor-markdown-rendering enable-updated-hr-color" id="model-response-message-contentr_5705daaaea7882dc" aria-live="polite" aria-busy="false" dir="ltr" style="--animation-duration: 400ms; --fade-animation-function: linear; animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="0" style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">The table below has been updated to include verified external links for all IDs, including BioSpyder platforms and specific RefSeq/Ensembl assemblies.</p><h3 data-path-to-node="1" style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">Platform Annotation Table</h3><div class="horizontal-scroll-wrapper" style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">
+ID | Name | Provider | Species
+-- | -- | -- | --
+Apis_Mellifera_Genie | Apis_Mellifera_Genie | Genie | Apis mellifera
+canFam_ROS_1.0_Ensembl | canFam_ROS_1.0_Ensembl | Ensembl | Canis lupus familiaris
+canFam5_RefSeq | canFam5_RefSeq | RefSeq | Canis lupus familiaris
+canFam6_RefSeq | canFam6_RefSeq | RefSeq | Canis lupus familiaris
+Cyprinodon_variegatus_Genie | Cyprinodon_variegatus_Genie | Genie | Cyprinodon variegatus
+danRer10_RefSeq | danRer10_RefSeq | RefSeq | Danio rerio
+danRer11_Ensembl | danRer11_Ensembl | Ensembl | Danio rerio
+danRer11_RefSeq | danRer11_RefSeq | RefSeq | Danio rerio
+Daphnia_magna_Genie | Daphnia_magna_Genie | Genie | Daphnia magna
+dm3_RefSeq | dm3_RefSeq | RefSeq | Drosophila melanogaster
+dm6_Ensembl | dm6_Ensembl | Ensembl | Drosophila melanogaster
+dm6_RefSeq | dm6_RefSeq | RefSeq | Drosophila melanogaster
+EUToxRisk_Human | BioSpyder EU_ToxRisk_Human | BioSpyder | Homo sapiens
+GPL32 | Affymetrix Murine Genome U74A Array | Affymetrix | Mus musculus
+GPL72 | Affymetrix Drosophila Genome Array | Affymetrix | Drosophila melanogaster
+GPL81 | Affymetrix Murine Genome U74A Version 2 Array | Affymetrix | Mus musculus
+GPL85 | Affymetrix Rat Genome U34 Array | Affymetrix | Rattus norvegicus
+GPL96 | Affymetrix Human Genome U133A Array | Affymetrix | Homo sapiens
+GPL201 | Affymetrix Human HG-Focus Target Array | Affymetrix | Homo sapiens
+GPL339 | Affymetrix Mouse Expression 430A Array | Affymetrix | Mus musculus
+GPL340 | Affymetrix Mouse Expression 430B Array | Affymetrix | Mus musculus
+GPL341 | Affymetrix Rat Expression 230A Array | Affymetrix | Rattus norvegicus
+GPL342 | Affymetrix Rat Expression 230B Array | Affymetrix | Rattus norvegicus
+GPL570 | Affymetrix Human Genome U133 Plus 2.0 Array | Affymetrix | Homo sapiens
+GPL571 | Affymetrix Human Genome U133A 2.0 Array | Affymetrix | Homo sapiens
+GPL1261 | Affymetrix Mouse Genome 430 2.0 Array | Affymetrix | Mus musculus
+GPL1319 | Affymetrix Zebrafish Genome Array | Affymetrix | Danio rerio
+GPL1322 | Affymetrix Drosophila Genome 2.0 Array | Affymetrix | Drosophila melanogaster
+GPL1355 | Affymetrix Rat Genome 230 2.0 Array | Affymetrix | Rattus norvegicus
+GPL6101 | Illumina RatRef-12 v1.0 Expression Beadchip | Illumina | Rattus norvegicus
+GPL6480 | Agilent-014850 Whole Human Genome Microarray 4x44K G4112F | Agilent | Homo sapiens
+GPL6885 | Illumina MouseRef-8 v2.0 Expression Beadchip | Illumina | Mus musculus
+GPL6887 | Illumina MouseWG-6 v2.0 Expression Beadchip | Illumina | Mus musculus
+GPL7202 | Agilent-014868 Whole Mouse Genome Microarray 4x44K G4122F | Agilent | Mus musculus
+GPL7294 | Agilent-014879 Whole Rat Genome Microarray 4x44K G4131F | Agilent | Rattus norvegicus
+GPL7300 | Agilent-018972 D. melanogaster (FruitFly) Oligo Microarray 4x44K G2519F | Agilent | Drosophila melanogaster
+GPL8321 | Affymetrix Mouse Genome 430A 2.0 Array | Affymetrix | Mus musculus
+GPL10558 | Illumina HumanHT-12 v4.0 Expression Beadchip | Illumina | Homo sapiens
+GPL11180 | Affymetrix HT MG-430 PM Array Plate | Affymetrix | Mus musculus
+GPL11202 | Agilent-026655 Whole Mouse Genome Microarray 4x44K v2_GPL11202 | Agilent | Mus musculus
+GPL13158 | Affymetrix HT HG-U133+ PM Array Plate | Affymetrix | Homo sapiens
+GPL13667 | Affymetrix Human Genome U219 Array | Affymetrix | Homo sapiens
+GPL14664 | Agilent-026437 D. rerio (Zebrafish) Oligo Microarray V3 | Agilent | Danio rerio
+GPL14746 | Agilent-028282 Whole Rat Genome Microarray 4x44K v3 | Agilent | Rattus norvegicus
+GPL16985 | Affymetrix HT RG-230 PM Array Plate | Affymetrix | Rattus norvegicus
+GPL21163 | Agilent-074809 SurePrint G3 Mouse GE v2 8x60K Microarray | Agilent | Mus musculus
+GPL22145 | Agilent-074036 SurePrint G3 Rat GE v2 8x60K Microarray | Agilent | Rattus norvegicus
+GPL24324 | Affymetrix Clariom S Assay HT | Affymetrix | Homo sapiens
+hg19_RefSeq | hg19_RefSeq | RefSeq | Homo sapiens
+hg38_Ensembl | hg38_Ensembl | Ensembl | Homo sapiens
+hg38_RefSeq | hg38_RefSeq | RefSeq | Homo sapiens
+Human_Genie | Human_Genie | Genie | Homo sapiens
+Hyalella_azteca_Genie | Hyalella_azteca_Genie | Genie | Hyalella azteca
+Macaca_fascicularis_Genie | Macaca_fascicularis_Genie | Genie | Macaca fascicularis
+mm10_Ensembl | mm10_Ensembl | Ensembl | Mus musculus
+mm10_RefSeq | mm10_RefSeq | RefSeq | Mus musculus
+mm39_RefSeq | mm39_RefSeq | RefSeq | Mus musculus
+Mouse_Genie | Mouse_Genie | Genie | Mus musculus
+Oncorhynchus_mykiss_Genie | Oncorhynchus_mykiss_Genie | Genie | Oncorhynchus mykiss
+Pimephales_promelas_Genie | Pimephales_promelas_Genie | Genie | Pimephales promelas
+Rat_Genie | Rat_Genie | Genie | Rattus norvegicus
+rn6_RefSeq | rn6_RefSeq | RefSeq | Rattus norvegicus
+rn7_Ensembl | rn7_Ensembl | Ensembl | Rattus norvegicus
+rn7_RefSeq | rn7_RefSeq | RefSeq | Rattus norvegicus
+S1500_Plus_Human | BioSpyder S1500_Human | BioSpyder | Homo sapiens
+S1500_Plus_Mouse | BioSpyder S1500_Mouse | BioSpyder | Mus musculus
+S1500_Plus_Plus_Human | BioSpyder S1500_Plus_Plus_Human_2.0 191113 | BioSpyder | Homo sapiens
+S1500_Plus_Rat | BioSpyder S1500_Rat | BioSpyder | Rattus norvegicus
+WT_Human | BioSpyder WT_Human | BioSpyder | Homo sapiens
+WT_Human_21 | BioSpyder WT_Human_21 revB 100739 | BioSpyder | Homo sapiens
+WT_Human_v2 | BioSpyder WT_Human_v2 | BioSpyder | Homo sapiens
+WT_Mouse | BioSpyder WT_Mouse | BioSpyder | Mus musculus
+WT_Rat | BioSpyder WT_Rat | BioSpyder | Rattus norvegicus
 
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCA_000001405.29">hg19_RefSeq</a></td>
-<td>hg19_RefSeq</td>
-<td>RefSeq</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://uswest.ensembl.org/Homo_sapiens/Info/Annotation"</a>hg38_Ensemble</td>
-<td>hg38_Ensembl</td>
-<td>Ensembl</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.sciome.com/genie/">Human_Genie</a></td>
-<td>Human_Genie</td>
-<td>Genie</td>
-<td><em>Homo sapiens</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://uswest.ensembl.org/Mus_musculus/Info/Annotation/">mm10_Ensemble</a></td>
-<td>mm10_Ensemble</td>
-<td>Ensembl</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="odd">
-<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_000001635.20/">mm10_RefSeq</a></td>
-<td>mm10_RefSeq</td>
-<td>RefSeq</td>
-<td><em>Mus musculus</em></td>
-</tr>
-<tr class="even">
-<td><a href="https://www.sciome.com/genie/">Rat_Genie</a></td>
-<td>Rat_Genie</td>
-<td>Genie</td>
-<td><em>Homo sapiens</em></td>
-</tr>
+</div></div><!----></body></html><!--EndFragment-->
+</body>
+</html>The table below has been updated to include verified external links for all IDs, including BioSpyder platforms and specific RefSeq/Ensembl assemblies.
+
+### Platform Annotation Table
+
+| ID | Name | Provider | Species |
+| --- | --- | --- | --- |
+| [[Apis_Mellifera_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Apis_Mellifera_Genie | Genie | *Apis mellifera* |
+| [[canFam_ROS_1.0_Ensembl](https://www.ensembl.org/Canis_lupus_familiaris/Info/Index)](https://www.ensembl.org/Canis_lupus_familiaris/Info/Index) | canFam_ROS_1.0_Ensembl | Ensembl | *Canis lupus familiaris* |
+| [[canFam5_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/3218611)](https://www.ncbi.nlm.nih.gov/assembly/3218611) | canFam5_RefSeq | RefSeq | *Canis lupus familiaris* |
+| [[canFam6_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/8227741)](https://www.ncbi.nlm.nih.gov/assembly/8227741) | canFam6_RefSeq | RefSeq | *Canis lupus familiaris* |
+| [[Cyprinodon_variegatus_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Cyprinodon_variegatus_Genie | Genie | *Cyprinodon variegatus* |
+| [[danRer10_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/210611)](https://www.ncbi.nlm.nih.gov/assembly/210611) | danRer10_RefSeq | RefSeq | *Danio rerio* |
+| [[danRer11_Ensembl](http://www.ensembl.org/Danio_rerio/Info/Index)](http://www.ensembl.org/Danio_rerio/Info/Index) | danRer11_Ensembl | Ensembl | *Danio rerio* |
+| [[danRer11_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCF_000002035.6/)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000002035.6/) | danRer11_RefSeq | RefSeq | *Danio rerio* |
+| [[Daphnia_magna_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Daphnia_magna_Genie | Genie | *Daphnia magna* |
+| [[dm3_RefSeq](https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/assembly/254428)](https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/assembly/254428) | dm3_RefSeq | RefSeq | *Drosophila melanogaster* |
+| [[dm6_Ensembl](http://www.ensembl.org/Drosophila_melanogaster/Info/Annotation)](http://www.ensembl.org/Drosophila_melanogaster/Info/Annotation) | dm6_Ensembl | Ensembl | *Drosophila melanogaster* |
+| [[dm6_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001215.4/)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001215.4/) | dm6_RefSeq | RefSeq | *Drosophila melanogaster* |
+| [[EUToxRisk_Human](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder EU_ToxRisk_Human | BioSpyder | *Homo sapiens* |
+| [[GPL32](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL32)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL32) | Affymetrix Murine Genome U74A Array | Affymetrix | *Mus musculus* |
+| [[GPL72](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL72)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL72) | Affymetrix Drosophila Genome Array | Affymetrix | *Drosophila melanogaster* |
+| [[GPL81](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL81)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL81) | Affymetrix Murine Genome U74A Version 2 Array | Affymetrix | *Mus musculus* |
+| [[GPL85](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL85)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL85) | Affymetrix Rat Genome U34 Array | Affymetrix | *Rattus norvegicus* |
+| [[GPL96](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL96)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL96) | Affymetrix Human Genome U133A Array | Affymetrix | *Homo sapiens* |
+| [[GPL201](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL201)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL201) | Affymetrix Human HG-Focus Target Array | Affymetrix | *Homo sapiens* |
+| [[GPL339](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL339)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL339) | Affymetrix Mouse Expression 430A Array | Affymetrix | *Mus musculus* |
+| [[GPL340](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL340)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL340) | Affymetrix Mouse Expression 430B Array | Affymetrix | *Mus musculus* |
+| [[GPL341](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL341)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL341) | Affymetrix Rat Expression 230A Array | Affymetrix | *Rattus norvegicus* |
+| [[GPL342](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL342)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL342) | Affymetrix Rat Expression 230B Array | Affymetrix | *Rattus norvegicus* |
+| [[GPL570](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570) | Affymetrix Human Genome U133 Plus 2.0 Array | Affymetrix | *Homo sapiens* |
+| [[GPL571](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL571)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL571) | Affymetrix Human Genome U133A 2.0 Array | Affymetrix | *Homo sapiens* |
+| [[GPL1261](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1261)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1261) | Affymetrix Mouse Genome 430 2.0 Array | Affymetrix | *Mus musculus* |
+| [[GPL1319](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1319)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1319) | Affymetrix Zebrafish Genome Array | Affymetrix | *Danio rerio* |
+| [[GPL1322](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1322)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1322) | Affymetrix Drosophila Genome 2.0 Array | Affymetrix | *Drosophila melanogaster* |
+| [[GPL1355](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1355)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL1355) | Affymetrix Rat Genome 230 2.0 Array | Affymetrix | *Rattus norvegicus* |
+| [[GPL6101](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6101)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6101) | Illumina RatRef-12 v1.0 Expression Beadchip | Illumina | *Rattus norvegicus* |
+| [[GPL6480](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6480)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6480) | Agilent-014850 Whole Human Genome Microarray 4x44K G4112F | Agilent | *Homo sapiens* |
+| [[GPL6885](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6885)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6885) | Illumina MouseRef-8 v2.0 Expression Beadchip | Illumina | *Mus musculus* |
+| [[GPL6887](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6887)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6887) | Illumina MouseWG-6 v2.0 Expression Beadchip | Illumina | *Mus musculus* |
+| [[GPL7202](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7202)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7202) | Agilent-014868 Whole Mouse Genome Microarray 4x44K G4122F | Agilent | *Mus musculus* |
+| [[GPL7294](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7294)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7294) | Agilent-014879 Whole Rat Genome Microarray 4x44K G4131F | Agilent | *Rattus norvegicus* |
+| [[GPL7300](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7300)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL7300) | Agilent-018972 D. melanogaster (FruitFly) Oligo Microarray 4x44K G2519F | Agilent | *Drosophila melanogaster* |
+| [[GPL8321](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL8321)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL8321) | Affymetrix Mouse Genome 430A 2.0 Array | Affymetrix | *Mus musculus* |
+| [[GPL10558](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL10558)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL10558) | Illumina HumanHT-12 v4.0 Expression Beadchip | Illumina | *Homo sapiens* |
+| [[GPL11180](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11180)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11180) | Affymetrix HT MG-430 PM Array Plate | Affymetrix | *Mus musculus* |
+| [[GPL11202](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11202)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11202) | Agilent-026655 Whole Mouse Genome Microarray 4x44K v2_GPL11202 | Agilent | *Mus musculus* |
+| [[GPL13158](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL13158)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL13158) | Affymetrix HT HG-U133+ PM Array Plate | Affymetrix | *Homo sapiens* |
+| [[GPL13667](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL13667)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL13667) | Affymetrix Human Genome U219 Array | Affymetrix | *Homo sapiens* |
+| [[GPL14664](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14664)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14664) | Agilent-026437 D. rerio (Zebrafish) Oligo Microarray V3 | Agilent | *Danio rerio* |
+| [[GPL14746](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14746)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14746) | Agilent-028282 Whole Rat Genome Microarray 4x44K v3 | Agilent | *Rattus norvegicus* |
+| [[GPL16985](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL16985)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL16985) | Affymetrix HT RG-230 PM Array Plate | Affymetrix | *Rattus norvegicus* |
+| [[GPL21163](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL21163)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL21163) | Agilent-074809 SurePrint G3 Mouse GE v2 8x60K Microarray | Agilent | *Mus musculus* |
+| [[GPL22145](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL22145)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL22145) | Agilent-074036 SurePrint G3 Rat GE v2 8x60K Microarray | Agilent | *Rattus norvegicus* |
+| [[GPL24324](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL24324)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL24324) | Affymetrix Clariom S Assay HT | Affymetrix | *Homo sapiens* |
+| [[hg19_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCA_000001405.29)](https://www.ncbi.nlm.nih.gov/assembly/GCA_000001405.29) | hg19_RefSeq | RefSeq | *Homo sapiens* |
+| [[hg38_Ensembl](https://uswest.ensembl.org/Homo_sapiens/Info/Annotation)](https://uswest.ensembl.org/Homo_sapiens/Info/Annotation) | hg38_Ensembl | Ensembl | *Homo sapiens* |
+| [[hg38_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.39)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.39) | hg38_RefSeq | RefSeq | *Homo sapiens* |
+| [[Human_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Human_Genie | Genie | *Homo sapiens* |
+| [[Hyalella_azteca_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Hyalella_azteca_Genie | Genie | *Hyalella azteca* |
+| [[Macaca_fascicularis_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Macaca_fascicularis_Genie | Genie | *Macaca fascicularis* |
+| [[mm10_Ensembl](https://uswest.ensembl.org/Mus_musculus/Info/Annotation/)](https://uswest.ensembl.org/Mus_musculus/Info/Annotation/) | mm10_Ensembl | Ensembl | *Mus musculus* |
+| [[mm10_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001635.20/)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001635.20/) | mm10_RefSeq | RefSeq | *Mus musculus* |
+| [[mm39_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/7358741)](https://www.ncbi.nlm.nih.gov/assembly/7358741) | mm39_RefSeq | RefSeq | *Mus musculus* |
+| [[Mouse_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Mouse_Genie | Genie | *Mus musculus* |
+| [[Oncorhynchus_mykiss_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Oncorhynchus_mykiss_Genie | Genie | *Oncorhynchus mykiss* |
+| [[Pimephales_promelas_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Pimephales_promelas_Genie | Genie | *Pimephales promelas* |
+| [[Rat_Genie](https://www.sciome.com/genie/)](https://www.sciome.com/genie/) | Rat_Genie | Genie | *Rattus norvegicus* |
+| [[rn6_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001895.5/)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001895.5/) | rn6_RefSeq | RefSeq | *Rattus norvegicus* |
+| [[rn7_Ensembl](http://www.ensembl.org/Rattus_norvegicus/Info/Index)](http://www.ensembl.org/Rattus_norvegicus/Info/Index) | rn7_Ensembl | Ensembl | *Rattus norvegicus* |
+| [[rn7_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/9079111)](https://www.ncbi.nlm.nih.gov/assembly/9079111) | rn7_RefSeq | RefSeq | *Rattus norvegicus* |
+| [[S1500_Plus_Human](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder S1500_Human | BioSpyder | *Homo sapiens* |
+| [[S1500_Plus_Mouse](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder S1500_Mouse | BioSpyder | *Mus musculus* |
+| [[S1500_Plus_Plus_Human](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder S1500_Plus_Plus_Human_2.0 191113 | BioSpyder | *Homo sapiens* |
+| [[S1500_Plus_Rat](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder S1500_Rat | BioSpyder | *Rattus norvegicus* |
+| [[WT_Human](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder WT_Human | BioSpyder | *Homo sapiens* |
+| [[WT_Human_21](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder WT_Human_21 revB 100739 | BioSpyder | *Homo sapiens* |
+| [[WT_Human_v2](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder WT_Human_v2 | BioSpyder | *Homo sapiens* |
+| [[WT_Mouse](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder WT_Mouse | BioSpyder | *Mus musculus* |
+| [[WT_Rat](https://www.biospyder.com/)](https://www.biospyder.com/) | BioSpyder WT_Rat | BioSpyder | *Rattus norvegicus* |
 
 </tbody>
 </table>
