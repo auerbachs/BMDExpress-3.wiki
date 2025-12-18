@@ -313,7 +313,7 @@ Collaborators
 - [Michele Balik-Meisner](https://www.linkedin.com/in/michele-balik-meisner-phd-a3b52699/)
 - [Arpit Tandon](https://www.linkedin.com/in/arpit-tandon-59b8445/)
 - [Alex Sedykh](https://www.linkedin.com/in/alexander-sedykh-3a994750/)
-- Deepak Mav
+- [Deepak Mav](https://scholar.google.com/citations?user=sTMGQjQAAAAJ&hl=en)
 - [Ruchir Shah](https://www.linkedin.com/in/ruchir-shah-b988743/)
 
 [US EPA](https://www.epa.gov/)
