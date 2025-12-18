@@ -81,7 +81,7 @@ Supported Microarrays and Next Generation Sequencing Platforms
 | [rn6_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001895.5/) | rn6_RefSeq | RefSeq | *Rattus norvegicus* |
 | [rn7_Ensembl](http://www.ensembl.org/Rattus_norvegicus/Info/Index) | rn7_Ensembl | Ensembl | *Rattus norvegicus* |
 | [rn7_RefSeq](https://www.ncbi.nlm.nih.gov/assembly/9079111) | rn7_RefSeq | RefSeq | *Rattus norvegicus* |
-| [S1500_Plus_Human]((https://www.biospyder.com/) | BioSpyder S1500_Human | BioSpyder | *Homo sapiens* |
+| [S1500_Plus_Human](https://www.biospyder.com/) | BioSpyder S1500_Human | BioSpyder | *Homo sapiens* |
 | [S1500_Plus_Mouse](https://www.biospyder.com/) | BioSpyder S1500_Mouse | BioSpyder | *Mus musculus* |
 | [S1500_Plus_Plus_Human](https://www.biospyder.com/) | BioSpyder S1500_Plus_Plus_Human_2.0 191113 | BioSpyder | *Homo sapiens* |
 | [S1500_Plus_Rat](https://www.biospyder.com/) | BioSpyder S1500_Rat | BioSpyder | *Rattus norvegicus* |
