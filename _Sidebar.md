@@ -17,8 +17,8 @@
     - [Results Table](Overview-of-the-Main-View#results-table)
     - [Charts](Overview-of-the-Main-View#charts)
 * [[How to Use the Application]]
-    - [Update Annotations](How-to-Use-the-Application/#update-annotations)
-    - [Import Dose-Response Data](How-to-Use-the-Application/#import-dose-response-data)
+    - [Update Annotations](How-to-Use-the-Application#update-annotations)
+    - [Import Dose-Response Data](How-to-Use-the-Application#import-dose-response-data)
 * [[Statistical and Fold Change Prefiltering]]
     - [Curve Fit Prefilter Options](Statistical-and-Fold-Change-Prefiltering#urve-fit-prefilter-options)
     - [One-Way ANOVA / Williams Trend Test Options](Statistical-and-Fold-Change-Prefiltering#one-way-anova--williams-trend-test-options)
@@ -27,10 +27,10 @@
     - [Statistical Filtering Visualizations](Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options; EPA BMDS modelling](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-data-options-epa-bmds-models)
-    - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
-    - [Benchmark Dose Data Options; ToxicR Model Averaging](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options-toxicr-model-averaging)
+    - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis#benchmark-dose-data-options-sciome-gcurvep)
+    - [Benchmark Dose Data Options; ToxicR Model Averaging](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-data-options-toxicr-model-averaging)
     - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-results)
-    - [Benchmark Dose Visualizations](Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
+    - [Benchmark Dose Visualizations](Benchmark-Dose-Analysis#benchmark-dose-visualizations)
     - [Benchmark Dose Analysis Visualization Filters](Benchmark-Dose-Analysis#benchmark-dose-analysis-visualization-filters#benchmark-dose-analysis-visualization-filters)
     - [GcurveP](GcurveP)
 * [[Functional Classifications]]
@@ -46,9 +46,9 @@
     
 * [[Additional Information]]
     - [Example Datasets](Additional-Information#example-data-sets)
-    - [Supported Gene Expression Platforms](Additional-Information/#supported-microarrays)
-    - [Incorporated Software & Databases](Additional-Information/#incorporated-softwaredatabases)
-    - [Citations](Additional-Information/#citations)
+    - [Supported Gene Expression Platforms](Additional-Information#supported-microarrays)
+    - [Incorporated Software & Databases](Additional-Information#incorporated-softwaredatabases)
+    - [Citations](Additional-Information#citations)
     - [Collaborators](Additional-Information#collaborators)
     - [Contributors](Additional-Information#contributors)
 * [[Command Line]]
