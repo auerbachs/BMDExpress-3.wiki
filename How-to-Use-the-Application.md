@@ -56,6 +56,8 @@ Next, select the type of log transformation your data was prepared with.
 
 Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
 
+![Main expression data loaded](media/main-expression-data-loaded.png)
+
 ![Popup node contents](media/popup-node-contents.png)
 
 Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file.
@@ -63,7 +65,5 @@ Density plots of the expression data can be viewed by clicking the drop down in 
 ![Density chart](media/popup-density-chart.png)
 
 Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
-
-![Main expression data loaded](media/main-expression-data-loaded.png)
 
 Once you have loaded your data you should proceed sequentially through [Prefiltering](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).
