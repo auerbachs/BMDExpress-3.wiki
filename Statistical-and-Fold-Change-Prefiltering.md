@@ -18,7 +18,7 @@ The two-sided **William’s** trend test compares a null hypothesis of no dose r
 
 After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu. Fill in the parameters, and click, 'Start'.
 
-![Select ANOVA](media/select-anova.png?raw=true)
+![Select ANOVA](media/select-anova.png)
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -37,7 +37,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 - **Note:** The curve fit prefilter is the only prefilter that will work with expression data where there is only one replicate per dose level, however the paired NOTEL/LOTEL calculations will fail as expected due to lack of biological replicates
 
-![Popup CFprefilter parameters](media/popup-cfprefit-parameters.png?raw=true)
+![Popup CFprefilter parameters](media/popup-cfprefit-parameters.png)
 
 ### One-Way ANOVA Options
 - **Expression Data:** Choose data to be filtered.
@@ -56,7 +56,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 - **Note:** The one-way ANOVA along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
-![Popup ANOVA parameters](media/popup-anova-parameters.png?raw=true)
+![Popup ANOVA parameters](media/popup-anova-parameters.png)
 
 ### Williams Trend Test Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -101,7 +101,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 
 - **Note:** The Oriogen trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level
 
-![Popup ORIOGEN parameters](media/popup-oriogen-parameters.png?raw=true)
+![Popup ORIOGEN parameters](media/popup-oriogen-parameters.png)
 
 ### Prefilter Results
 
@@ -198,7 +198,7 @@ There are more visualizations available after clicking on `Select Graph View` dr
     ![Max fold change unsigned Histogram](media/anova-charts/max-fold-change-unsigned-histogram.png)
 - **Venn Diagram**
 
-![Popup venn](media/popup-venn.png?raw=true)
+![Popup venn](media/popup-venn.png)
 
 </details>
 <br />

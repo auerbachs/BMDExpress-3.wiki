@@ -8,11 +8,11 @@ Update Annotations
 
 Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click `File > Update Annotations`)
 
-![Select update annotations](media/select-update-annotations.png?raw=true)
+![Select update annotations](media/select-update-annotations.png)
 
 Use the checkboxes on the left side of the popup to choose which annotation(s) to update. When finished, click `Update`.
 
-![Popup update annotations](media/popup-update-annotations.png?raw=true)
+![Popup update annotations](media/popup-update-annotations.png)
 
 If you are blocked from downloading the annotations due to IT security do the following:
 
@@ -40,30 +40,30 @@ The first step in the workflow is to import gene expression data from a tab-deli
 
 Click `File > Import Expression Data`.
 
-![Select import data](media/select-import-data.png?raw=true)
+![Select import data](media/select-import-data.png)
 
 Navigate to, and select your data file(s). You may import multiple files at once on this screen. Then click `Open`.
 
-![Popup import data](media/popup-import-data.png?raw=true)
+![Popup import data](media/popup-import-data.png)
 
 After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.
 
-![Popup platform selection](media/popup-platform-selection.png?raw=true)
+![Popup platform selection](media/popup-platform-selection.png)
 
 Next, select the type of log transformation your data was prepared with.
 
-![Popup log transform](media/popup-log-transform.png?raw=true)
+![Popup log transform](media/popup-log-transform.png)
 
 Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
 
-![Popup node contents](media/popup-node-contents.png?raw=true)
+![Popup node contents](media/popup-node-contents.png)
 
 Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file.
 
-![Density chart](media/popup-density-chart.png?raw=true)
+![Density chart](media/popup-density-chart.png)
 
 Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
 
-![Main expression data loaded](media/main-expression-data-loaded.png?raw=true)
+![Main expression data loaded](media/main-expression-data-loaded.png)
 
 Once you have loaded your data you should proceed sequentially through [Prefiltering](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).
