@@ -52,12 +52,12 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
        - **Probe Map File**: *(Must include at least two columns)*
             - Probe set or probe identifiers
             - Component identifiers (usually gene identifiers)
-            - Example [Probe Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Probe%20Map%20File_Human_S1500%2B%20Probe%20to%20Entrez%20Gene.txt)
+            - Example [Probe Map File](media/files/Probe-Map-File_Human_S1500_Probe-to-Entrez-Gene.txt)
        - **Category Map File**: *(Must include at least three columns)*
              - Category identifier: Unique Identifier of a pathway.
              - Category name: Descriptive name of a pathway.
              - Category component: Individual gene, only one per row.
-             - Example [Category Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Category%20Map%20File_%20MsigDB%20Hallmark%20Gene%20Sets.txt)
+             - Example [Category Map File](media/files/Category-Map-File_MsigDB-Hallmark-Gene-Sets.txt)
 
 ### Functional Classification Setup
 
