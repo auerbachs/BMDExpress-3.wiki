@@ -277,7 +277,7 @@ Exponential models are flexible and can handle more complex shapes, including U-
 Each probeset ID is a hyperlink to a separate window that displays a plot of the corresponding dose response behavior and model fit curves.
 
 ![Popup curve](media/popup-curve.png)
-The curve that is shown initially is the one  with the best fit [as described in the introduction](index.md#basic-workflow), but you can view the fit of other models by using the *Model* dropdown menu.
+The curve that is shown initially is the one  with the best fit [as described in the introduction](Home#basic-workflow), but you can view the fit of other models by using the *Model* dropdown menu.
 
 ![Popup curve model](media/popup-curve-model.png)
 

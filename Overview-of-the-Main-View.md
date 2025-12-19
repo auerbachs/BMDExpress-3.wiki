@@ -65,7 +65,7 @@ Right-click on an individual data set, then click `Export` to export the analysi
 ### Spreadsheet View
 
 
-Right-click on an individual data set in either [One-way ANOVA](one-way-anova), [Williams Trend](williams-trend), [Oriogen](oriogen), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md) sections, and select `Spreadsheet View`.
+Right-click on an individual data set in either [One-way ANOVA](Statistical-and-Fold-Change-Prefiltering#one-way-anova-options), [Williams Trend](Statistical-and-Fold-Change-Prefiltering#williams-trend-test-options), [Oriogen](Statistical-and-Fold-Change-Prefiltering#oriogen-options), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md) sections, and select `Spreadsheet View`.
 
 A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed will not be affected by any other actions in the main window.
 
