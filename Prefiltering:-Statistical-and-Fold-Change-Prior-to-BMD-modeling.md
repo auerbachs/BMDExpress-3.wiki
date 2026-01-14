@@ -148,7 +148,7 @@ The **Curve-Fit Prefilter** is a more sophisticated approach that actually fits 
 
 - **Best Model**: The name of the dose-response model (e.g., Hill, Power, Exponential) that provided the best fit to the data for this gene.
 - **Best BMD, Best BMDL**: The Benchmark Dose and its lower confidence limit from the best-fitting model. These are preliminary estimates and are not as rigorously vetted as the final BMD analysis results.
-- **Goodness of Fit**: This is a statistical metric (often a p-value or a goodness-of-fit value) that indicates how well the best-fitting model describes the data.
+- **Goodness of Fit**: This is a statistical metric (a p-value in this case) that indicates how well the best-fitting model describes the data. A more detailed description of the global goodness of fit p-value can be found in the BMD modeling section of the wiki. The higher the p-value the better the model fits to the data, hence a low p-value (e.g. <.1) generally indicates a poor fit. Note: the goodness of fit p-value is not a criteria for passing the curve fit prefilter. It can be used later in the analysis to filter probes being passed into the functional classification. 
 - **Max Fold Change, Max Fold Change Unsigned**: Same as the other prefilters.
 - **FC Dose Level 1-8**: The raw fold change values at each dose.
 - **NOTEL/LOTEL T-Test p-Value Level 1-8**: These p-values are used to determine the NOTEL and LOTEL.
