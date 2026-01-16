@@ -19,12 +19,12 @@
 * [[How to Use the Application]]
     - [Update Annotations](How-to-Use-the-Application#update-annotations)
     - [Import Dose-Response Data](How-to-Use-the-Application#import-dose-response-data)
-* [[Statistical and Fold Change Prefiltering]]
-    - [Curve Fit Prefilter Options](Prefiltering:-Statistical-and-Fold-Change-Prefiltering#urve-fit-prefilter-options)
-    - [One-Way ANOVA / Williams Trend Test Options](Statistical-and-Fold-Change-Prefiltering#one-way-anova--williams-trend-test-options)
-    - [Oriogen Options](Statistical-and-Fold-Change-Prefiltering#oriogen-options)
-    - [Data Filtering Results](Statistical-and-Fold-Change-Prefiltering#data-filtering-results)
-    - [Statistical Filtering Visualizations](Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
+* [[Statistical and Fold Change Prior-to BM]]
+    - [Curve Fit Prefilter Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#curve-fit-prefilter-options)
+    - [One-Way ANOVA / Williams Trend Test Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#one-way-anova--williams-trend-test-options)
+    - [Oriogen Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#oriogen-options)
+    - [Data Filtering Results](Statistical-and-Fold-Change-Prior-to-BMD-modeling#data-filtering-results)
+    - [Statistical Filtering Visualizations](Statistical-and-Fold-Change-Prior-to-BMD-modeling#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options; EPA BMDS modelling](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-data-options-epa-bmds-models)
     - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis#benchmark-dose-data-options-sciome-gcurvep)
