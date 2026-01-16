@@ -19,7 +19,7 @@
 * [[How to Use the Application]]
     - [Update Annotations](How-to-Use-the-Application#update-annotations)
     - [Import Dose-Response Data](How-to-Use-the-Application#import-dose-response-data)
-* [[Statistical and Fold Change Prior-to BM]]
+* [[Statistical and Fold Change Prior to BMD Modeling]]
     - [Curve Fit Prefilter Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#curve-fit-prefilter-options)
     - [One-Way ANOVA / Williams Trend Test Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#one-way-anova--williams-trend-test-options)
     - [Oriogen Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#oriogen-options)
