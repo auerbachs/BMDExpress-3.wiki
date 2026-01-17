@@ -17,7 +17,7 @@ To perform BMD computations, select complete or prefiltered results from the *Da
 [Document describing ToxicR Model Averaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC9997717/)
 
 
-### Benchmark Dose Data Options ToxicR Model Averaging)
+### Benchmark Dose Data Options (ToxicR Model Averaging)
 
 ![Popup BMD](media/workflow-popups/popup-bmd.png)
 
@@ -140,7 +140,7 @@ Allows user to select models they would like use to fit the data. The default is
 [Video describing Benchmark Dose Analysis results](https://www.youtube.com/watch?v=22pHEniAbKo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=9)
 
 ### Benchmark Dose Results
-![Main BMD results](media/main-bmd-results.png)
+![Main BMD results](media/charts/bmd/main-bmd-results.png)
 
 ***Results are tabulated in the bottom half of the window.***
 
