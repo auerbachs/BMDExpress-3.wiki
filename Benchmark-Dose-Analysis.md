@@ -17,9 +17,9 @@ To perform BMD computations, select complete or prefiltered results from the *Da
 [Document describing ToxicR Model Averaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC9997717/)
 
 
-### Benchmark Dose Data Options (EPA BMDS Models)
+### Benchmark Dose Data Options ToxicR Model Averaging)
 
-![Popup BMD](media/popup-bmd.png)
+![Popup BMD](media/workflow-popups/popup-bmd.png)
 
 #### Data Options
 
@@ -85,7 +85,7 @@ After selecting and checking the appropriate data, models, parameters, and other
 ### Benchmark Dose Data Options (Sciome GCurveP)
 Statistical outliers in the dose-response data can result in a non-monotonic curve fit. Some users interpret this as an unrealistic outcome. [GcurveP](GcurveP) is a non-parametric curve correction algorithm that is based on the assumption that the correct dose-response curve must exhibit monotonic behavior. It finds a minimal set of corrections needed to restore monotonic behavior of the dose-response curve. It takes the direction of monotonicity (i.e., ascending, flat, or descending) as its input parameter, and iteratively searches from each dose-group of the curve, as its trusted pivot point, for monotonicity violations. It then counts how many other curve points would need adjustments (i.e., by shifting respective dose groups) to restore monotonicity. The final solution is then the set with minimal number of such points that require corrections.
 
-![Popup BMD GCurveP](media/popup-gcurvep-parameters.png)
+![Popup BMD GCurveP](media/workflow-popups/popup-gcurvep-parameters.png)
 
 #### Data Options
 
