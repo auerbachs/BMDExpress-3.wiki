@@ -28,7 +28,7 @@ Main Toolbar
 
 ### Tools
 
-![Select tool menu](media/select-tool-menu.png)
+![Select tool menu](media/menu-select/select-tools-prefilter-menu.png)
 
 - **Prefilter:** [Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.](statistical-and-fold-change-prefiltering.md)
 - **Benchmark Dose Analysis:** [Configure and execute benchmark dose computation.](benchmark-dose-analysis.md)
