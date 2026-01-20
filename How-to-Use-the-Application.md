@@ -6,28 +6,33 @@ Update Annotations
 
 [Video tutorial demonstrating how to update annotations](https://www.youtube.com/watch?v=z1nf2GX93uk&index=3&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
+<img src="media/menu-select/select-update-annotations.png" alt="main-menu/select update annotations" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+
 Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click `File > Update Annotations`)
 
-![main-menu/select update annotations](media/main-menu/select-update-annotations.png)
+<br clear="both">
+
+<img src="media/workflow-popups/manage/popup-update-annotations.png" alt="Popup update annotations" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Use the checkboxes on the left side of the popup to choose which annotation(s) to update. When finished, click `Update`.
 
-![Popup update annotations](media/workflow/manage/popup-update-annotations.png)
+<br clear="both">
+
+<img src="media/annotations-directory-structure.png" alt="Annotations directory structure" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 If you are blocked from downloading the annotations due to IT security do the following:
 
 Step 1.  Download the entire annotation dataset @ https://apps.sciome.com/bmdexpress3/annotations.zip
- 
+
 Step 2. Go to the directory C:\<User>\bmdexpress3
 
-Step 3. If there is not a “data” directory in there, create it.
+Step 3. If there is not a "data" directory in there, create it.
 
 Step 4. Unzip the contents of annotations.zip into C:\<User>\bmdexpress3\data\
 
 Step 5. Make sure that the directory structure looks correct.  There should be a directory C:\<User>\bmdexpress3\data\annotations\ with contents that look like the following.
- 
-![Annotations directory structure](media/annotations-directory-structure.png)
 
+<br clear="both">
 
 Import Dose-Response Data
 -------------------------
@@ -38,32 +43,48 @@ The first step in the workflow is to import gene expression data from a tab-deli
 
 **Note:** An "off label" use of BMDExpress is to perform dose response modeling on other continuous data types (e.g., clinical chemistry). The data simply needs to be formatted in the same manner as the genomic data and loaded into the software and identified as a "generic" platform. Since the dose response data has no gene labels, functional classification analysis cannot be performed.
 
+<br clear="both">
+
+<img src="media/menu-select/select-file-import-expression-data.png" alt="Select import data" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+
 Click `File > Import Expression Data`.
 
-![Select import data](media/main-menu/select-import-data.png)
+<br clear="both">
+
+<img src="media/workflow-popups/popup-import-data.png" alt="Popup import data" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Navigate to, and select your data file(s). You may import multiple files at once on this screen. Then click `Open`.
 
-![Popup import data](media/workflow-popups/popup-import-data.png)
-
 After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.e
 
-![Popup platform selection](media/workflow/popup-platform-selection.png)
+<br clear="both">
+
+<img src="media/workflow/popup-platform-selection.png" alt="Popup platform selection" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Next, select the type of log transformation your data was prepared with.
 
-![Popup log transform](media/workflow/popup-log-transform.png)
+<br clear="both">
+
+<img src="media/workflow/popup-log-transform.png" alt="Popup log transform" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
 
-![Main expression data loaded](media/workflow/expression/main-expression-data-loaded.png)
+<br clear="both">
 
-![Popup node contents](media/workflow/expression/popup-node-contents.png)
+<img src="media/workflow/expression/main-expression-data-loaded.png" alt="Main expression data loaded" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+
+<br clear="both">
+
+<img src="media/workflow/expression/popup-node-contents.png" alt="Popup node contents" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file.
 
-![Density chart](media/workflow/expression/popup-density-chart.png)
+<br clear="both">
+
+<img src="media/workflow/expression/popup-density-chart.png" alt="Density chart" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
+
+<br clear="both">
 
 Once you have loaded your data you should proceed sequentially through [Prefiltering](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).
