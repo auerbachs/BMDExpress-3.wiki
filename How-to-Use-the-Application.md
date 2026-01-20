@@ -12,7 +12,7 @@ Before beginning an analysis, it is recommended to update any annotation files n
 
 <br clear="both">
 
-<img src="media/workflow-popups/manage/popup-update-annotations.png" alt="Popup update annotations" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+<img src="media/workflow/manage/popup-update-annotations.png" alt="Popup update annotations" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Use the checkboxes on the left side of the popup to choose which annotation(s) to update. When finished, click `Update`.
 
@@ -51,37 +51,37 @@ Click `File > Import Expression Data`.
 
 <br clear="both">
 
-<img src="media/workflow-popups/popup-import-data.png" alt="Popup import data" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+<img src="media/workflow/popup-import-data.png" alt="Popup import data" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Navigate to, and select your data file(s). You may import multiple files at once on this screen. Then click `Open`.
-
-After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.e
 
 <br clear="both">
 
 <img src="media/workflow/popup-platform-selection.png" alt="Popup platform selection" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
-Next, select the type of log transformation your data was prepared with.
+After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.e
 
 <br clear="both">
 
 <img src="media/workflow/popup-log-transform.png" alt="Popup log transform" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
-Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
+Next, select the type of log transformation your data was prepared with.
 
 <br clear="both">
 
 <img src="media/workflow/expression/main-expression-data-loaded.png" alt="Main expression data loaded" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
+Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
+
 <br clear="both">
 
-<img src="media/workflow/expression/popup-node-contents.png" alt="Popup node contents" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+<img src="media/workflow/expression/popup-density-chart.png" alt="Density chart" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file.
 
 <br clear="both">
 
-<img src="media/workflow/expression/popup-density-chart.png" alt="Density chart" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
+<img src="media/workflow/expression/popup-node-contents.png" alt="Popup node contents" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
 
