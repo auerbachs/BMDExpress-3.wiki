@@ -35,8 +35,9 @@ Summary values representing the central tendencies and associated variability of
 
 <img src="media/workflow/functional-classification/select-fc.png" alt="Select FC" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
+Choose the desired BMD result set(s) in the Data Selection Area, and select either:
+
 <ul style="padding-left: 1.2em; margin-left: 0;">
-  <li style="list-style: none; margin-left: -1.2em;">Choose the desired BMD result set(s) in the Data Selection Area, and select either:</li>
   <li><code>Tools > Individual Gene Analysis</code></li>
   <li><code>Tools > Gene Ontology Analysis</code></li>
   <li><code>Tools > Signaling Pathway Analysis</code></li>
