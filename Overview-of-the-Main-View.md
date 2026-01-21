@@ -10,38 +10,47 @@ Main Toolbar
 
 ### File
 
-![Select file menu](media/menu-select/select-file-menu.png)
+<img src="media/menu-select/select-file-menu.png" alt="Select file menu" width="35%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 20px;">
 
-- **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
-    - The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import > BMD file function*” described below.
-- **Add Project:** Opens a dialog for selecting an existing `.bm2` file and adding it to the currently opened project.
-    - You can load multiple projects in the same space using this feature.  This can be helpful if you have multiple `.bm2` files that contain comparable data analyses.
-- **Import Expression Data:** Opens a [dialog box](how-to-use-the-application.md#import-dose-response-data) for choosing data to be imported into the current project.
-- **Import > JSON file:** Imports a `.json` project file
-- **Import > Expression Data:** Opens a dialog for choosing data to be imported into the current project.
-- **Import > BMD file:** Imports a `.bmd` project file (project file format from the previous version of BMDExpress). **Note:** When importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. If it is desired to update the genomic analysis, the Expression Data should re-imported, associated with the updated annotations, and re-analysis from start to finish performed.
-- **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](overview-of-the-main-view.md#exporting-analyses)
-- **Save Project As:** Saves the current project under a different name.
-- **Export as JSON:** Saves the current project in `.json` format.
-- **Close Project:** Closes the current project without exiting the program.
-- **Update Annotations:** Opens a dialog for [updating the annotation files](how-to-use-the-application.md#update-annotations) used to parse imported data into Entrez Gene IDs.
+<ul style="padding-left: 1.2em; margin-left: 0;">
+  <li><strong>Open Project:</strong> Opens a dialog for selecting an existing <code>.bm2</code> file. The project file format for BMDExpress 2 is <code>.bm2</code> which is different than the original version of BMDExpress which used <code>.bmd</code> files. <code>.bmd</code> files can be loaded into BMDExpress 2 by using the "<em>Import &gt; BMD file function</em>" described below.</li>
+  <li><strong>Add Project:</strong> Opens a dialog for selecting an existing <code>.bm2</code> file and adding it to the currently opened project. You can load multiple projects in the same space using this feature. This can be helpful if you have multiple <code>.bm2</code> files that contain comparable data analyses.</li>
+  <li><strong>Import Expression Data:</strong> Opens a <a href="how-to-use-the-application.md#import-dose-response-data">dialog box</a> for choosing data to be imported into the current project.</li>
+  <li><strong>Import &gt; JSON file:</strong> Imports a <code>.json</code> project file</li>
+  <li><strong>Import &gt; Expression Data:</strong> Opens a dialog for choosing data to be imported into the current project.</li>
+  <li><strong>Import &gt; BMD file:</strong> Imports a <code>.bmd</code> project file (project file format from the previous version of BMDExpress). <strong>Note:</strong> When importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. If it is desired to update the genomic analysis, the Expression Data should re-imported, associated with the updated annotations, and re-analysis from start to finish performed.</li>
+  <li><strong>Save Project:</strong> Saves the current project in <code>.bm2</code> format. If you wish to export data to be viewed in other software, <a href="overview-of-the-main-view.md#exporting-analyses">please see the section on exporting data.</a></li>
+  <li><strong>Save Project As:</strong> Saves the current project under a different name.</li>
+  <li><strong>Export as JSON:</strong> Saves the current project in <code>.json</code> format.</li>
+  <li><strong>Close Project:</strong> Closes the current project without exiting the program.</li>
+  <li><strong>Update Annotations:</strong> Opens a dialog for <a href="how-to-use-the-application.md#update-annotations">updating the annotation files</a> used to parse imported data into Entrez Gene IDs.</li>
+</ul>
+<br clear="both">
 
 ### Tools
 
-![Select tool menu](media/menu-select/select-tools-prefilter-menu.png)
+<img src="media/menu-select/select-tools-prefilter-menu.png" alt="Select tool menu" width="50%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 50px;">
 
-- **Prefilter:** [Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.](statistical-and-fold-change-prefiltering.md)
-- **Benchmark Dose Analysis:** [Configure and execute benchmark dose computation.](benchmark-dose-analysis.md)
-- **Category Analysis:** Configure and execute functional classification based on [GO terms](functional-classifications.md), [Reactome categories.](functional-classifications.md), or [user-defined gene categories.](functional-classifications.md#defined-category-analysis)
+<ul style="padding-left: 1.2em; margin-left: 0;">
+  <li><strong>Prefilter:</strong> <a href="statistical-and-fold-change-prefiltering.md">Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.</a></li>
+  <li><strong>Benchmark Dose Analysis:</strong> <a href="benchmark-dose-analysis.md">Configure and execute benchmark dose computation.</a></li>
+  <li><strong>Category Analysis:</strong> Configure and execute functional classification based on <a href="functional-classifications.md">GO terms</a>, <a href="functional-classifications.md">Reactome categories</a>, or <a href="functional-classifications.md#defined-category-analysis">user-defined gene categories</a>.</li>
+</ul>
+
+<br clear="both">
 
 ### Help
 
-![Select help menu](media/menu-select/select-help-menu.png)
+<img src="media/menu-select/select-help-menu.png" alt="Select help menu" width="50%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 10px;">
 
-- **Tutorial:** A link to this documentation.
-- **Credits:** A popup containing all contributors to the software.
-- **About:** A popup containing general information about the software.
-- **License:** A popup containing all license information regarding this software.
+<ul style="padding-left: 1.2em; margin-left: 0;">
+  <li><strong>Tutorial:</strong> A link to this documentation.</li>
+  <li><strong>Credits:</strong> A popup containing all contributors to the software.</li>
+  <li><strong>About:</strong> A popup containing general information about the software.</li>
+  <li><strong>License:</strong> A popup containing all license information regarding this software.</li>
+</ul>
+
+<br clear="both">
 
 Data Selection Area
 ---------
@@ -52,11 +61,13 @@ The *Data Selection Area* is used to navigate among the various analyses that ha
 
 ### Data Selection Area Additional Functions
 
+<img src="media/menu-select/select-file-export-menu.png" alt="Select export" width="50%" align="left" style="margin-right: 30px; margin-top: 10px; margin-bottom: 10px;">
+
 By right-clicking on an individual analysis, the user can choose to `Rename`, `Remove` or `Export` the analysis, or open the `Spreadsheet View`. When the data view is `Benchmark Dose Analysis`, `Export Best Models` and `Re-select Best models` are additional options.
 
-Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s). 
+Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s).
 
-![Select export](media/menu-select/select-file-export-menu.png) 
+<br clear="both"> 
 
 ### Exporting Analyses
 
