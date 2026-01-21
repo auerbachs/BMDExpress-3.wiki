@@ -180,7 +180,7 @@ BMDExpress carries with it an embedded database of chemical identifiers, with pr
 
 To perform an IVIVE analysis, first confirm that IVIVE analysis is appropriate; that the data is from an *in vitro* experiment. On the Toxicokinetic Modeling tab, select TK analysis Type, "IVIVE/Reverse TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv function and used to calculate the in-vivo oral equivalent.
 
-<table>
+<table border="0">
 <tr valign="top">
 <td><img src="media/workflow/functional-classification/popup-fc-ivive-search.png" alt="Popup FC ivive search" width="100%"></td>
 <td><img src="media/workflow/functional-classification/popup-fc-ivive-options.png" alt="Popup FC ivive" width="100%"></td>
@@ -212,7 +212,7 @@ The Forward TK (FTK) feature provides the ability to estimate the blood level (i
 
 To perform a forward toxicokinetic analysis, first confirm that FTK analysis is appropriate; that the data is from an *in vivo* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. On the Toxicokinetic Modeling tab, select TK analysis type, "Forward TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with values database included with BMDExpress. with that chemicals properties and auto populate input fields that will then be passed to the one compartment model and used to calculate the estimated internal dose cMax.
 
-<table>
+<table border="0">
 <tr valign="top">
 <td><img src="media/workflow/functional-classification/popup-fc-forwardtk-search.png" alt="Popup FC forwardtk search" width="100%"></td>
 <td><img src="media/workflow/functional-classification/popup-fc-forwardtk-options.png" alt="Popup FC forwardtk options" width="100%"></td>
