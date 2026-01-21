@@ -1,3 +1,9 @@
 site/
+.venv/
+docs/
+mkdocs.yml
+netlify.toml
+requirements.txt
+media-old/
 __pycache__/
 *.pyc
