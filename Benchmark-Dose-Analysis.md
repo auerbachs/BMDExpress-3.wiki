@@ -19,15 +19,18 @@ To perform BMD computations, select complete or prefiltered results from the *Da
 
 ### Benchmark Dose Data Options (ToxicR Model Averaging)
 
-![Popup BMD](media/workflow-popups/popup-bmd.png)
+<a id="toxicr-popup"></a>
+<img src="media/workflow/bmd/popup-bmd.png" alt="Popup BMD" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-#### Data Options
+<h4 style="margin-top: 0;">Data Options</h4>
 
 Lists expression data and any pre-filtering in the current workflow.
 
 #### Continuous Models
 
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models available is automatically determined by the unique number of doses comprising the dose-response data. Any single model or combination of models may be chosen.
+
+<br clear="both">
 
 Model Equations for continuous models from the EPA BMDS software that are implemented in BMDExpress 3 are shown below, and described in greater depth in the [BMDS User Manual](https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). For all equations, µ is the mean response predicted by the model.
 
@@ -47,7 +50,7 @@ Model Equations for continuous models from the EPA BMDS software that are implem
 
 - **Exponential 5:**   μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
 
-#### Parameters
+#### [Parameters](#toxicr-popup)
 
 Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0). For Hill, Power, and all exponential models the power parameter is  restricted to be >= 1. For poly models power is a fixed value defined by the degree of the polynomial. Confidence Level = 95%.
 - **BMR Type:** Standard deviation or relative deviation.  A relative deviation BMR is a specific percentage change from the fitted value at control. In contrast, an SD-based BMR defines the response as a change from the fitted value at control that is equal to a multiple of the standard deviation of the model. 
@@ -57,7 +60,7 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
 - **BMDU/L Estimation Method:** The Wald method first approximates the variance of the BMD estimate and then uses that variance to construct a confidence interval, typically assuming a normal distribution for the estimate. In contrast, the Profile Likelihood method does not rely on a single variance estimate but instead calculates the confidence limits by finding the range of BMD values for which the log-likelihood of the model does not fall too far below its maximum value. Options: Profile likelihood or Wald/Ewald Method. 
 - **Step-Function Threshold:** This evaluates the fitted curve to determine if there is a percentage of overall change that takes place between 2 dose levels (i.e. it identifies the curves that exhibit rapid/large change between two adjacent dose levels). For example if the setting is 0.5 that would identify fits where 50% or more of the response occurs between 2 dose levels based on the fit of the model.  This identifies curves that are potentially biologically implausible, that said, use of this metric in subsequent analysis steps should be carefully considered particularly when a study employs broad dose spacing (e.g. 10-fold) or a limited number of dose levels (e.g.<=5).
 
-#### Model Selection
+#### [Model Selection](#toxicr-popup)
 - **BMDL and BMDU:** Choose whether you want these metrics computed or not, and whether to include them in best model selection criteria. Historically there was a requirement to have all of these metrics converge in order to allow for a model to be selected as a best model. However, this was problematic in certain cases because an otherwise good fit to the data would be removed if it had a non-convergent upper bound. Hence, this option was added. Options: Compute and utilize BMD and BMDL in best model selection; Compute and utilize BMD, BMDL and BMDU in best model selection; Compute but ignore non-convergence in best model selection; Do not compute
 - **Best Poly Model Test:**
     - *Nested Chi Square:* A nested likelihood ratio test is used to select among the linear and polynomial (2° polynomial, 3° polynomial, etc.) models followed by an Akaike information criterion (AIC) comparison (i.e., the model with the lowest AIC is selected) among the best nested model, the Hill model and the power model.
@@ -71,7 +74,7 @@ Curve fitting is performed using methods implemented in the U.S. Environmental P
     - *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based on a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model. Note: With this option the user will need to enter a value in the "Modify BMD of flagged Hill as Best Models with Fraction of Minimum BMD". The default value for this parameter is 0.5. Warning: we do not recommend doing this if the object is to identify individual feature or gene BMD values because this can provide an inaccurate estimate of potency. 
     - *Select Next Best Model with P-Value &gt; 0.05*: The next best model will be selected that meets both the minimum AIC value and a goodness-of-fit p-Value &gt; 0.05. If another model can not be identified to replace the flagged Hill model a BMD, BMDL and BMDU value is assigned to the probe that equals 0.5*the lowest BMD, BMDL and BMDU of the best models after excluding the flagged Hill models. 
 
-#### Multiple Threads
+#### [Multiple Threads](#toxicr-popup)
 
 - **Warning:** Before selecting the settings in this section the user will want to perform testing to determine the optimal parameter setting to ensure complete model execution. To start the optimization process it is suggested that the user set their threads to no more than 4 times the number of cores available and set the model execution time out to 600 seconds. In windows the number of cores can be found in the "Task Manager" under the "Performance" tab. Once the Benchmark Dose modeling is finished the user will want to check th results table to determine if all models for all features executed to completion (i.e., a "true" value is shown in the "<_model name_> Execution" column). For details see the tutorial video on [Threads and Model Execution Timeout](https://youtu.be/Oualq0CKgY8).
 
@@ -85,7 +88,7 @@ After selecting and checking the appropriate data, models, parameters, and other
 ### Benchmark Dose Data Options (Sciome GCurveP)
 Statistical outliers in the dose-response data can result in a non-monotonic curve fit. Some users interpret this as an unrealistic outcome. [GcurveP](GcurveP) is a non-parametric curve correction algorithm that is based on the assumption that the correct dose-response curve must exhibit monotonic behavior. It finds a minimal set of corrections needed to restore monotonic behavior of the dose-response curve. It takes the direction of monotonicity (i.e., ascending, flat, or descending) as its input parameter, and iteratively searches from each dose-group of the curve, as its trusted pivot point, for monotonicity violations. It then counts how many other curve points would need adjustments (i.e., by shifting respective dose groups) to restore monotonicity. The final solution is then the set with minimal number of such points that require corrections.
 
-![Popup BMD GCurveP](media/workflow-popups/popup-gcurvep-parameters.png)
+![Popup BMD GCurveP](media/workflow/bmd/popup-gcurvep-parameters.png)
 
 #### Data Options
 
@@ -140,7 +143,7 @@ Allows user to select models they would like use to fit the data. The default is
 [Video describing Benchmark Dose Analysis results](https://www.youtube.com/watch?v=22pHEniAbKo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=9)
 
 ### Benchmark Dose Results
-![Main BMD results](media/charts/bmd/main-bmd-results.png)
+![Main BMD results](media/workflow/bmd/main-bmd-results-filters-added.png)
 
 ***Results are tabulated in the bottom half of the window.***
 
@@ -276,26 +279,26 @@ Exponential models are flexible and can handle more complex shapes, including U-
 
 Each probeset ID is a hyperlink to a separate window that displays a plot of the corresponding dose response behavior and model fit curves.
 
-![Popup curve](media/workflow-popups/popup-curve.png)
+![Popup curve](media/workflow/bmd/popup-curve.png)
 The curve that is shown initially is the one  with the best fit [as described in the introduction](Home#basic-workflow), but you can view the fit of other models by using the *Model* dropdown menu.
 
-![Popup curve model](media/popup-curve-model.png)
+![Popup curve model](media/workflow/bmd/popup-curve-model.png)
 
 The *Mean & Standard Deviation* checkbox toggles the points in the plot to reflect the mean and standard deviation of each dose, or the response data points.
 
-![Popup curve mean SD](media/popup-curve-mean-sd.png)
+![Popup curve mean SD](media/workflow/bmd/popup-curve-mean-sd.png)
 
 You can also change the scale of the axis to linear by unchecking the *Logarithmic Dose Axis* checkbox.
 
-![Popup curve log](media/popup-curve-log.png)
+![Popup curve log](media/workflow/bmd/popup-curve-log.png)
 
 You can switch between different probes/probe sets inside of the individual curve viewer using the *ID* dropdown, however it is usually faster to close the popup and double-click on a different probe/probe set in the results table.
 
-![Popup curve ID](media/popup-curve-id.png)
+![Popup curve ID](media/workflow/bmd/popup-curve-id.png)
 
 All properties of the curve can be altered in the *Properties Menu*, accessed by right-clicking in the chart area.
 
-![Popup curve properties](media/popup-curve-properties.png)
+![Popup curve properties](media/workflow/bmd/popup-curve-properties.png)
 
 Inside the Chart Editor for the plot, there are a variety of parameters that can be changed to alter the appearance of the plot.
 
@@ -339,15 +342,23 @@ Finally, you export an image of the plot by right clicking on the image and sele
 
 The default visualizations are:
 
+<img src="media/workflow/bmd/bmds-model-counts.png" alt="EPA BMDS model counts" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - **EPA BMDS Model Counts**
 
-    ![EPA BMDS model counts](media/bmd-charts/bmds-model-counts.png)
+<br clear="both">
+
+<img src="media/workflow/bmd/best-bmd-best-bmdl.png" alt="Best BMD Best BMDL" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - **Best BMD Vs. Best BMDL**
 
-    ![Best BMD Best BMDL](media/bmd-charts/best-bmd-best-bmdl.png)
+<br clear="both">
+
+<img src="media/workflow/bmd/best-bmd-histogram.png" alt="Best BMD Histogram" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - **Best BMD Histogram**
 
-    ![Best BMD Histogram](media/bmd-charts/best-bmd-histogram.png)
+<br clear="both">
 
 Additional visualizations are available by making a selection in the `Select Graph View` dropdown list.
 
@@ -368,4 +379,4 @@ There is a filter available for every column in the BMD results table. Some part
 - **Gene ID:** Filter by gene IDs.
 - **Gene Symbols:** Filter by gene symbols.
 
-![Main BMD Results Filters Added](media/main-bmd-results-filters-added.png)
+![Main BMD Results Filters Added](media/workflow/bmd/main-bmd-results-filters-added.png)
