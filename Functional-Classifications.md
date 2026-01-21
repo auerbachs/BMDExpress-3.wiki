@@ -210,14 +210,14 @@ The Forward TK (FTK) feature provides the ability to estimate the blood level (i
 </details>
 <br />
 
-<div style="float: left; width: 70%; margin-right: 30px; margin-bottom: 10px;">
-<img src="media/workflow/functional-classification/popup-fc-forwardtk-search.png" alt="Popup FC forwardtk search" width="100%">
-<img src="media/workflow/functional-classification/popup-fc-forwardtk-options.png" alt="Popup FC forwardtk options" width="100%">
-</div>
-
 To perform a forward toxicokinetic analysis, first confirm that FTK analysis is appropriate; that the data is from an *in vivo* experiment. Then, tick the box labeled "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become enabled. On the Toxicokinetic Modeling tab, select TK analysis type, "Forward TK", and type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with values database included with BMDExpress. with that chemicals properties and auto populate input fields that will then be passed to the one compartment model and used to calculate the estimated internal dose cMax.
 
-<br clear="both">
+<table>
+<tr valign="top">
+<td><img src="media/workflow/functional-classification/popup-fc-forwardtk-search.png" alt="Popup FC forwardtk search" width="100%"></td>
+<td><img src="media/workflow/functional-classification/popup-fc-forwardtk-options.png" alt="Popup FC forwardtk options" width="100%"></td>
+</tr>
+</table>
 
 **Order of precedence for retrieving a chemical’s properties from the embedded DB:**  
 For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not in the Sipes paper, we retrieve it from ICE 2.0 OPERA predictions table.
