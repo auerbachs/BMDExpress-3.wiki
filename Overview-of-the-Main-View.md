@@ -10,7 +10,7 @@ Main Toolbar
 
 ### File
 
-<img src="media/menu-select/select-file-menu.png" alt="Select file menu" width="35%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 20px;">
+<img src="media/menu-select/select-file-menu.png" alt="Select file menu" width="37%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 20px;">
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
   <li><strong>Open Project:</strong> Opens a dialog for selecting an existing <code>.bm2</code> file. The project file format for BMDExpress 2 is <code>.bm2</code> which is different than the original version of BMDExpress which used <code>.bmd</code> files. <code>.bmd</code> files can be loaded into BMDExpress 2 by using the "<em>Import &gt; BMD file function</em>" described below.</li>
@@ -29,7 +29,7 @@ Main Toolbar
 
 ### Tools
 
-<img src="media/menu-select/select-tools-prefilter-menu.png" alt="Select tool menu" width="50%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 50px;">
+<img src="media/menu-select/select-tools-prefilter-menu.png" alt="Select tool menu" width="42%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 50px;">
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
   <li><strong>Prefilter:</strong> <a href="statistical-and-fold-change-prefiltering.md">Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.</a></li>
@@ -41,7 +41,7 @@ Main Toolbar
 
 ### Help
 
-<img src="media/menu-select/select-help-menu.png" alt="Select help menu" width="50%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 10px;">
+<img src="media/menu-select/select-help-menu.png" alt="Select help menu" width="38%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 10px;">
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
   <li><strong>Tutorial:</strong> A link to this documentation.</li>
@@ -55,13 +55,15 @@ Main Toolbar
 Data Selection Area
 ---------
 
+<img src="media/workflow/bmd/popup-choose-data-view.png" alt="Popup choose data view" width="35%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 10px;">
+
 The *Data Selection Area* is used to navigate among the various analyses that have been performed in the current project. The dropdown is for choosing a data view; imported data, filtered data, benchmark analyses, and categorical analyses. Metadata for the highlighted row in the experiment list is displayed in the metadata panel at the bottom left.
 
-![Popup choose data view](media/workflow-popups/popup-choose-data-view.png)
+<br clear="both">
 
 ### Data Selection Area Additional Functions
 
-<img src="media/menu-select/select-file-export-menu.png" alt="Select export" width="50%" align="left" style="margin-right: 30px; margin-top: 10px; margin-bottom: 10px;">
+<img src="media/menu-select/select-file-export-menu.png" alt="Select export" width="37%" align="left" style="margin-right: 30px; margin-top: 10px; margin-bottom: 10px;">
 
 By right-clicking on an individual analysis, the user can choose to `Rename`, `Remove` or `Export` the analysis, or open the `Spreadsheet View`. When the data view is `Benchmark Dose Analysis`, `Export Best Models` and `Re-select Best models` are additional options.
 
