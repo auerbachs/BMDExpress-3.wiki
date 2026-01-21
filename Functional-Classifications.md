@@ -37,7 +37,7 @@ Summary values representing the central tendencies and associated variability of
 
 Choose the desired BMD result set(s) in the Data Selection Area, and select either:
 
-<ul style="padding-left: 1.2em; margin-left: 0;">
+<ul style="padding-left: 0; margin-left: 0; list-style-position: inside;">
   <li><code>Tools > Individual Gene Analysis</code></li>
   <li><code>Tools > Gene Ontology Analysis</code></li>
   <li><code>Tools > Signaling Pathway Analysis</code></li>
