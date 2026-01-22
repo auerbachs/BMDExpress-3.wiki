@@ -177,25 +177,25 @@ At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-V
 
 - **Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value***
 
-    ![MFC Log10 adjusted p-value](media/anova-charts/mfc--log10-adjusted-p-value.png)
+    ![MFC Log10 adjusted p-value](media/workflow/prefilter/charts/anova-mfc--log10-adjusted-p-value.png)
 - **Max Fold Change Vs. *-log<sub>10</sub> Unadjusted *P*-value***
 
-    ![MFC Log10 unadjusted](media/anova-charts/mfc--log10-unadjusted-p-value.png)
+    ![MFC Log10 unadjusted](media/workflow/prefilter/charts/anova-mfc--log10-unadjusted-p-value.png)
 
 There are more visualizations available after clicking on `Select Graph View` dropdown list:
 
 - **Unadjusted P-Value Histogram**
 
-    ![Unadjusted p-value Histogram](media/anova-charts/unadjusted-p-value-histogram.png)
+    ![Unadjusted p-value Histogram](media/workflow/prefilter/charts/anova-unadjusted-p-value-histogram.png)
 - **Adjusted P-Value Histogram**
 
-    ![Adjusted p-value Histogram](media/anova-charts/adjusted-p-value-histogram.png)
+    ![Adjusted p-value Histogram](media/workflow/prefilter/charts/anova-adjusted-p-value-histogram.png)
 - **Best Fold Change Histogram**
 
-    ![Max fold change Histogram](media/anova-charts/max-fold-change-histogram.png)
+    ![Max fold change Histogram](media/workflow/prefilter/charts/anova-max-fold-change-histogram.png)
 - **Best Fold Change (Unsigned) Histogram**
 
-    ![Max fold change unsigned Histogram](media/anova-charts/max-fold-change-unsigned-histogram.png)
+    ![Max fold change unsigned Histogram](media/workflow/prefilter/charts/anova-max-fold-change-unsigned-histogram.png)
 - **Venn Diagram**
 
 ![Popup venn](media/popup-venn.png)

@@ -80,14 +80,17 @@ Right-click on an individual data set, then click `Export` to export the analysi
 
 Right-click on an individual data set in either [One-way ANOVA](Statistical-and-Fold-Change-Prefiltering#one-way-anova-options), [Williams Trend](Statistical-and-Fold-Change-Prefiltering#williams-trend-test-options), [Oriogen](Statistical-and-Fold-Change-Prefiltering#oriogen-options), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md) sections, and select `Spreadsheet View`.
 
-A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed will not be affected by any other actions in the main window.
+<img src="media/overview/popup-spreadsheet-view.png" alt="Popup spreadsheet view" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-![Popup spreadsheet view](media/workflow-popups/popup-spreadsheet-view.png)
+<h4 style="margin-top: 0;">Spreadsheet Panel</h4>
 
-Metadata Panel
---------------
+The spreadsheet panel, together with the Toggle, Visualization, Filter, Chart and Table panels are useful for digging down into a subset of data and/or compare different datasets. Any filters, selected rows, and charts viewed will not be affected by any other actions in the main window.
+
+<h4 style="margin-top: 0;">Metadata Panel</h4>
 
 This panel contains information about the currently selected analysis.
+
+<br clear="both">
 
 Toggles Panel
 -------------
@@ -150,10 +153,12 @@ Charts characteristics (e.g., font type and size, colors) are adjustable by by r
 
 Charts can be exported in PNG or JPG format by right clicking on the chart and selecting "Export As" and then selecting the format of the image file.
 
-It is possible to label the features in select plots where the plotted data points represent probes, genes or pathways (e.g., Accumulation, Bubble and Scatter Plots). To do this select `Mark Data` and the "Select Gene Sets to Highlight" box will open. Then select whether your want to use GO terms or Reactome from the drop down, select how you would like to search your term and beginning typing in the search box. Gene set names will begin to populate the list, at which point you can select the one you want and the genes annotate to the selected set  (Prefilter or Benchmark Dose Analysis Section) or the selected gene set name (Functional Classification) will populate the lower box. Finally, click `Okay` and your plots will be labeled. Labels can be moved by clicking and dragging them in the visualization. A tutorial on how to mark your data can be found [here](https://youtu.be/dU3TjSbAZ6A).
+When evaluating a Defined Category Analysis (i.e., you have provided your own gene set annotations) results in the Functional Classifications section it is possible to label plots by entering the gene set names contained in "GO/Pathway/Gene Set Name" column in the results table directly into the "Select Gene Sets To Highlight" lower box and then clicking `Okay`.
 
-When evaluating a Defined Category Analysis (i.e., you have provided your own gene set annotations) results in the Functional Classifications section it is possible to label plots by entering the gene set names contained in "GO/Pathway/Gene Set Name" column in the results table directly into the "Select Gene Sets To Highlight" lower box and then clicking `Okay`.  
+<img src="media/overview/popup-individual-chart.png" alt="Popup individual chart" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+It is possible to label the features in select plots where the plotted data points represent probes, genes or pathways (e.g., Accumulation, Bubble and Scatter Plots). To do this select `Mark Data` and the "Select Gene Sets to Highlight" box will open. Then select whether your want to use GO terms or Reactome from the drop down, select how you would like to search your term and beginning typing in the search box. Gene set names will begin to populate the list, at which point you can select the one you want and the genes annotate to the selected set  (Prefilter or Benchmark Dose Analysis Section) or the selected gene set name (Functional Classification) will populate the lower box. Finally, click `Okay` and your plots will be labeled. Labels can be moved by clicking and dragging them in the visualization. A tutorial on how to mark your data can be found [here](https://youtu.be/dU3TjSbAZ6A).
 
 Labeling features in a plot is also possible by holding the shift key and selecting the data point in the visualization. Only one data point at a time can be labeled using this approach.
 
-![Popup individual chart](media/workflow-popups/popup-individual-chart.png)
+<br clear="both">
