@@ -89,4 +89,4 @@ Switch between expression data files using the data selection panel to the left.
 
 <br clear="both">
 
-Once you have loaded your data you should proceed sequentially through [Prefiltering](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).
+Once you have loaded your data you should proceed sequentially through [Prefiltering](Statistical-and-Fold-Change-Prior-to-BMD-modeling.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).

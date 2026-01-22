@@ -3,7 +3,7 @@ Overview of the Main View
 
 ![Main view complete](media/main-view-complete.png)
 
-Once data has been analyzed either via [Prefilter](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md), the contents of the charts and results table areas will reflect the type of analysis selected in the *Data Selection Area*.
+Once data has been analyzed either via [Prefilter](Statistical-and-Fold-Change-Prior-to-BMD-modeling.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md), the contents of the charts and results table areas will reflect the type of analysis selected in the *Data Selection Area*.
 
 Main Toolbar
 ------------
@@ -39,7 +39,7 @@ Main Toolbar
 
 <img src="media/menu-select/select-tools-prefilter-menu.png" alt="Select tool menu" width="37%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 50px;">
 
-<strong>Prefilter:</strong> <a href="statistical-and-fold-change-prefiltering.md">Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.</a>
+<strong>Prefilter:</strong> <a href="Statistical-and-Fold-Change-Prior-to-BMD-modeling.md">Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.</a>
 
 <strong>Benchmark Dose Analysis:</strong> <a href="benchmark-dose-analysis.md">Configure and execute benchmark dose computation.</a>
 

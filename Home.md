@@ -39,7 +39,7 @@ Basic Workflow
 
 [Gene expression data is first imported into BMDExpress.](how-to-use-the-application.md#import-dose-response-data) The data must be correctly formatted as tab-delimited `.txt` files.
 
-[Gene expression dose-response data is then (optionally) processed](statistical-and-fold-change-prefiltering.md) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis. Alternatively, data sets can be prefiltered outside of BMDExpress (i.e., genes removed according to user-defined critera), and a subset of the data loaded and modeled.
+[Gene expression dose-response data is then (optionally) processed](Statistical-and-Fold-Change-Prior-to-BMD-modeling.md) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis. Alternatively, data sets can be prefiltered outside of BMDExpress (i.e., genes removed according to user-defined critera), and a subset of the data loaded and modeled.
 
 [Dose response data is then fit using one of three modeling methods](benchmark-dose-analysis.md):
 
