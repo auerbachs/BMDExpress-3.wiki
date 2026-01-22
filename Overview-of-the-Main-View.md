@@ -3,7 +3,7 @@ Overview of the Main View
 
 ![Main view complete](media/main-view-complete.png)
 
-Once data has been analyzed either via [Prefilter](Statistical-and-Fold-Change-Prior-to-BMD-modeling.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md), the contents of the charts and results table areas will reflect the type of analysis selected in the *Data Selection Area*.
+Once data has been analyzed either via [Prefilter](Statistical-and-Fold-Change-Prior-to-BMD-modeling), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the contents of the charts and results table areas will reflect the type of analysis selected in the *Data Selection Area*.
 
 Main Toolbar
 ------------
@@ -39,11 +39,11 @@ Main Toolbar
 
 <img src="media/menu-select/select-tools-prefilter-menu.png" alt="Select tool menu" width="37%" align="left" style="margin-right: 30px; margin-top: 4px; margin-bottom: 50px;">
 
-<strong>Prefilter:</strong> <a href="Statistical-and-Fold-Change-Prior-to-BMD-modeling.md">Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.</a>
+<strong>Prefilter:</strong> <a href="Statistical-and-Fold-Change-Prior-to-BMD-modeling">Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.</a>
 
-<strong>Benchmark Dose Analysis:</strong> <a href="benchmark-dose-analysis.md">Configure and execute benchmark dose computation.</a>
+<strong>Benchmark Dose Analysis:</strong> <a href="Benchmark-Dose-Analysis">Configure and execute benchmark dose computation.</a>
 
-<strong>Category Analysis:</strong> Configure and execute functional classification based on <a href="functional-classifications.md">GO terms</a>, <a href="functional-classifications.md">Reactome categories</a>, or <a href="functional-classifications.md#defined-category-analysis">user-defined gene categories</a>.
+<strong>Category Analysis:</strong> Configure and execute functional classification based on <a href="Functional-Classifications">GO terms</a>, <a href="Functional-Classifications">Reactome categories</a>, or <a href="Functional-Classifications#defined-category-analysis">user-defined gene categories</a>.
 
 <br clear="both">
 
@@ -87,7 +87,7 @@ Right-click on an individual data set, then click `Export` to export the analysi
 ### Spreadsheet View
 
 
-Right-click on an individual data set in either [One-way ANOVA](Statistical-and-Fold-Change-Prefiltering#one-way-anova-options), [Williams Trend](Statistical-and-Fold-Change-Prefiltering#williams-trend-test-options), [Oriogen](Statistical-and-Fold-Change-Prefiltering#oriogen-options), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md) sections, and select `Spreadsheet View`.
+Right-click on an individual data set in either [One-way ANOVA](Statistical-and-Fold-Change-Prefiltering#one-way-anova-options), [Williams Trend](Statistical-and-Fold-Change-Prefiltering#williams-trend-test-options), [Oriogen](Statistical-and-Fold-Change-Prefiltering#oriogen-options), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications) sections, and select `Spreadsheet View`.
 
 <img src="media/overview/popup-spreadsheet-view.png" alt="Popup spreadsheet view" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
@@ -134,8 +134,8 @@ Results Table
 The columns of the results table differ based on the current analysis.
 
 - [Pre-filter Results](Statistical-and-fold-change-prefiltering#Prefilter-results)
-- [Benchmark Dose Results](benchmark-dose-analysis.md#benchmark-dose-results)
-- [Functional Classification Results](functional-classifications.md#functional-classification-results)
+- [Benchmark Dose Results](Benchmark-Dose-Analysis#benchmark-dose-results)
+- [Functional Classification Results](Functional-Classifications#functional-classification-results)
 
 Columns can be sorted by left-clicking on headers. Column widths may be resized, and column order, left to right, may be rearranged.
 
@@ -147,8 +147,8 @@ The central panel containing all visualizations for selected analyses.
 The available visualizations differ for each analysis type:
 
 - [Pre-filter Visualizations](Statistical-and-fold-change-prefiltering#Prefilter-visualizations)
-- [Benchmark Dose Visualizations](benchmark-dose-analysis.md#benchmark-dose-visualizations)
-- [Functional Classification Visualizations](functional-classifications.md#functional-classification-visualizations)
+- [Benchmark Dose Visualizations](Benchmark-Dose-Analysis#benchmark-dose-visualizations)
+- [Functional Classification Visualizations](Functional-Classifications#functional-classification-visualizations)
 
 Depending on screen size, you may need to adjust some of the panels and/or use the vertical and horizontal scrollbars in the charts panel in order to see all of the available charts.
 

@@ -35,13 +35,13 @@ Basic Workflow
 
 ![BMDExpress workflow image](media/workflow.png)
 
-[Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application.md#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 3 GitHub site. Before importing data, annotations must be present locally.
+[Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 3 GitHub site. Before importing data, annotations must be present locally.
 
-[Gene expression data is first imported into BMDExpress.](How-to-Use-the-Application.md#import-dose-response-data) The data must be correctly formatted as tab-delimited `.txt` files.
+[Gene expression data is first imported into BMDExpress.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted as tab-delimited `.txt` files.
 
-[Gene expression dose-response data is then (optionally) processed](Statistical-and-Fold-Change-Prior-to-BMD-modeling.md) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis. Alternatively, data sets can be prefiltered outside of BMDExpress (i.e., genes removed according to user-defined critera), and a subset of the data loaded and modeled.
+[Gene expression dose-response data is then (optionally) processed](Statistical-and-Fold-Change-Prior-to-BMD-modeling) using one of several choices of statistical model, together with a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis. Alternatively, data sets can be prefiltered outside of BMDExpress (i.e., genes removed according to user-defined critera), and a subset of the data loaded and modeled.
 
-[Dose response data is then fit using one of three modeling methods](Benchmark-Dose-Analysis.md):
+[Dose response data is then fit using one of three modeling methods](Benchmark-Dose-Analysis):
 
 - ToxicR Model Averaging (introduced in version 3)
 - Sciome GCurveP (non-parametric)
@@ -49,15 +49,15 @@ Basic Workflow
 
 ToxicR is an R package that utilizes the core functionality of the Benchmark Dose Software from US EPA (BMDS 3.2), together with BMDExpress 3, developed by the NIEHS (National Toxicology Program; NTP). It provides [model averaging through a Bayesean approach](files/MA.pdf).
 
-ToxicR, and GCurveP each produce a single output, [based on the choice of input parameters](Benchmark-Dose-Analysis.md#benchmark-dose-data-options-(non-parametric)).
+ToxicR, and GCurveP each produce a single output, [based on the choice of input parameters](Benchmark-Dose-Analysis#benchmark-dose-data-options-(non-parametric)).
 
-In the case of BMDS modeling, the model that best describes the data, while minimizing complexity is selected for subsequent procedures. [The user can apply two approaches for best model selection](Benchmark-Dose-Analysis.md#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
+In the case of BMDS modeling, the model that best describes the data, while minimizing complexity is selected for subsequent procedures. [The user can apply two approaches for best model selection](Benchmark-Dose-Analysis#benchmark-dose-data-options-(parametric)) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models.
 
-After modeling is complete (best model in the case of BMDS), [probe/probeset identifiers are mapped onto unique genes](Functional-Classifications.md) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
+After modeling is complete (best model in the case of BMDS), [probe/probeset identifiers are mapped onto unique genes](Functional-Classifications) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
 Batchwise processing of multiple data sets is available at every step of the workflow. This is accomplished by standard multi-select keyboard/mouse click combinations specific to the host operating system.
 
-[Results can then be exported](Overview-of-the-Main-View.md#exporting-analyses) as .csv files for additional analysis outside the scope of BMD Express.
+[Results can then be exported](Overview-of-the-Main-View#exporting-analyses) as .csv files for additional analysis outside the scope of BMD Express.
 
 Project files are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, `.bmd` project files from the original BMDExpress can be imported, and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file. Probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in the newer software, as annotations may have changed since the original analysis.
 

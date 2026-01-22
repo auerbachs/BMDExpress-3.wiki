@@ -59,7 +59,7 @@ Navigate to, and select your data file(s). You may import multiple files at once
 
 <img src="media/workflow/expression/popup-platform-selection.png" alt="Popup platform selection" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
-After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.e
+After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](How-to-Use-the-Application#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](Functional-Classifications) a [Defined Category Analysis](Functional-Classifications#defined-category-analysis) will need to be carried out.e
 
 <br clear="both">
 
@@ -89,4 +89,4 @@ Switch between expression data files using the data selection panel to the left.
 
 <br clear="both">
 
-Once you have loaded your data you should proceed sequentially through [Prefiltering](Statistical-and-Fold-Change-Prior-to-BMD-modeling.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).
+Once you have loaded your data you should proceed sequentially through [Prefiltering](Statistical-and-Fold-Change-Prior-to-BMD-modeling), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), and [Functional Classification](Functional-Classifications).
