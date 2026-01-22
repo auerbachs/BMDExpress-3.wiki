@@ -18,7 +18,7 @@ The two-sided **William’s** trend test compares a null hypothesis of no dose r
 
 After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu. Fill in the parameters, and click, 'Start'.
 
-![Select ANOVA](media/select-anova.png)
+![Select ANOVA](media/workflow/prefilter/anova/select-anova.png)
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -37,7 +37,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 - **Note:** The curve fit prefilter is the only prefilter that will work with expression data where there is only one replicate per dose level, however the paired NOTEL/LOTEL calculations will fail as expected due to lack of biological replicates
 
-![Popup CFprefilter parameters](media/popup-cfprefit-parameters.png)
+![Popup CFprefilter parameters](media/workflow/prefilter/popup-cfprefit-parameters.png)
 
 ### One-Way ANOVA Options
 - **Expression Data:** Choose data to be filtered.
@@ -56,7 +56,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 - **Note:** The one-way ANOVA along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
-![Popup ANOVA parameters](media/popup-anova-parameters.png)
+![Popup ANOVA parameters](media/workflow/prefilter/anova/popup-anova-parameters.png)
 
 ### Williams Trend Test Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -78,7 +78,7 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 - **Note:** The Williams trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
-![Popup Williams Trend Test parameters](media/popup-williams-parameters.png)
+![Popup Williams Trend Test parameters](media/workflow/prefilter/popup-williams-parameters.png)
 
 ### ORIOGEN Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -101,7 +101,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 
 - **Note:** The Oriogen trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level
 
-![Popup ORIOGEN parameters](media/popup-oriogen-parameters.png)
+![Popup ORIOGEN parameters](media/workflow/prefilter/popup-oriogen-parameters.png)
 
 ### Prefilter Results
 
@@ -166,7 +166,7 @@ The **Oriogen** prefilter is a non-parametric method specifically designed for a
 - **Profile**: A unique output for Oriogen. This is a code or identifier that represents the specific dose-response pattern (e.g., a simple monotonic increase, a U-shaped curve, etc.) that the algorithm identified for the gene. This is very useful for categorizing and interpreting the type of response.
 - **NOTEL/LOTEL T-Test p-Value Level 1-8**: These p-values are used to determine the NOTEL and LOTEL.
 - **NOTEL, LOTEL**: The No-Observed-Effect Level and Lowest-Observed-Effect Level.
-![Main ANOVA complete](media/main-anova-complete.png)
+![Main ANOVA complete](media/workflow/prefilter/anova/main-anova-complete.png)
 
 At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-View#toggles-panel) that control various aspects of the prefilter analysis results view.
 
@@ -198,7 +198,7 @@ There are more visualizations available after clicking on `Select Graph View` dr
     ![Max fold change unsigned Histogram](media/workflow/prefilter/charts/anova-max-fold-change-unsigned-histogram.png)
 - **Venn Diagram**
 
-![Popup venn](media/popup-venn.png)
+![Popup venn](media/workflow/prefilter/popup-venn.png)
 
 </details>
 <br />

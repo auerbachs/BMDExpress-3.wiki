@@ -4,7 +4,7 @@ GcurveP is a non-parametric curve correction algorithm that operates on the assu
 
  Below is an example of one such correction, where red squares represent uncorrected data values, and blue represent GcurveP-adjusted values. The two treatement groups at highest dose are shifted to increased response, imposing monotonic behavior on the curve. For each dose group, estimated median response, and standard deviation are shown by dotted blue lines. 
 
-![GcurveP prototypical example](media/gcurvep-prototype.png)
+![GcurveP prototypical example](media/workflow/gcurvep/gcurvep-prototype.png)
 
 ### Algorithm
 
