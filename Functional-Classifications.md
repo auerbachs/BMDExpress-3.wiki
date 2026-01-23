@@ -315,25 +315,25 @@ These three classification types are all very similar in their output parameters
 </details>
 
 <details>
-  <summary style="color: #228B22; font-weight: bold;">Toggle carat to show/hide Forward TK results.</summary>
-
+ <summary style="color: #228B22; font-weight: bold;">Toggle carat to show/hide Forward TK results.</summary>
+ 
 <ul style="padding-left: 1.2em; margin-left: 0;">
-  <li><strong>Forward PK BMD Mean Dose:</strong></li>
-  <li><strong>Forward PK BMDL Mean Dose:</strong></li>
-  <li><strong>Forward PK BMDU Mean Dose:</strong></li>
-  <li><strong>Forward PK BMD Median Dose:</strong></li>
-  <li><strong>Forward PK BMDL Median Dose:</strong></li>
-  <li><strong>Forward PK BMDU Median Dose:</strong></li>
-  <li><strong>Forward PK BMD Minimum Dose:</strong></li>
-  <li><strong>Forward PK BMDL Minimum Dose:</strong></li>
-  <li><strong>Forward PK BMDU Minimum Dose:</strong></li>
-  <li><strong>Forward PK BMD Fifth Percentile Dose:</strong></li>
-  <li><strong>Forward PK BMDL Fifth Percentile Dose:</strong></li>
-  <li><strong>Forward PK BMDU Fifth Percentile Dose:</strong></li>
-  <li><strong>Forward PK BMD Tenth Percentile Dose:</strong></li>
-  <li><strong>Forward PK BMDL Tenth Percentile Dose:</strong></li>
-  <li><strong>Forward PK BMDU Tenth Percentile Dose:</strong></li>
-</ul> 
+ <li><strong>Forward PK BMD Mean Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the mean benchmark dose (BMD) for the genes in the category.
+ <li><strong>Forward PK BMDL Mean Dose:</strong></li>Blood concentration (internal dose, cMax) corresponding to the mean benchmark dose lower confidence limit (BMDL) for the genes in the category.
+ <li><strong>Forward PK BMDU Mean Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the mean benchmark dose upper confidence limit (BMDU) for the genes in the category.
+ <li><strong>Forward PK BMD Median Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the median benchmark dose (BMD) for the genes in the category.
+ <li><strong>Forward PK BMDL Median Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the median benchmark dose lower confidence limit (BMDL) for the genes in the category.
+ <li><strong>Forward PK BMDU Median Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the median benchmark dose upper confidence limit (BMDU) for the genes in the category.
+ <li><strong>Forward PK BMD Minimum Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose (BMD) for the genes in the category.
+ <li><strong>Forward PK BMDL Minimum Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose lower confidence limit (BMDL) for the genes in the category.
+ <li><strong>Forward PK BMDU Minimum Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose upper confidence limit (BMDU) for the genes in the category.
+ <li><strong>Forward PK BMD Fifth Percentile Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the benchmark dose (BMD) at the 5th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the FTK calculation is in addition to the fifth percentile used for the BMD calculation. 
+ <li><strong>Forward PK BMDL Fifth Percentile Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose lower confidence limit (BMDL) at the 5th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the FTK calculation is in addition to the fifth percentile used for the BMD calculation.
+ <li><strong>Forward PK BMDU Fifth Percentile Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose upper confidence limit (BMDL) at the 5th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the FTK calculation is in addition to the fifth percentile used for the BMD calculation.
+ <li><strong>Forward PK BMD Tenth Percentile Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the benchmark dose (BMD) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the FTK calculation is in addition to the tenth percentile used for the BMD calculation.
+ <li><strong>Forward PK BMDL Tenth Percentile Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose lower confidence limit (BMDL) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the FTK calculation is in addition to the tenth percentile used for the BMD calculation.
+ <li><strong>Forward PK BMDU Tenth Percentile Dose:</strong></li> Blood concentration (internal dose, cMax) corresponding to the minimum benchmark dose upper confidence limit (BMDL) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the FTK calculation is in addition to the tenth percentile used for the BMD calculation.
+</ul>
 </details>
 
 ### Functional Classification Visualizations  
