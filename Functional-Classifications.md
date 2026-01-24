@@ -95,7 +95,7 @@ Defined category analyses require two tab-delimited input files from the user:
 
 ### Functional Classification Setup
 
-<img src="media/workflow/functional-classification/popup-fc-go.png" alt="Popup FC GO" width="70%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+<img src="media/workflow/functional-classification/popup-fc-go-options.png" alt="Popup FC GO" width="70%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Note:**<span style="display: block; margin-bottom: 0.3em;"></span>
 The setup screen for a Gene Ontology Analysis is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
