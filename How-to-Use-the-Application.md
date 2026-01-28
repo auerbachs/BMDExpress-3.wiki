@@ -12,11 +12,15 @@ Before beginning an analysis, it is recommended to update any annotation files n
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/annotations/popup-update-annotations.png" alt="Popup update annotations" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Use the checkboxes on the left side of the popup to choose which annotation(s) to update. When finished, click `Update`.
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/annotations/annotations-directory-structure.png" alt="Annotations directory structure" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
@@ -51,11 +55,15 @@ Click `File > Import Expression Data`.
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/expression/popup-import-data.png" alt="Popup import data" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Navigate to, and select your data file(s). You may import multiple files at once on this screen. Then click `Open`.
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/expression/popup-platform-selection.png" alt="Popup platform selection" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
@@ -63,25 +71,31 @@ After the file is read by the program, an array platform will be suggested. If t
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/expression/popup-log-transform.png" alt="Popup log transform" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Next, select the type of log transformation your data was prepared with.
 
 <br clear="both">
 
+---
+
 Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
 
 <img src="media/workflow/expression/main-expression-data-loaded.png" alt="Main expression data loaded" width="100%" style="margin-right: 15px; margin-bottom: 10px;">
 
-
-
 <br clear="both">
+
+---
 
 <img src="media/workflow/expression/popup-density-chart.png" alt="Density chart" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
 Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file.
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/expression/popup-node-contents.png" alt="Popup node contents" width="50%" align="left" style="margin-right: 15px; margin-bottom: 10px;">
 
