@@ -349,11 +349,15 @@ A data point represents the number of gene sets (or probes in the BMD Analysis r
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/bmd-median-vs-bmdl-median.png" alt="BMD Median vs BMDL median" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **BMD Median Vs. BMDL Median**
 
 <br clear="both">
+
+---
 
 Additional visualizations are available by clicking on <code>Select Chart View</code> dropdown list:
 
@@ -363,12 +367,16 @@ Additional visualizations are available by clicking on <code>Select Chart View</
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/bmd-median-vs--log-fishers-two-tail.png" alt="BMD Median vs log fishers two tail plot" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Bubble Chart:**<span style="display: block; margin-bottom: 0.3em;"></span>
 BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size represents percentage of genes in a gene set that pass all filters.
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/functional-classification/bmd-bmdl-bar-charts.png" alt="BMD BMDL bar charts" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
@@ -382,6 +390,8 @@ BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size repr
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/accumulation-charts.png" alt="Accumulation charts" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Accumulation Charts**
@@ -389,12 +399,16 @@ BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size repr
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/best-models-pie-chart.png" alt="Best models pie chart" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Best Models Pie Chart**
 - BMDS Model Counts (unique)
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/functional-classification/mean-histograms.png" alt="Mean histograms" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
@@ -407,6 +421,8 @@ BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size repr
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/median-histograms.png" alt="Median histograms" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Median Histograms**
@@ -415,6 +431,8 @@ BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size repr
 - BMDU Median Histogram
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/functional-classification/bmd-bmdl-scatter-plots.png" alt="BMD BMDL Scatter Plots" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
