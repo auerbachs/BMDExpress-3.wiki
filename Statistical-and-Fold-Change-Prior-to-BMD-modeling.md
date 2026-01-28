@@ -25,6 +25,8 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 ### Curve Fit Prefilter Options
+<img src="media/workflow/prefilter/popup-cfprefit-parameters.png" alt="Popup CFprefilter parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - **Expression Data:** Choose data to be filtered.
 - **Hill, Power, Exp 3, Exp 5, Power:** Tick boxes of desired models to fit.
 - **BMR Factor, Variance:** Choose modeling parameters. For BMR, we recommend 2 or higher. The higher the BMR, the lower the false discovery.
@@ -33,8 +35,6 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value. Note: If data are loaded in linear form (i.e., "NONE" designation for transformation) the arithmetic mean of the dose groups is used to calculate the fold change values. If data are log transformed when loaded the geometric mean of the dose groups is used to determine fold change values.
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
-<img src="media/workflow/prefilter/popup-cfprefit-parameters.png" alt="Popup CFprefilter parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
-
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -44,6 +44,8 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 <br clear="both">
 
 ### One-Way ANOVA Options
+<img src="media/workflow/prefilter/anova/popup-anova-parameters.png" alt="Popup ANOVA parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - **Expression Data:** Choose data to be filtered.
 - **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 - **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
@@ -54,9 +56,6 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value. Note: If data are loaded in linear form (i.e., "NONE" designation for transformation) the arithmetic mean of the dose groups is used to calculate the fold change values. If data are log transformed when loaded the geometric mean of the dose groups is used to determine fold change values.
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
-
-<img src="media/workflow/prefilter/anova/popup-anova-parameters.png" alt="Popup ANOVA parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
-
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -66,6 +65,8 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 <br clear="both">
 
 ### Williams Trend Test Options
+<img src="media/workflow/prefilter/popup-williams-parameters.png" alt="Popup Williams Trend Test parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - Note: you may need to enlarge the set box to see all setting options
 - **Expression Data:** Choose transcriptomic data set to be filtered.
 - **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
@@ -79,9 +80,6 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
-
-<img src="media/workflow/prefilter/popup-williams-parameters.png" alt="Popup Williams Trend Test parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
-
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -91,6 +89,8 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 <br clear="both">
 
 ### ORIOGEN Options
+<img src="media/workflow/prefilter/popup-oriogen-parameters.png" alt="Popup ORIOGEN parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 - Note: you may need to enlarge the set box to see all setting options
 - **Expression Data:** Choose transcriptomic data set to be filtered.
 - **P-Value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
@@ -104,9 +104,6 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
-
-<img src="media/workflow/prefilter/popup-oriogen-parameters.png" alt="Popup ORIOGEN parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
-
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
