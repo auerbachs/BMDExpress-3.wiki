@@ -33,11 +33,11 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value. Note: If data are loaded in linear form (i.e., "NONE" designation for transformation) the arithmetic mean of the dose groups is used to calculate the fold change values. If data are log transformed when loaded the geometric mean of the dose groups is used to determine fold change values.
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
+<img src="media/workflow/prefilter/popup-cfprefit-parameters.png" alt="Popup CFprefilter parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
-
-<img src="media/workflow/prefilter/popup-cfprefit-parameters.png" alt="Popup CFprefilter parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Note:** The curve fit prefilter is the only prefilter that will work with expression data where there is only one replicate per dose level, however the paired NOTEL/LOTEL calculations will fail as expected due to lack of biological replicates
 
@@ -54,11 +54,12 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value. Note: If data are loaded in linear form (i.e., "NONE" designation for transformation) the arithmetic mean of the dose groups is used to calculate the fold change values. If data are log transformed when loaded the geometric mean of the dose groups is used to determine fold change values.
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
+
+<img src="media/workflow/prefilter/anova/popup-anova-parameters.png" alt="Popup ANOVA parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
-
-<img src="media/workflow/prefilter/anova/popup-anova-parameters.png" alt="Popup ANOVA parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Note:** The one-way ANOVA along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
@@ -78,11 +79,12 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
+
+<img src="media/workflow/prefilter/popup-williams-parameters.png" alt="Popup Williams Trend Test parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
-
-<img src="media/workflow/prefilter/popup-williams-parameters.png" alt="Popup Williams Trend Test parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Note:** The Williams trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
 
@@ -102,12 +104,13 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
+
+<img src="media/workflow/prefilter/popup-oriogen-parameters.png" alt="Popup ORIOGEN parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 Configure ORIOGEN and Fold Change options. Click 'Start'.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
-
-<img src="media/workflow/prefilter/popup-oriogen-parameters.png" alt="Popup ORIOGEN parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Note:** The Oriogen trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level
 
