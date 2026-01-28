@@ -292,8 +292,10 @@ These three classification types are all very similar in their output parameters
   <li><strong>Min/Median/Max/Mean Z-Score</strong>: Summary statistics for the Z-scores, indicating the standardized magnitude of response for the group.</li>
 </ul>
 </details>
- 
-<details id="ivive-3-compartment-model-output">
+
+#### IVIVE 3-Compartment Model Output
+
+<details>
   <summary style="color: #228B22; font-weight: bold;">Toggle carat to show/hide IVIVE results.</summary>
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
