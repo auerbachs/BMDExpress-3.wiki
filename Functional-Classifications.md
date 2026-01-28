@@ -355,7 +355,6 @@ Additional visualizations are available by clicking on <code>Select Chart View</
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
   <li><strong>Range Plot</strong>
-    <!-- TODO: Add range-plot.png image -->
     <br><img src="media/workflow/functional-classification/range-plot.png" alt="Range plot">
   </li>
   <li><strong>Bubble Chart:</strong> BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size represents percentage of genes in a gene set that pass all filters.
