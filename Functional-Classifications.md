@@ -293,7 +293,7 @@ These three classification types are all very similar in their output parameters
 </ul>
 </details>
  
-<details>
+<details id="ivive-3-compartment-model-output">
   <summary style="color: #228B22; font-weight: bold;">Toggle carat to show/hide IVIVE results.</summary>
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
