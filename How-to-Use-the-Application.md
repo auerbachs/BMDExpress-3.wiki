@@ -81,9 +81,9 @@ Next, select the type of log transformation your data was prepared with.
 
 ---
 
-Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
+<img src="media/workflow/expression/main-expression-data-loaded.png?v=2" alt="Main expression data loaded" width="70%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-<img src="media/workflow/expression/main-expression-data-loaded.png?v=2" alt="Main expression data loaded" width="100%" style="margin-right: 15px; margin-bottom: 10px;">
+Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
 
 <br clear="both">
 
