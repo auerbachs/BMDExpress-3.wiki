@@ -107,7 +107,6 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 
 <img src="media/workflow/prefilter/popup-oriogen-parameters.png" alt="Popup ORIOGEN parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-Configure ORIOGEN and Fold Change options. Click 'Start'.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
