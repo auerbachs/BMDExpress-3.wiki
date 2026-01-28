@@ -65,10 +65,10 @@ Navigate to, and select your data file(s). You may import multiple files at once
 
 ---
 
-<table border="0">
+<table style="border: none; border-collapse: collapse;">
 <tr valign="top">
-<td width="50%"><img src="media/workflow/expression/popup-platform-selection.png" alt="Popup platform selection" width="100%"></td>
-<td>After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our <a href="How-to-Use-the-Application#update-annotations">annotation set</a>, select "generic". Then click <code>OK</code>. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform <a href="Functional-Classifications">Functional Classifications</a> a <a href="Functional-Classifications#defined-category-analysis">Defined Category Analysis</a> will need to be carried out.</td>
+<td style="border: none;" width="50%"><img src="media/workflow/expression/popup-platform-selection.png" alt="Popup platform selection" width="100%"></td>
+<td style="border: none;">After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our <a href="How-to-Use-the-Application#update-annotations">annotation set</a>, select "generic". Then click <code>OK</code>. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform <a href="Functional-Classifications">Functional Classifications</a> a <a href="Functional-Classifications#defined-category-analysis">Defined Category Analysis</a> will need to be carried out.</td>
 </tr>
 </table>
 
