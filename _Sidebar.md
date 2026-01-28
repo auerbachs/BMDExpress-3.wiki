@@ -10,7 +10,7 @@
         + [Additional Functions](Overview-of-the-Main-View#data-selection-area-additional-functions)
         + [Exporting Analyses](Overview-of-the-Main-View#exporting-analyses)
         + [Spreadsheet View](Overview-of-the-Main-View#spreadsheet-view)
-    - [Metadata Panel](Overview-of-the-Main-View#metadata-panel)
+    - [Metadata Panel](Overview-of-the-Main-View#spreadsheet-view)
     - [Toggles Panel](Overview-of-the-Main-View#toggles-panel)
     - [Visualizations Panel](Overview-of-the-Main-View#visualizations-panel)
     - [Filters Panel](Overview-of-the-Main-View#filters-panel)
@@ -21,17 +21,18 @@
     - [Import Dose-Response Data](How-to-Use-the-Application#import-dose-response-data)
 * [[Statistical and Fold Change Prior to BMD Modeling]]
     - [Curve Fit Prefilter Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#curve-fit-prefilter-options)
-    - [One-Way ANOVA / Williams Trend Test Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#one-way-anova--williams-trend-test-options)
+    - [One-Way ANOVA Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#one-way-anova-options)
+    - [Williams Trend Test Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#williams-trend-test-options)
     - [Oriogen Options](Statistical-and-Fold-Change-Prior-to-BMD-modeling#oriogen-options)
-    - [Data Filtering Results](Statistical-and-Fold-Change-Prior-to-BMD-modeling#data-filtering-results)
-    - [Statistical Filtering Visualizations](Statistical-and-Fold-Change-Prior-to-BMD-modeling#statistical-filtering-visualizations)
+    - [Prefilter Results](Statistical-and-Fold-Change-Prior-to-BMD-modeling#prefilter-results)
+    - [Prefilter Visualizations](Statistical-and-Fold-Change-Prior-to-BMD-modeling#prefilter-visualizations)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options; EPA BMDS modelling](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-data-options-epa-bmds-models)
     - [Benchmark Dose Data Options; Sciome GCurveP](Benchmark-Dose-Analysis#benchmark-dose-data-options-sciome-gcurvep)
     - [Benchmark Dose Data Options; ToxicR Model Averaging](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-data-options-toxicr-model-averaging)
     - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-3/wiki/Benchmark-Dose-Analysis#benchmark-dose-results)
     - [Benchmark Dose Visualizations](Benchmark-Dose-Analysis#benchmark-dose-visualizations)
-    - [Benchmark Dose Analysis Visualization Filters](Benchmark-Dose-Analysis#benchmark-dose-analysis-visualization-filters#benchmark-dose-analysis-visualization-filters)
+    - [Benchmark Dose Analysis Visualization Filters](Benchmark-Dose-Analysis#benchmark-dose-analysis-visualization-filters)
     - [GcurveP](GcurveP)
 * [[Functional Classifications]]
     - [Individual Gene Analysis](Functional-Classifications#functional-classification-categories)
@@ -46,7 +47,7 @@
     
 * [[Additional Information]]
     - [Example Datasets](Additional-Information#example-data-sets)
-    - [Supported Gene Expression Platforms](Additional-Information#supported-microarrays)
+    - [Supported Gene Expression Platforms](Additional-Information#supported-microarrays-and-next-generation-sequencing-platforms)
     - [Incorporated Software & Databases](Additional-Information#incorporated-softwaredatabases)
     - [Citations](Additional-Information#citations)
     - [Collaborators](Additional-Information#collaborators)
