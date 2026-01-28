@@ -4,9 +4,9 @@ Additional Information
 Example Data Sets
 -----------------
 
-- [Example `.bm2` file](files/Example%20Data%20version%202.2.zip)
+- [Example `.bm2` file](files/example_bm2.zip)
 
-- [Example Expression Data File](files/example%20data%20files.zip)
+- [Example Expression Data File](files/example_data.zip)
 
 Supported Microarrays and Next Generation Sequencing Platforms
 --------------------------------------------------------------

@@ -16,21 +16,21 @@ The BMDExpress 3 Command Line gives access to the full workflow of the BMDExpres
 
 ### Example Configuration Files
 
--   [README](media/files/README)
+-   [README](files/README)
 
--   [Example config file that reads expression data from a directory. ](media/files/analyze-config1.json)
+-   [Example config file that reads expression data from a directory. ](files/analyze-config1.json)
 
--   [Example config file that reads expression data from specified files. ](media/files/analyze-config2.json)
+-   [Example config file that reads expression data from specified files. ](files/analyze-config2.json)
 
--   [Example config file that reads expression data from specified files. ](media/files/analyze-config3.json)
+-   [Example config file that reads expression data from specified files. ](files/analyze-config3.json)
 
--   [Example config file representing DTT workflow ](media/files/analyze-DTT.json)
+-   [Example config file representing DTT workflow ](files/analyze-DTT.json)
 
--   [Example config file representing ETAP workflow ](media/files/analyze-ETAP.json)
+-   [Example config file representing ETAP workflow ](files/analyze-ETAP.json)
 
--   [Defined category analysis files to use with example analyze config files. ](media/files/defined-category-for-example-cli-analyze.zip)
+-   [Defined category analysis files to use with example analyze config files. ](files/defined-category-for-example-cli-analyze.zip)
 
--   [Expression data files to use with example analyze config files. ](media/files/expression-data-for-example-cli-analyze.zip)
+-   [Expression data files to use with example analyze config files. ](files/expression-data-for-example-cli-analyze.zip)
 
 
 

@@ -86,7 +86,7 @@ Defined category analyses require two tab-delimited input files from the user:
     <ul style="padding-left: 1.5em;">
       <li>Probe set or probe identifiers</li>
       <li>Component identifiers (usually gene identifiers)</li>
-      <li>Example <a href="media/files/Probe-Map-File_Human_S1500_Probe-to-Entrez-Gene.txt">Probe Map File</a></li>
+      <li>Example <a href="files/Probe-Map-File_Human_S1500_Probe-to-Entrez-Gene.txt">Probe Map File</a></li>
     </ul>
   </li>
   <li><strong>Category Map File</strong>: <em>(Must include at least three columns)</em>
@@ -94,7 +94,7 @@ Defined category analyses require two tab-delimited input files from the user:
       <li>Category identifier: Unique Identifier of a pathway.</li>
       <li>Category name: Descriptive name of a pathway.</li>
       <li>Category component: Individual gene, only one per row.</li>
-      <li>Example <a href="media/files/Category-Map-File_MsigDB-Hallmark-Gene-Sets.txt">Category Map File</a></li>
+      <li>Example <a href="files/Category-Map-File_MsigDB-Hallmark-Gene-Sets.txt">Category Map File</a></li>
     </ul>
   </li>
 </ul>
@@ -200,7 +200,7 @@ To perform an IVIVE analysis, first confirm that IVIVE analysis is appropriate; 
 
 The Forward TK (FTK) feature provides the ability to estimate the blood level (internal dose) of an externally dose of a chemical (e.g. a BMD value based on and external dose measured in units of mg/kg/day). The forward toxicokinetic calculations for maximum concentration (Cmax) use the exact solution of the equations of the one-compartment model that is used in the ‘httk’ R package (Pearce et al. 2017). The solution assumes that doses are each of the same amount and are administered as a gavage dose at fixed intervals. Parameters required for the calculation are 1) effective dose (D), 2) number of times the dose is administered (n), 3) interval between times of administration of doses (S, units h), 4) volume of distribution (Vd), 5) rate of absorption from the gut (kg, units h-1), 6) rate of elimination from the body compartment (ke, units h-1), and 7) time at end of experiment (tfinal, h, measured from the time of the first dose). The effective dose may be different from the actual administered dose because of adjustment for bioavailability.
 
-[A more detailed explanation of the FTK method. ](media/files/ForwardTK.pdf)
+[A more detailed explanation of the FTK method. ](files/ForwardTK.pdf)
 
 <details>
   <summary style="color: #228B22; font-weight: bold;">Toggle carat to show/hide required parameters.</summary>
