@@ -16,9 +16,11 @@ The two-sided **William’s** trend test compares a null hypothesis of no dose r
 
 **ORIOGEN** is a non-parametric procedure that simultaneously identifies significant genes, and groups them according to patterns of inequalities. The implementation of ORIOGEN implemented in BMDExpress 2 computes the overall significance p-value for a gene by testing a null hypothesis of no dose response, against the union of alternate dose response profiles (such as monotone, umbrella shaped etc.).  Adaptive bootstrap techniques are employed during significance p-value computation, and multiple correction stages thereby minimizing compute time.
 
+<img src="media/workflow/prefilter/anova/select-anova.png" alt="Select ANOVA" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
 After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu. Fill in the parameters, and click, 'Start'.
 
-![Select ANOVA](media/workflow/prefilter/anova/select-anova.png)
+<br clear="both">
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -35,9 +37,11 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-- **Note:** The curve fit prefilter is the only prefilter that will work with expression data where there is only one replicate per dose level, however the paired NOTEL/LOTEL calculations will fail as expected due to lack of biological replicates
+<img src="media/workflow/prefilter/popup-cfprefit-parameters.png" alt="Popup CFprefilter parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-![Popup CFprefilter parameters](media/workflow/prefilter/popup-cfprefit-parameters.png)
+**Note:** The curve fit prefilter is the only prefilter that will work with expression data where there is only one replicate per dose level, however the paired NOTEL/LOTEL calculations will fail as expected due to lack of biological replicates
+
+<br clear="both">
 
 ### One-Way ANOVA Options
 - **Expression Data:** Choose data to be filtered.
@@ -54,9 +58,11 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-- **Note:** The one-way ANOVA along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
+<img src="media/workflow/prefilter/anova/popup-anova-parameters.png" alt="Popup ANOVA parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-![Popup ANOVA parameters](media/workflow/prefilter/anova/popup-anova-parameters.png)
+**Note:** The one-way ANOVA along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
+
+<br clear="both">
 
 ### Williams Trend Test Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -76,9 +82,11 @@ After choosing a data set(s) from the Data Tree, select 'Curve Fit Prefilter', '
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-- **Note:** The Williams trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
+<img src="media/workflow/prefilter/popup-williams-parameters.png" alt="Popup Williams Trend Test parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-![Popup Williams Trend Test parameters](media/workflow/prefilter/popup-williams-parameters.png)
+**Note:** The Williams trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level.
+
+<br clear="both">
 
 ### ORIOGEN Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -99,9 +107,11 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-- **Note:** The Oriogen trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level
+<img src="media/workflow/prefilter/popup-oriogen-parameters.png" alt="Popup ORIOGEN parameters" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
-![Popup ORIOGEN parameters](media/workflow/prefilter/popup-oriogen-parameters.png)
+**Note:** The Oriogen trend test along with the NOTEL/LOTEL calculation will fail with expression data where there is only one replicate per dose level
+
+<br clear="both">
 
 ### Prefilter Results
 
@@ -166,9 +176,12 @@ The **Oriogen** prefilter is a non-parametric method specifically designed for a
 - **Profile**: A unique output for Oriogen. This is a code or identifier that represents the specific dose-response pattern (e.g., a simple monotonic increase, a U-shaped curve, etc.) that the algorithm identified for the gene. This is very useful for categorizing and interpreting the type of response.
 - **NOTEL/LOTEL T-Test p-Value Level 1-8**: These p-values are used to determine the NOTEL and LOTEL.
 - **NOTEL, LOTEL**: The No-Observed-Effect Level and Lowest-Observed-Effect Level.
-![Main ANOVA complete](media/workflow/prefilter/anova/main-anova-complete.png)
+
+<img src="media/workflow/prefilter/anova/main-anova-complete.png" alt="Main ANOVA complete" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-View#toggles-panel) that control various aspects of the prefilter analysis results view.
+
+<br clear="both">
 
 ### Prefilter Visualizations
 
