@@ -65,7 +65,7 @@ Navigate to, and select your data file(s). You may import multiple files at once
 
 ---
 
-<img src="media/workflow/expression/popup-platform-selection.png" alt="Popup platform selection" width="50%" align="left" style="margin-right: 15px; margin-bottom: 150px;">
+<img src="media/workflow/expression/popup-platform-selection.png" alt="Popup platform selection" width="50%" align="left" style="margin-right: 15px; margin-bottom: 300px;">
 
 After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](How-to-Use-the-Application#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](Functional-Classifications) a [Defined Category Analysis](Functional-Classifications#defined-category-analysis) will need to be carried out.e
 
