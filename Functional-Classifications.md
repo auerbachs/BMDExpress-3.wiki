@@ -342,74 +342,88 @@ These three classification types are all very similar in their output parameters
 <details>
   <summary style="color: #228B22; font-weight: bold;">Toggle carat to show/hide default visualizations.</summary>
 
-<ul style="padding-left: 1.2em; margin-left: 0;">
-  <li><strong>BMD Median Accumulation Plot:</strong> A data point represents the number of gene sets (or probes in the BMD Analysis results view) that have BMD <= the corresponding value on the horizontal axis. Note: Sudden y-axis jumps in the accumulation plot are indicative of multiple gene sets having the same median or mean BMD, BMDL or BMDU. Mouse over the spot at the bottom of the sudden increase to see the gene sets with the same BMD values.
-    <br><img src="media/workflow/functional-classification/bmd-median-accumulation-plot.png" alt="BMD Median accumulation plot">
-  </li>
-  <li><strong>BMD Median Vs. BMDL Median:</strong>
-    <br><img src="media/workflow/functional-classification/bmd-median-vs-bmdl-median.png" alt="BMD Median vs BMDL median">
-  </li>
-</ul>
+<img src="media/workflow/functional-classification/bmd-median-accumulation-plot.png" alt="BMD Median accumulation plot" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**BMD Median Accumulation Plot:**<span style="display: block; margin-bottom: 0.3em;"></span>
+A data point represents the number of gene sets (or probes in the BMD Analysis results view) that have BMD <= the corresponding value on the horizontal axis. Note: Sudden y-axis jumps in the accumulation plot are indicative of multiple gene sets having the same median or mean BMD, BMDL or BMDU. Mouse over the spot at the bottom of the sudden increase to see the gene sets with the same BMD values.
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/bmd-median-vs-bmdl-median.png" alt="BMD Median vs BMDL median" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**BMD Median Vs. BMDL Median**
+
+<br clear="both">
 
 Additional visualizations are available by clicking on <code>Select Chart View</code> dropdown list:
 
-<ul style="padding-left: 1.2em; margin-left: 0;">
-  <li><strong>Range Plot</strong>
-    <br><img src="media/workflow/functional-classification/range-plot.png" alt="Range plot">
-  </li>
-  <li><strong>Bubble Chart:</strong> BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size represents percentage of genes in a gene set that pass all filters.
-    <br><img src="media/workflow/functional-classification/bmd-median-vs--log-fishers-two-tail.png" alt="BMD Median vs log fishers two tail plot">
-  </li>
-  <li><strong>BMD and BMDL Bar Charts</strong>
-    <br><img src="media/workflow/functional-classification/bmd-bmdl-bar-charts.png" alt="BMD BMDL bar charts">
-    <ul style="padding-left: 1.5em;">
-      <li>BMD Median</li>
-      <li>BMDL Median</li>
-      <li>BMDU Median</li>
-      <li>BMD Mean</li>
-      <li>BMDL Mean</li>
-      <li>BMDU Mean</li>
-    </ul>
-  </li>
-  <li><strong>Accumulation Charts</strong>
-    <br><img src="media/workflow/functional-classification/accumulation-charts.png" alt="Accumulation charts">
-    <ul style="padding-left: 1.5em;">
-      <li>BMD, BMDL, BMDU | Mean and Median</li>
-    </ul>
-  </li>
-  <li><strong>Best Models Pie Chart</strong>
-    <br><img src="media/workflow/functional-classification/best-models-pie-chart.png" alt="Best models pie chart">
-    <ul style="padding-left: 1.5em;">
-      <li>BMDS Model Counts (unique)</li>
-    </ul>
-  </li>
-  <li><strong>Mean Histograms</strong>
-    <br><img src="media/workflow/functional-classification/mean-histograms.png" alt="Mean histograms">
-    <ul style="padding-left: 1.5em;">
-      <li>BMD Mean Histogram</li>
-      <li>BMDL Mean Histogram</li>
-      <li>BMDU Mean Histogram</li>
-      <li>BMD 5th Percentile Histogram</li>
-      <li>BMD 10th Percentile Histogram</li>
-    </ul>
-  </li>
-  <li><strong>Median Histograms</strong>
-    <br><img src="media/workflow/functional-classification/median-histograms.png" alt="Median histograms">
-    <ul style="padding-left: 1.5em;">
-      <li>BMD Median Histogram</li>
-      <li>BMDL Median Histogram</li>
-      <li>BMDU Median Histogram</li>
-    </ul>
-  </li>
-  <li><strong>BMD vs BMDL Scatter Plots</strong>
-    <br><img src="media/workflow/functional-classification/bmd-bmdl-scatter-plots.png" alt="BMD BMDL Scatter Plots">
-    <ul style="padding-left: 1.5em;">
-      <li>BMD Median Vs. BMDL Median</li>
-      <li>BMD Mean Vs. BMDL Mean</li>
-      <li>BMDU Mean Vs. BMD Mean</li>
-    </ul>
-  </li>
-</ul>
+<img src="media/workflow/functional-classification/range-plot.png" alt="Range plot" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**Range Plot**
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/bmd-median-vs--log-fishers-two-tail.png" alt="BMD Median vs log fishers two tail plot" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**Bubble Chart:**<span style="display: block; margin-bottom: 0.3em;"></span>
+BMD Median Vs. Negative Log of Fisher's Two-Tailed p-value. The bubble size represents percentage of genes in a gene set that pass all filters.
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/bmd-bmdl-bar-charts.png" alt="BMD BMDL bar charts" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**BMD and BMDL Bar Charts**
+- BMD Median
+- BMDL Median
+- BMDU Median
+- BMD Mean
+- BMDL Mean
+- BMDU Mean
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/accumulation-charts.png" alt="Accumulation charts" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**Accumulation Charts**
+- BMD, BMDL, BMDU | Mean and Median
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/best-models-pie-chart.png" alt="Best models pie chart" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**Best Models Pie Chart**
+- BMDS Model Counts (unique)
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/mean-histograms.png" alt="Mean histograms" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**Mean Histograms**
+- BMD Mean Histogram
+- BMDL Mean Histogram
+- BMDU Mean Histogram
+- BMD 5th Percentile Histogram
+- BMD 10th Percentile Histogram
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/median-histograms.png" alt="Median histograms" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**Median Histograms**
+- BMD Median Histogram
+- BMDL Median Histogram
+- BMDU Median Histogram
+
+<br clear="both">
+
+<img src="media/workflow/functional-classification/bmd-bmdl-scatter-plots.png" alt="BMD BMDL Scatter Plots" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
+
+**BMD vs BMDL Scatter Plots**
+- BMD Median Vs. BMDL Median
+- BMD Mean Vs. BMDL Mean
+- BMDU Mean Vs. BMD Mean
+
+<br clear="both">
 
 </details>
 
