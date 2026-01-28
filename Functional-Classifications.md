@@ -53,6 +53,8 @@ Uses the annotation associated with platform that was applied when the expressio
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/popup-fc-go-options.png" alt="Popup FC GO options" width="70%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Gene Ontology:**<span style="display: block; margin-bottom: 0.3em;"></span>
@@ -60,12 +62,16 @@ Select the class of GO category for the analysis.
 
 <br clear="both">
 
+---
+
 <img src="media/workflow/functional-classification/popup-fc-signaling.png" alt="Popup FC signaling" width="70%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
 **Signaling Pathways:**<span style="display: block; margin-bottom: 0.3em;"></span>
 Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
 
 <br clear="both">
+
+---
 
 <img src="media/workflow/functional-classification/popup-fc-defined-category.png" alt="Popup FC defined category" width="70%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
 
