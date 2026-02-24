@@ -113,8 +113,7 @@ The setup screen for a Gene Ontology Analysis is shown here, but Individual Gene
 
 <ul style="padding-left: 1.2em; margin-left: 0;">
   <li><strong>Load Toxicokinetic Parameters:</strong> If your data is from an in vitro test system and you would like to convert the in vitro BMD values to *in vivo* oral equivalent doses, or if you would like to perform forward toxicokinetic modeling to estimate internal dose, then tick "Load Toxicokinetic Parameters". The "Toxicokinetic Modeling" tab will then become active.</li>
-  <li><strong>Show Parameters:</strong> This dropdown menu allows additional filtering criteria to be enabled.</li>
-  <li><strong>Hide Parameters:</strong> This dropdown menu allows the user to disable any of the additional filtering criteria that had been enabled from the Show Parameters menu.</li>
+  <li><strong>Set Parameter Visibility </strong> This dropdown menu allows additional filtering criteria to be enabled or disabled.</li>
   <li><strong>Remove promiscuous probes:</strong> When selected probes that map to more than one gene are removed from the functional classification analysis</li>
   <li><strong>Remove Genes With R^2  < :</strong> Filter based on the Best RSquared value.</li>
   <li><strong>Remove Genes With Goodness of Fit P-Value <</strong> Remove probes/genes where the best model’s goodness-of-fit p-value is below the defined cutoff.</li>
