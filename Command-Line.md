@@ -115,8 +115,9 @@ The full list of fields for each section can be found below:
     * ``modifyFlaggedHillWtihFractionMinBMD`` - Numeric value
   * ``bmdsInputConfig``
     * ``constantVariance`` - Choice between (``true`` | ``false``)
+    * ``bmrType`` - Choice between (``1`` | ``2``) [1 for Standard Deviation; 2 for Relative Deviation] (Default = 1)
     * ``bmrFactor`` - Numeric value
-    * ``bmdUBmdLEstimationMethod`` Choice between (``1`` | ``2``) [1 for Profile Likelihood; 2 for Wald, Ewald Method] (Default = 1)
+    * ``bmdUBmdLEstimationMethod`` - Choice between (``1`` | ``2``) [1 for Profile Likelihood; 2 for Wald, Ewald Method] (Default = 1)
     * ``stepFunctionThreshold`` - Numberic value
   * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all ``inputCategory`` datasets
@@ -129,6 +130,7 @@ The full list of fields for each section can be found below:
     * ``expModel`` - Choice between ( ``3`` | ``5``) [Only for exponential] 
   * ``bmdsInputConfig``
     * ``constantVariance`` - Choice between (``true`` | ``false``) 
+    * ``bmrType`` - Choice between (``1`` | ``2``) [1 for Standard Deviation; 2 for Relative Deviation] (Default = 1)
     * ``bmrFactor`` - Numeric value
     * ``stepFunctionThreshold`` - Numberic value
   * ``inputCategory`` - Choice between (``curvefit_prefilter`` | ``anova`` | ``williams`` | ``oriogen`` | ``expression``)
