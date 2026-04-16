@@ -15,7 +15,7 @@ Parametric: US EPA BMDS software
 
 Non-parametric: Sciome GCurveP
 
-[GCurveP website](https://www.sciome.com/GCurveP/GCurvep.html)
+[GCurveP website](https://github.com/auerbachs/BMDExpress-3/wiki/GcurveP)
 
 Examples:
 
