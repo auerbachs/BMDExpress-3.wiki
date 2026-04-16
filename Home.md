@@ -12,7 +12,6 @@ Parametric: US EPA BMDS software
 
 [BMDS website](https://www.epa.gov/bmds)
 
-[BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-32-user-guide-readme)
 
 Non-parametric: Sciome GCurveP
 
