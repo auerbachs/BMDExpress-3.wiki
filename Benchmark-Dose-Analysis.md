@@ -17,7 +17,7 @@ To perform BMD computations, select complete or prefiltered results from the *Da
 [Document describing ToxicR Model Averaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC9997717/)
 
 
-### Benchmark Dose Data Options (ToxicR Model Averaging)
+### Benchmark Dose Data Options (EPA BMDS Models)
 
 <a id="toxicr-popup"></a>
 <img src="media/workflow/bmd/popup-bmd.png" alt="Popup BMD" width="50%" align="left" style="margin-right: 30px; margin-bottom: 10px;">
@@ -119,7 +119,7 @@ When analyzing  data using ToxicR Model Averaging, the response variable is assu
 #### Data Options
 Lists expression data and any pre-filtering in the current workflow.
 
-#### Methods
+#### Method
 Allows the user to select between between fitting methods, either Laplace approximation (ToxicR MAP/Laplace Bayesian MA) or MCMC simulation (ToxicR MAP/MCMC Bayesian MA).
 
 #### Continuous Models
@@ -139,7 +139,8 @@ Allows user to select models they would like use to fit the data. The default is
 - **BMR Type:** Standard deviation or relative deviation. A relative deviation BMR is a specific percentage change from the fitted value at control. In contrast, an SD-based BMR defines the response as a change from the fitted value at control that is equal to a multiple of the standard deviation of the model. 
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation or relative deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. With continuous data EPA recommends the use of a standard deviation BMR type with a BMR factor is 1 (equivalent to 1 standard deviation) when the critical effect size is unknown. In case of gene expression (i.e. [EPA ETAP standards](https://www.epa.gov/etap)) the recommended BMR factor is 1.349. In the case of relative deviation (equivalent to a modelled fold change) in the context of gene expression thresholds can vary but empirical assessment indicates a 25% (1.25 fold change) to 50% (1.5 fold change) generally provide reliable results that tend to have greater replicate study repeatability compared to standard deviation-based BMR values.
 - **Variance:** Assumption of what the spread of the data is across different dose levels. A constant variance (homoscedasticity) assumption posits that the variability of the response is the same at all doses. In contrast, a non-constant variance (heteroscedasticity) assumption allows the variability to change as the dose increases, often being modeled as proportional to a power of the mean response. In the case of transcriptomic data most of the time it is log transformed to meet assumptions of common statistical tests, hence it homoscedastic (exhibits constant variance) in most cases. Options are constant or non-constant.
-- **BMDU/L Estimation Method:** The Wald method first approximates the variance of the BMD estimate and then uses that variance to construct a confidence interval, typically assuming a normal distribution for the estimate. In contrast, the Profile Likelihood method does not rely on a single variance estimate but instead calculates the confidence limits by finding the range of BMD values for which the log-likelihood of the model does not fall too far below its maximum value. Options: Profile likelihood or Wald/Ewald Method. 
+- **BMDU/L Estimation Method:** The BMDU/L estimation method in ToxicR Model Averaging is determined by the method chosen under ‘Method’. With the method ‘ToxicR MAP/Laplace Bayesian MA’, the BMDU and BMDL are estimated using a Bayesian version of the profile likelihood method. With the method ‘ToxicR MCMC Bayesian MA’, the BMDU and BMDL are estimated using Markov Chain Monte Carlo (MCMC) sampling.
+See [https://github.com/NIEHS/ToxicR/wiki](https://github.com/NIEHS/ToxicR/wiki) for references to the methods used.
 - **Step-Function Threshold:** This evaluates the fitted curve to determine if there is a percentage of overall change that takes place between 2 dose levels (i.e. it identifies the curves that exhibit rapid/large change between two adjacent dose levels). For example if the setting is 0.5 that would identify fits where 50% or more of the response occurs between 2 dose levels based on the fit of the model.  This identifies curves that are potentially biologically implausible, that said, use of this metric in subsequent analysis steps should be carefully considered particularly when a study employs broad dose spacing (e.g. 10-fold) or a limited number of dose levels (e.g.<=5).
 
 #### Multiple Threads
