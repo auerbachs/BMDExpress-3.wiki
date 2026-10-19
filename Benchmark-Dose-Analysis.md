@@ -135,6 +135,39 @@ Allows user to select models they would like use to fit the data. The default is
 
 - **Note:** ToxicR model averaging employs priors in the curve fitting process. Those priors are as follows: 
 
+
+## Prior Distributions by Model (Non-Constant Variance)
+
+Each entry lists the distribution type (`1` = Normal, `2` = Log-normal), distribution parameters, and lower and upper bounds.
+
+| Model | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 | Parameter 6 |
+|---|---|---|---|---|---|---|
+| **exp3** | `1, 0, 1, -100, 100` | `2, 0, 6.9, 0, 10000` | `1, 0, 1, -20, 20` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 0.5, 0, 18` | `1, logVariance, 1, -30, 30` |
+| **power** | `1, 0, 1, -100, 100` | `1, 0, 10, -10000, 10000` | `2, ln(1.6), 0.4214036, 0, 40` | `2, 0, 0.5, 0, 18` | `1, logVariance, 1, -18, 18` | — |
+| **hill** | `1, 1, 1, -100, 100` | `1, 0, 1000, -10000, 10000` | `2, 0, 2, 0, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 1, 0, 100` | `1, logVariance, 1, -18, 18` |
+| **exp5** | `2, 0, 1, 0, 100` | `1, 0, 1000, -10000, 10000` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 0.75, 0, 18` | `1, logVariance, 1, -18, 18` |
+
+## Prior Distributions by Model (Constant Variance)
+
+Each entry lists the distribution type (`1` = Normal, `2` = Log-normal), distribution parameters, and lower and upper bounds.
+
+| Model | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 |
+|---|---|---|---|---|---|
+| **hill** | `1, 1, 1, -100, 100` | `1, 0, 1000, -10000, 10000` | `2, 0, 2, 0, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 1, -30, 30` |
+| **exp3** | `1, 0, 1, -100, 100` | `2, 0, 6.9, 0, 10000` | `1, 0, 1, -20, 20` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 2, -18, 18` |
+| **power** | `1, 0, 1, -100, 100` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 40` | `1, logVariance, 1, -18, 18` | — |
+| **exp5** | `2, 0, 1, 0, 100` | `1, 0, 1000, -10000, 10000` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 1, -18, 18` |
+
+### Legend
+
+- `1`: Normal distribution (`NORM`)
+- `2`: Log-normal distribution (`LNORM`)
+- Values are ordered as: **distribution type, parameter 1, parameter 2, lower bound, upper bound**.
+- `logVariance`: Natural logarithm of the sample variance of Y.
+- `—`: Parameter not defined for the model.
+
+
+
 #### Parameters
 - **BMR Type:** Standard deviation or relative deviation. A relative deviation BMR is a specific percentage change from the fitted value at control. In contrast, an SD-based BMR defines the response as a change from the fitted value at control that is equal to a multiple of the standard deviation of the model. 
 - **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The BMR is defined relative to the response at control. Since both the response at control and the standard deviation or relative deviation used to calculate the BMR are parameters estimated as part of the curve fit, the BMR may change when the model used to fit the data changes. With continuous data EPA recommends the use of a standard deviation BMR type with a BMR factor is 1 (equivalent to 1 standard deviation) when the critical effect size is unknown. In case of gene expression (i.e. [EPA ETAP standards](https://www.epa.gov/etap)) the recommended BMR factor is 1.349. In the case of relative deviation (equivalent to a modelled fold change) in the context of gene expression thresholds can vary but empirical assessment indicates a 25% (1.25 fold change) to 50% (1.5 fold change) generally provide reliable results that tend to have greater replicate study repeatability compared to standard deviation-based BMR values.
