@@ -135,37 +135,35 @@ Allows user to select models they would like use to fit the data. The default is
 
 - **Note:** ToxicR model averaging employs priors in the curve fitting process. Those priors are as follows: 
 
-
-## Prior Distributions by Model (Non-Constant Variance)
-
-Each entry lists the distribution type (`1` = Normal, `2` = Log-normal), distribution parameters, and lower and upper bounds.
-
-| Model | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 | Parameter 6 |
-|---|---|---|---|---|---|---|
-| **exp3** | `1, 0, 1, -100, 100` | `2, 0, 6.9, 0, 10000` | `1, 0, 1, -20, 20` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 0.5, 0, 18` | `1, logVariance, 1, -30, 30` |
-| **power** | `1, 0, 1, -100, 100` | `1, 0, 10, -10000, 10000` | `2, ln(1.6), 0.4214036, 0, 40` | `2, 0, 0.5, 0, 18` | `1, logVariance, 1, -18, 18` | — |
-| **hill** | `1, 1, 1, -100, 100` | `1, 0, 1000, -10000, 10000` | `2, 0, 2, 0, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 1, 0, 100` | `1, logVariance, 1, -18, 18` |
-| **exp5** | `2, 0, 1, 0, 100` | `1, 0, 1000, -10000, 10000` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 0.75, 0, 18` | `1, logVariance, 1, -18, 18` |
-
-## Prior Distributions by Model (Constant Variance)
-
-Each entry lists the distribution type (`1` = Normal, `2` = Log-normal), distribution parameters, and lower and upper bounds.
-
-| Model | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 |
-|---|---|---|---|---|---|
-| **hill** | `1, 1, 1, -100, 100` | `1, 0, 1000, -10000, 10000` | `2, 0, 2, 0, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 1, -30, 30` |
-| **exp3** | `1, 0, 1, -100, 100` | `2, 0, 6.9, 0, 10000` | `1, 0, 1, -20, 20` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 2, -18, 18` |
-| **power** | `1, 0, 1, -100, 100` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 40` | `1, logVariance, 1, -18, 18` | — |
-| **exp5** | `2, 0, 1, 0, 100` | `1, 0, 1000, -10000, 10000` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 1, -18, 18` |
-
-### Legend
-
-- `1`: Normal distribution (`NORM`)
-- `2`: Log-normal distribution (`LNORM`)
-- Values are ordered as: **distribution type, parameter 1, parameter 2, lower bound, upper bound**.
-- `logVariance`: Natural logarithm of the sample variance of Y.
-- `—`: Parameter not defined for the model.
-
+>>## Prior Distributions by Model (Non-Constant Variance)
+>>
+>>Each entry lists the distribution type (`1` = Normal, `2` = Log-normal), distribution parameters, and lower and upper bounds.
+>>
+>>| Model | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 | Parameter 6 |
+>>|---|---|---|---|---|---|---|
+>>| **exp3** | `1, 0, 1, -100, 100` | `2, 0, 6.9, 0, 10000` | `1, 0, 1, -20, 20` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 0.5, 0, 18` | `1, logVariance, 1, -30, 30` |
+>>| **power** | `1, 0, 1, -100, 100` | `1, 0, 10, -10000, 10000` | `2, ln(1.6), 0.4214036, 0, 40` | `2, 0, 0.5, 0, 18` | `1, logVariance, 1, -18, 18` | — |
+>>| **hill** | `1, 1, 1, -100, 100` | `1, 0, 1000, -10000, 10000` | `2, 0, 2, 0, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 1, 0, 100` | `1, logVariance, 1, -18, 18` |
+>>| **exp5** | `2, 0, 1, 0, 100` | `1, 0, 1000, -10000, 10000` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `2, 0, 0.75, 0, 18` | `1, logVariance, 1, -18, 18` |
+>>
+>>## Prior Distributions by Model (Constant Variance)
+>>
+>>Each entry lists the distribution type (`1` = Normal, `2` = Log-normal), distribution parameters, and lower and upper bounds.
+>>
+>>| Model | Parameter 1 | Parameter 2 | Parameter 3 | Parameter 4 | Parameter 5 |
+>>|---|---|---|---|---|---|
+>>| **hill** | `1, 1, 1, -100, 100` | `1, 0, 1000, -10000, 10000` | `2, 0, 2, 0, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 1, -30, 30` |
+>>| **exp3** | `1, 0, 1, -100, 100` | `2, 0, 6.9, 0, 10000` | `1, 0, 1, -20, 20` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 2, -18, 18` |
+>>| **power** | `1, 0, 1, -100, 100` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 40` | `1, logVariance, 1, -18, 18` | — |
+>>| **exp5** | `2, 0, 1, 0, 100` | `1, 0, 1000, -10000, 10000` | `1, 0, 1, -100, 100` | `2, ln(1.6), 0.4214036, 0, 18` | `1, logVariance, 1, -18, 18` |
+>>
+>>### Legend
+>>
+>>- `1`: Normal distribution (`NORM`)
+>>- `2`: Log-normal distribution (`LNORM`)
+>>- Values are ordered as: **distribution type, parameter 1, parameter 2, lower bound, upper bound**.
+>>- `logVariance`: Natural logarithm of the sample variance of Y.
+>>- `—`: Parameter not defined for the model.
 
 
 #### Parameters
